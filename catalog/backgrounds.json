@@ -362,6 +362,146 @@
       "animated": false,
       "bytes": 14692,
       "sha256": "06077069d5a04f0223ea3de1ead9a7796de96fd4c4de2fc46bf15d2d34347091"
+    },
+    {
+      "id": "bg_37",
+      "file": "bg_37.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/backgrounds/bg_37.webp",
+      "width": 1080,
+      "height": 120,
+      "animated": false,
+      "bytes": 1500,
+      "sha256": "f2936cb0889df37ceb7413644e37e5fb46b94acb6ddbf782c64a034f8d46cf88"
+    },
+    {
+      "id": "bg_38",
+      "file": "bg_38.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/backgrounds/bg_38.webp",
+      "width": 1080,
+      "height": 120,
+      "animated": false,
+      "bytes": 12980,
+      "sha256": "8e6edd2597874be409952c2ed43cd6fb55e46ed10b26827922e912031bff8aa0"
+    },
+    {
+      "id": "bg_39",
+      "file": "bg_39.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/backgrounds/bg_39.webp",
+      "width": 1080,
+      "height": 120,
+      "animated": false,
+      "bytes": 13202,
+      "sha256": "51576d0d28a6a986897dfa1c49ada2847d73fd6e833364fa73eaddd6df754e6c"
+    },
+    {
+      "id": "bg_40",
+      "file": "bg_40.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/backgrounds/bg_40.webp",
+      "width": 1080,
+      "height": 120,
+      "animated": false,
+      "bytes": 3844,
+      "sha256": "0b7f6bb6083d6c1e033ab9c015e919e1330d40fd7fb15d39f0c4f9e29685a6fc"
+    },
+    {
+      "id": "bg_41",
+      "file": "bg_41.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/backgrounds/bg_41.webp",
+      "width": 1080,
+      "height": 120,
+      "animated": false,
+      "bytes": 3488,
+      "sha256": "5e985bfdd9a93fb1979f3ee4985be0f5e91c0f3452f378b90a50c4e459a8c7ef"
+    },
+    {
+      "id": "bg_42",
+      "file": "bg_42.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/backgrounds/bg_42.webp",
+      "width": 1080,
+      "height": 120,
+      "animated": false,
+      "bytes": 12346,
+      "sha256": "76cc8bb573de27b1346daa8a40b1cb45eb7f4a827f42fdeacfaef0f7d9af301f"
+    },
+    {
+      "id": "bg_43",
+      "file": "bg_43.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/backgrounds/bg_43.webp",
+      "width": 1080,
+      "height": 120,
+      "animated": false,
+      "bytes": 5112,
+      "sha256": "3053a842403745ca715fa21d927a8c2b7e1b0bc63e164328474cfd27ef6b5a99"
+    },
+    {
+      "id": "bg_44",
+      "file": "bg_44.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/backgrounds/bg_44.webp",
+      "width": 1080,
+      "height": 120,
+      "animated": false,
+      "bytes": 7474,
+      "sha256": "28689a57a10a7ccf9a3503f759006ec47c66c97a96f65e6b80cc7bc2ec93c85e"
+    },
+    {
+      "id": "bg_45",
+      "file": "bg_45.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/backgrounds/bg_45.webp",
+      "width": 1080,
+      "height": 120,
+      "animated": false,
+      "bytes": 4570,
+      "sha256": "6a2bb88e3d851111125ed475f72f9dad139481a4d5e767331eca5d311a668258"
+    },
+    {
+      "id": "bg_46",
+      "file": "bg_46.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/backgrounds/bg_46.webp",
+      "width": 1080,
+      "height": 120,
+      "animated": false,
+      "bytes": 7766,
+      "sha256": "99e775cf6845f2267903d0ab6360828c321ba181dff70afc6d4656d3f8a2035b"
+    },
+    {
+      "id": "bg_47",
+      "file": "bg_47.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/backgrounds/bg_47.webp",
+      "width": 1080,
+      "height": 120,
+      "animated": false,
+      "bytes": 6942,
+      "sha256": "97503b06d09338a222ac27e88ef10b17d3f9cc559961e5432d737de5912b6891"
+    },
+    {
+      "id": "bg_48",
+      "file": "bg_48.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/backgrounds/bg_48.webp",
+      "width": 1080,
+      "height": 120,
+      "animated": false,
+      "bytes": 4496,
+      "sha256": "b41fc7329e1365780dbc736ed1147a821d49326bdd6845a9c0edf9bc0bf0eec9"
+    },
+    {
+      "id": "bg_49",
+      "file": "bg_49.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/backgrounds/bg_49.webp",
+      "width": 1080,
+      "height": 120,
+      "animated": false,
+      "bytes": 2994,
+      "sha256": "7a7cf0665b612da1b99af3503cfde7783274d2fce39ffd8cf00760e49d0c3a3a"
+    },
+    {
+      "id": "bg_50",
+      "file": "bg_50.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/backgrounds/bg_50.webp",
+      "width": 1080,
+      "height": 120,
+      "animated": false,
+      "bytes": 6494,
+      "sha256": "d9246d3100757173398c499eb411fdeeecace585e3270d71a8331132e41b0284"
     }
   ]
 }

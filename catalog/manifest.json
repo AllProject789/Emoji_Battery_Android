@@ -1,14 +1,14 @@
 {
   "schema_version": 2,
-  "catalog_version": "2026.12.03-094007",
-  "generated_at": "2026-12-03T09:40:07Z",
+  "catalog_version": "2026.12.03-101931",
+  "generated_at": "2026-12-03T10:19:31Z",
   "raw_base_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/",
   "totals": {
     "batteries": 216,
     "stickers": 49,
     "notch": 8,
     "emojis": 216,
-    "backgrounds": 36,
+    "backgrounds": 50,
     "troll": 12,
     "animations": 6,
     "pets": 50,
@@ -289,7 +289,7 @@
     {
       "kind": "backgrounds",
       "flat": true,
-      "total": 36,
+      "total": 50,
       "file": "catalog/backgrounds.json"
     },
     {
