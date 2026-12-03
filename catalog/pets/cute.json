@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "kind": "pets",
+  "id": "cute",
+  "title": "Cute",
+  "items": [
+    {
+      "id": "pet_cute_bear",
+      "file": "bear.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pets/cute/bear.webp",
+      "width": 192,
+      "height": 208,
+      "animated": true,
+      "bytes": 16108,
+      "sha256": "a2b932b8fd6931eb8b87e3621f710b5330c0d6ba41e9ce6237c0da3996704acb"
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 # emoji-battery-catalog
 
-Battery, sticker and notch art for the **Emoji Battery Customize** Android app. The app's code lives on GitLab. This
+All catalog art (batteries, emojis, stickers, notch, backgrounds, troll, animations, pets) for the **Emoji Battery Customize** Android app. The app's code lives on GitLab. This
 repo holds only the images plus a versioned JSON catalog. The app downloads single files on demand
 from `raw.githubusercontent.com` (jsDelivr as fallback) and caches them on the phone. It never
 clones this repo.
@@ -11,12 +11,14 @@ clones this repo.
 catalog/
   manifest.json              catalog_version, totals, every section + its category files
   batteries/<category>.json  items: id, image_url, width/height, animated, bytes, sha256
-  stickers/<category>.json
-  notch.json                 flat section (no categories)
+  emojis/ stickers/ pets/ pet_frames/<category>.json
+  notch.json backgrounds.json troll.json animations.json   flat sections (no categories)
+  app_index.json             plain file list; copy to the app as assets/config/remote_index.json
 images/
-  batteries/<category>/b_NN.webp
-  stickers/<category>/s_NN.webp      (animated WebP allowed)
-  notch/n_NN.webp
+  batteries/<category>/b_NN.webp   emojis/<category>/e_NN.webp
+  stickers/<category>/s_NN.webp    (animated WebP allowed)
+  pets/<category>/<name>.webp      pet_frames/<category>/<name>_<pose>.webp
+  notch/n_NN.webp  backgrounds/bg_NN.webp  troll/t_NN.webp  animations/a_NN.webp
 scripts/
   categories.json            sections, category order + display titles
   generate_catalog.py        validates the images and regenerates catalog/ (stdlib only)
@@ -43,7 +45,9 @@ https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/image
    python3 scripts/generate_catalog.py
    ```
 
-4. Commit and push (never force-push):
+4. Copy `catalog/app_index.json` to the app repo as `assets/config/remote_index.json` (the app
+   uses it to discover pets / stickers / pose frames without bundling them).
+5. Commit and push (never force-push):
 
    ```bash
    git add -A && git commit -m "Add <category> art" && git push

@@ -1,0 +1,128 @@
+{
+  "schema_version": 1,
+  "kind": "emojis",
+  "id": "gta6",
+  "title": "GTA 6",
+  "items": [
+    {
+      "id": "emoji_gta6_01",
+      "file": "e_01.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/gta6/e_01.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 16368,
+      "sha256": "1928a55ad90c2dfed2c4ad998f22e27742264d086a37f59a478c00024c7360b4"
+    },
+    {
+      "id": "emoji_gta6_02",
+      "file": "e_02.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/gta6/e_02.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 10984,
+      "sha256": "cf55a19a18d03f0efa8cda7de9831c289b1155dd5dfc3c57ba08c2bc026faf38"
+    },
+    {
+      "id": "emoji_gta6_03",
+      "file": "e_03.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/gta6/e_03.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 11658,
+      "sha256": "1f3af55b353a8581d7979985067658ace14634d4903250d8092fc498c8d5f68a"
+    },
+    {
+      "id": "emoji_gta6_04",
+      "file": "e_04.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/gta6/e_04.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 10604,
+      "sha256": "e015c83048f0efa1dfcdc8b9078d412a866c1728f0651cbc3b8e928b13962319"
+    },
+    {
+      "id": "emoji_gta6_05",
+      "file": "e_05.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/gta6/e_05.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 14486,
+      "sha256": "3ff5b87e899b4fbe539284ed737ee22708b3949bff0bc0f897cf773f632c1bfd"
+    },
+    {
+      "id": "emoji_gta6_06",
+      "file": "e_06.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/gta6/e_06.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 15098,
+      "sha256": "1cad95b358598006e9f9845fe27fc7f6ce80c0e530c288224bad508191a8a6f2"
+    },
+    {
+      "id": "emoji_gta6_07",
+      "file": "e_07.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/gta6/e_07.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 10410,
+      "sha256": "ea4c81bbabae76d2a4e6ea5b5a36d1fe3cb2745570456a72efec6205c8e23329"
+    },
+    {
+      "id": "emoji_gta6_08",
+      "file": "e_08.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/gta6/e_08.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 10886,
+      "sha256": "df6070ef1188755e663e9db64d26f6d9825e277d71f34933c01caeeae3fd4e38"
+    },
+    {
+      "id": "emoji_gta6_09",
+      "file": "e_09.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/gta6/e_09.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 18804,
+      "sha256": "d87b994f33f884ca9f81942c069378a00bfab3cfef655876ac3439428cfa3beb"
+    },
+    {
+      "id": "emoji_gta6_10",
+      "file": "e_10.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/gta6/e_10.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 15808,
+      "sha256": "44de118717dda83aa047de4ea4a102753659c2f441cc8a67b7fcc036ed036cdb"
+    },
+    {
+      "id": "emoji_gta6_11",
+      "file": "e_11.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/gta6/e_11.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 13024,
+      "sha256": "1fcdfd34c0ba28424dd37e48a4acb410d4362f8820e9163f9258f4427f8e00cb"
+    },
+    {
+      "id": "emoji_gta6_12",
+      "file": "e_12.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/gta6/e_12.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 12308,
+      "sha256": "edf9c9576fe88f302cf355a39bac54131d877000b3d5ff6ea16329a8a1c0497e"
+    }
+  ]
+}

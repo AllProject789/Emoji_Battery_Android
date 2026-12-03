@@ -1,0 +1,128 @@
+{
+  "schema_version": 1,
+  "kind": "emojis",
+  "id": "trending",
+  "title": "Trending",
+  "items": [
+    {
+      "id": "emoji_trending_01",
+      "file": "e_01.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/trending/e_01.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 15988,
+      "sha256": "9adbe74a06fc4c86659ce2b71d47cd9019f62f88a98b22f754a0fc0f6475b649"
+    },
+    {
+      "id": "emoji_trending_02",
+      "file": "e_02.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/trending/e_02.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 13666,
+      "sha256": "e2ac2d796c97dc83cfcf033fb6dce7ae786e359429c6aa341a920da77e7ab8b7"
+    },
+    {
+      "id": "emoji_trending_03",
+      "file": "e_03.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/trending/e_03.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 15390,
+      "sha256": "a8b996461288081a275e33073b28aaae57b47366e7e3c46c7664718a2e0b1969"
+    },
+    {
+      "id": "emoji_trending_04",
+      "file": "e_04.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/trending/e_04.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 18560,
+      "sha256": "4771a5b65ea82ca9967bbba48a7d267c1fc780d59c161f4ee2ad9a5079f1c49e"
+    },
+    {
+      "id": "emoji_trending_05",
+      "file": "e_05.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/trending/e_05.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 14236,
+      "sha256": "42ca09947234e0626705bc5a32419755baa254cf1446ffb4a6233571ce2cee6f"
+    },
+    {
+      "id": "emoji_trending_06",
+      "file": "e_06.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/trending/e_06.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 14696,
+      "sha256": "733e509ac44cea9247761bc8671334ab6952e77c881b270bc72549645c34874a"
+    },
+    {
+      "id": "emoji_trending_07",
+      "file": "e_07.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/trending/e_07.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 17038,
+      "sha256": "8dbd24f04fa2eaa3a0007c04c9b34fb5a679993ce1e10d8164ef201f61d0f8e2"
+    },
+    {
+      "id": "emoji_trending_08",
+      "file": "e_08.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/trending/e_08.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 16938,
+      "sha256": "1c1af5e3830bbc33c12a6040eee75ddfd16c037f708d09d19c36d8b45882d182"
+    },
+    {
+      "id": "emoji_trending_09",
+      "file": "e_09.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/trending/e_09.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 14264,
+      "sha256": "ec24d13dba1e68678ecf5c2fee318cdc0739fe229fbc764b591d1b509b43f83a"
+    },
+    {
+      "id": "emoji_trending_10",
+      "file": "e_10.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/trending/e_10.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 15612,
+      "sha256": "8b039b1850d3cf4922ab31f2608a21bf25d523cee755c1f336ac1b757e98f986"
+    },
+    {
+      "id": "emoji_trending_11",
+      "file": "e_11.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/trending/e_11.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 17828,
+      "sha256": "410e3a01280525da77cce42003f1ca61bd31dcc195eeff1620f1cc4b5144b2e9"
+    },
+    {
+      "id": "emoji_trending_12",
+      "file": "e_12.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/trending/e_12.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 16044,
+      "sha256": "1f03c24d74ebfab3e1d8c05012da9f8cfaacadf5ace3b4ca854b943f57f579e5"
+    }
+  ]
+}

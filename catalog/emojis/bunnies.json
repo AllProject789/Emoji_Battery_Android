@@ -1,0 +1,128 @@
+{
+  "schema_version": 1,
+  "kind": "emojis",
+  "id": "bunnies",
+  "title": "Bunnies",
+  "items": [
+    {
+      "id": "emoji_bunnies_01",
+      "file": "e_01.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/bunnies/e_01.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 11458,
+      "sha256": "3a9d0de76b9256db9d24dc3ac02fff299a8c5d58b7f1631187646550e21bf211"
+    },
+    {
+      "id": "emoji_bunnies_02",
+      "file": "e_02.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/bunnies/e_02.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 12468,
+      "sha256": "311a6db5d824654f9a0a94955c533c6431ccf7e480398bffb02da650080d52a3"
+    },
+    {
+      "id": "emoji_bunnies_03",
+      "file": "e_03.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/bunnies/e_03.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 12010,
+      "sha256": "3eb487d54734c2befc1365b21cf7f0815ac66407a9af98439f01994942aad446"
+    },
+    {
+      "id": "emoji_bunnies_04",
+      "file": "e_04.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/bunnies/e_04.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 13906,
+      "sha256": "5f957cd2ee258957082e5f942df3b48635e187d49c2614e6c4af9ac4e4181851"
+    },
+    {
+      "id": "emoji_bunnies_05",
+      "file": "e_05.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/bunnies/e_05.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 12190,
+      "sha256": "c5b6350d24ef5e4ecc84474d3e336e280d9da156268fc7c2f8a50f93ab89713b"
+    },
+    {
+      "id": "emoji_bunnies_06",
+      "file": "e_06.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/bunnies/e_06.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 8036,
+      "sha256": "1213317055d78106160509129d7431e461392e9d8b6994dd0cd2ac375eb13b8c"
+    },
+    {
+      "id": "emoji_bunnies_07",
+      "file": "e_07.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/bunnies/e_07.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 10888,
+      "sha256": "c2d7b1ae2ceeba3fba7d9ec62769179debd1ccdc360ccff9e7dc169f35b2f779"
+    },
+    {
+      "id": "emoji_bunnies_08",
+      "file": "e_08.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/bunnies/e_08.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 12570,
+      "sha256": "1f52bca519e7d8fcada95a41d2069f25c4d493782ec7160e8f3c01aa42cdee79"
+    },
+    {
+      "id": "emoji_bunnies_09",
+      "file": "e_09.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/bunnies/e_09.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 11438,
+      "sha256": "69821a98472a55128f6db671064d8fadfa080f6af03980ff21f0ab0ce0ae9e73"
+    },
+    {
+      "id": "emoji_bunnies_10",
+      "file": "e_10.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/bunnies/e_10.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 12978,
+      "sha256": "2bc3bfd6ada3441149d00b1eda8fec02319d65cab5db5cd45b8f2966ac25ce8b"
+    },
+    {
+      "id": "emoji_bunnies_11",
+      "file": "e_11.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/bunnies/e_11.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 13110,
+      "sha256": "a1d6778d4ad1a50a93f03f31bd8206a0b275846b63c6f74ede3318f794f63930"
+    },
+    {
+      "id": "emoji_bunnies_12",
+      "file": "e_12.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/bunnies/e_12.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 14130,
+      "sha256": "7e2a387e28c4018eea1daa2f8b46e940564f5a31d256c162c477587f8a3cba98"
+    }
+  ]
+}

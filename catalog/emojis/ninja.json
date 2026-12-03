@@ -1,0 +1,128 @@
+{
+  "schema_version": 1,
+  "kind": "emojis",
+  "id": "ninja",
+  "title": "Ninja",
+  "items": [
+    {
+      "id": "emoji_ninja_01",
+      "file": "e_01.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/ninja/e_01.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 10050,
+      "sha256": "612101d5c5fa22fffd8e603bfd17fb27e0d85c1abb0282f72563ba850d365bd3"
+    },
+    {
+      "id": "emoji_ninja_02",
+      "file": "e_02.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/ninja/e_02.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 10854,
+      "sha256": "afc9e1ba81535c219fd3eda3a52647e2c16c4043bb5e1dd8b213976022ed1136"
+    },
+    {
+      "id": "emoji_ninja_03",
+      "file": "e_03.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/ninja/e_03.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 9754,
+      "sha256": "ca57453c1fb7c3f93eaabced96fbcdbc1bdd1a050a91886692af0b0bdacf451e"
+    },
+    {
+      "id": "emoji_ninja_04",
+      "file": "e_04.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/ninja/e_04.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 9072,
+      "sha256": "ab3702146c92186d06fd76e6146432f66ed9cb400a748897ff386bce0f44848b"
+    },
+    {
+      "id": "emoji_ninja_05",
+      "file": "e_05.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/ninja/e_05.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 9506,
+      "sha256": "53891e3b3be56b863de50b6f17d7216914eaa5500f53a8a4e8ba0217ad1e6fc7"
+    },
+    {
+      "id": "emoji_ninja_06",
+      "file": "e_06.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/ninja/e_06.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 12984,
+      "sha256": "7d80a2f6f753cfb619b9773556246876c3c716278179db86a4e6db707c42e0cb"
+    },
+    {
+      "id": "emoji_ninja_07",
+      "file": "e_07.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/ninja/e_07.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 13364,
+      "sha256": "b051760e2bc151a0d21c557e3261feaa66044db492c423b2d59ebfbfb138db46"
+    },
+    {
+      "id": "emoji_ninja_08",
+      "file": "e_08.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/ninja/e_08.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 9858,
+      "sha256": "4c098c89f8b957fd70607c82b0ae08b02423921852358bdb9404fbb6c1c9d824"
+    },
+    {
+      "id": "emoji_ninja_09",
+      "file": "e_09.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/ninja/e_09.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 8362,
+      "sha256": "a5bc38a2dda813f814b7b9df150e7b6bc0dc5ca7eadec0eca28bcc946e4fb5d2"
+    },
+    {
+      "id": "emoji_ninja_10",
+      "file": "e_10.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/ninja/e_10.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 10240,
+      "sha256": "8043f5b615260de211b139886abc68c3338284aaa6939b39369111bbd3df986c"
+    },
+    {
+      "id": "emoji_ninja_11",
+      "file": "e_11.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/ninja/e_11.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 11470,
+      "sha256": "3359bb5afe91a785a4cf976b270ea6da24985db1e1ed056fe8e5e5ef4602d6d8"
+    },
+    {
+      "id": "emoji_ninja_12",
+      "file": "e_12.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/ninja/e_12.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 9456,
+      "sha256": "7f2e68227debfd21ced0531d674aa66f13a2f82c501dab2a630a322f5c4d81f8"
+    }
+  ]
+}

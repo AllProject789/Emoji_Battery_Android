@@ -1,0 +1,128 @@
+{
+  "schema_version": 1,
+  "kind": "emojis",
+  "id": "football",
+  "title": "Football",
+  "items": [
+    {
+      "id": "emoji_football_01",
+      "file": "e_01.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/football/e_01.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 17822,
+      "sha256": "0cf0471513f7fb06e81242743b5e036103ae468b638caab467768577e00cbdd3"
+    },
+    {
+      "id": "emoji_football_02",
+      "file": "e_02.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/football/e_02.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 18334,
+      "sha256": "c7f9de4f3e9c13f69fd1463ca94453d26cacfb4d12397ab541c8cb60af44b313"
+    },
+    {
+      "id": "emoji_football_03",
+      "file": "e_03.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/football/e_03.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 17804,
+      "sha256": "c78d65eaa82aec14a44624dd5e4d0fc08395f12f00d10d652c60546b4fbcde91"
+    },
+    {
+      "id": "emoji_football_04",
+      "file": "e_04.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/football/e_04.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 18026,
+      "sha256": "8db841b8735e3857793c545e20aa2212f4fc3516053229c3a64f08456da03d03"
+    },
+    {
+      "id": "emoji_football_05",
+      "file": "e_05.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/football/e_05.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 12342,
+      "sha256": "a95fda2c09a78177d65b55d87cfe80500f60c02d2f87691abbdefa10b42f2a6f"
+    },
+    {
+      "id": "emoji_football_06",
+      "file": "e_06.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/football/e_06.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 17966,
+      "sha256": "804943040ca32fb84492e34bb9c441a47c8551739cff1d7b4f3da74ae7c5a313"
+    },
+    {
+      "id": "emoji_football_07",
+      "file": "e_07.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/football/e_07.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 13082,
+      "sha256": "022104f8dc26813c5f646b57312e010e7b174a51ad5c4acd3d116d4e5e70efd2"
+    },
+    {
+      "id": "emoji_football_08",
+      "file": "e_08.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/football/e_08.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 15710,
+      "sha256": "292d6f49230ad06d6e598150742008cb63439985e301cbdc6b13c1200d72b921"
+    },
+    {
+      "id": "emoji_football_09",
+      "file": "e_09.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/football/e_09.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 17608,
+      "sha256": "88c049420d6dd864af7f2e495f936dcd1a256a4edffa063b878942f76c08f5a2"
+    },
+    {
+      "id": "emoji_football_10",
+      "file": "e_10.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/football/e_10.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 13024,
+      "sha256": "aa7585c192ff70d5e0f0521284dd5900b8b2952701e65e6f4fd2a75f91ca8cb5"
+    },
+    {
+      "id": "emoji_football_11",
+      "file": "e_11.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/football/e_11.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 16516,
+      "sha256": "86539da8b06580319300aba3bfc1c7fad97d47dcfc4a395c96609089f414dd8b"
+    },
+    {
+      "id": "emoji_football_12",
+      "file": "e_12.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/football/e_12.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 15634,
+      "sha256": "20b01be905551580a1daf1c0919aa764e740cc781a31c83298d8e6cc0b90d661"
+    }
+  ]
+}

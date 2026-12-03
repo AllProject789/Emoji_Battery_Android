@@ -1,0 +1,3008 @@
+{
+  "schema_version": 1,
+  "kind": "pet_frames",
+  "id": "players",
+  "title": "Players",
+  "items": [
+    {
+      "id": "frame_players_pet_07_1",
+      "file": "pet_07_1.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_07_1.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 7064,
+      "sha256": "2a07a2533213f85a940bc83e748c35cef86986e00145bb97a045843e2a73db3c"
+    },
+    {
+      "id": "frame_players_pet_07_10",
+      "file": "pet_07_10.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_07_10.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 7094,
+      "sha256": "1eefd47ae5937e128e4dc2dcea07114acda3d4b325631eb209a597718343c20f"
+    },
+    {
+      "id": "frame_players_pet_07_11",
+      "file": "pet_07_11.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_07_11.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6082,
+      "sha256": "4b6122d9b46e937a31390b0dc807201db07480e0c40fd7393e2afb06d690daf2"
+    },
+    {
+      "id": "frame_players_pet_07_18",
+      "file": "pet_07_18.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_07_18.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6202,
+      "sha256": "0a616fe4e1caa4a16f65b0069d84a0746c0eb19549ae5398e9d73fa238637412"
+    },
+    {
+      "id": "frame_players_pet_07_19",
+      "file": "pet_07_19.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_07_19.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6658,
+      "sha256": "1ab9ce5a336738e9eac2a1a3a80b2f2f074ec53a15a30680656c4dd82ce13339"
+    },
+    {
+      "id": "frame_players_pet_07_2",
+      "file": "pet_07_2.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_07_2.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 7518,
+      "sha256": "2507fa73f85f2678e93338f8d5024dee3ac2dd6ee1520fb832bf2a02f4b8531f"
+    },
+    {
+      "id": "frame_players_pet_07_3",
+      "file": "pet_07_3.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_07_3.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 7190,
+      "sha256": "391991a2a9c59687f2dfc14dd3b4c097103b3f8afc4701a06d859b1a8047cac7"
+    },
+    {
+      "id": "frame_players_pet_07_38",
+      "file": "pet_07_38.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_07_38.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6852,
+      "sha256": "bcdf45d6815a5a05347aa4025cd1731ac6fc1e94e52be8e3ff4016d8dade011e"
+    },
+    {
+      "id": "frame_players_pet_07_39",
+      "file": "pet_07_39.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_07_39.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6586,
+      "sha256": "1cb3c71f84c11ff2ad02ef62794c1474ba2ffcdff8ae5d1dd25b54bc6d7c1118"
+    },
+    {
+      "id": "frame_players_pet_07_40",
+      "file": "pet_07_40.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_07_40.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 7632,
+      "sha256": "182f8c278fd978daf171d2d28feaa6248accc3a8a6a99547eaf242bd8aca259a"
+    },
+    {
+      "id": "frame_players_pet_07_41",
+      "file": "pet_07_41.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_07_41.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 7358,
+      "sha256": "3f033bab757d78e6b67c6dcbe3cb95f0adfbc1d9fdab265ed7ed8763471f8d46"
+    },
+    {
+      "id": "frame_players_pet_07_42",
+      "file": "pet_07_42.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_07_42.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6670,
+      "sha256": "f4a683414c1f7b5e6f50ac1349f290e1e778c8463bfae4e1aaad58c9babc7558"
+    },
+    {
+      "id": "frame_players_pet_08_1",
+      "file": "pet_08_1.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_08_1.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 7676,
+      "sha256": "17b30d3523b7a600f9eca1e42cb897966b593c7abf38af5920658dd8ec929617"
+    },
+    {
+      "id": "frame_players_pet_08_10",
+      "file": "pet_08_10.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_08_10.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 7936,
+      "sha256": "39d2f95eb2523e16626b7f03e15ef32155d7735ad6ac6422dfe48b08274ced8e"
+    },
+    {
+      "id": "frame_players_pet_08_11",
+      "file": "pet_08_11.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_08_11.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5944,
+      "sha256": "5a02a9956cb8db5d0b9f8024c94eb9b940265f227ada6df45cd0df5192f02c7f"
+    },
+    {
+      "id": "frame_players_pet_08_18",
+      "file": "pet_08_18.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_08_18.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5792,
+      "sha256": "b765568a58455daee540711e692ecc2976ea8d2327350d5d888ff419d79a7a92"
+    },
+    {
+      "id": "frame_players_pet_08_19",
+      "file": "pet_08_19.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_08_19.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 7062,
+      "sha256": "b7d0516ff817677ad31111dfd64248cd151926d0dc605520c5b16309257f6137"
+    },
+    {
+      "id": "frame_players_pet_08_2",
+      "file": "pet_08_2.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_08_2.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 7770,
+      "sha256": "43df15a19e433624414f885f768e41af28971cf768f747ad32cce89c228fe239"
+    },
+    {
+      "id": "frame_players_pet_08_3",
+      "file": "pet_08_3.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_08_3.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 7326,
+      "sha256": "c32811b9b047bd02823b2c355f290d6e4f7d27ac5c6b0c5ec633ab6d32a79474"
+    },
+    {
+      "id": "frame_players_pet_08_38",
+      "file": "pet_08_38.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_08_38.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6604,
+      "sha256": "61de00ab7129e24304b612be5eaa300fbeeadedc4067e8807bbcffa155e0b067"
+    },
+    {
+      "id": "frame_players_pet_08_39",
+      "file": "pet_08_39.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_08_39.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 7148,
+      "sha256": "42e4f5eda58e89a0721780e43b94a44c443ab228f84a3c55e7578fddec19dfed"
+    },
+    {
+      "id": "frame_players_pet_08_40",
+      "file": "pet_08_40.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_08_40.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 7616,
+      "sha256": "79a86fb025dd059c7a201209603c424d1813c9f031172c74a6ba71fa24360db5"
+    },
+    {
+      "id": "frame_players_pet_08_41",
+      "file": "pet_08_41.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_08_41.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6136,
+      "sha256": "1ddb396624912eb61ea987df8f41c81c0c482d20708c4ea4257aeb537410078d"
+    },
+    {
+      "id": "frame_players_pet_08_42",
+      "file": "pet_08_42.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_08_42.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6464,
+      "sha256": "65738f9244cb54833c80a0f414596f2ebfc50e044454d4531e1566021dabb0cd"
+    },
+    {
+      "id": "frame_players_pet_09_1",
+      "file": "pet_09_1.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_09_1.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5392,
+      "sha256": "289d314dd19ec70e8b3172828bd6db28b453a05d316b8fe9dbf24f3fe47ed1f1"
+    },
+    {
+      "id": "frame_players_pet_09_10",
+      "file": "pet_09_10.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_09_10.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5044,
+      "sha256": "77a15e4fb56c28e26ce1144b69fbd1bacc8e592793b4400b451c0da3bf5dd9d4"
+    },
+    {
+      "id": "frame_players_pet_09_11",
+      "file": "pet_09_11.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_09_11.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4094,
+      "sha256": "c7139d81364c7c3f4580b2da0b8a0943e63ccdcc77181ce7b5a44ecd52b9951b"
+    },
+    {
+      "id": "frame_players_pet_09_18",
+      "file": "pet_09_18.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_09_18.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4356,
+      "sha256": "9f8a65fa7af95b21610f124cba3c09bc417cc35d8827129cea40e04610d94eaf"
+    },
+    {
+      "id": "frame_players_pet_09_19",
+      "file": "pet_09_19.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_09_19.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4476,
+      "sha256": "5f68a0ef2a0ea6e84c840add86aeffed91228dde6452292eaa415958695d718f"
+    },
+    {
+      "id": "frame_players_pet_09_2",
+      "file": "pet_09_2.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_09_2.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5620,
+      "sha256": "212dfb43d921b50fe996d01372123fdd9c93bae61afb568a6cae47afb340a893"
+    },
+    {
+      "id": "frame_players_pet_09_3",
+      "file": "pet_09_3.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_09_3.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4752,
+      "sha256": "38758c836e84d70a227e99a3ded0c3beef5a2622b3682dcb0062217c40929ca1"
+    },
+    {
+      "id": "frame_players_pet_09_38",
+      "file": "pet_09_38.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_09_38.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4884,
+      "sha256": "008f6c44e834d3c5cb9e20224ca4b9e1b8500e3e269b9e4bb636f40ff1838186"
+    },
+    {
+      "id": "frame_players_pet_09_39",
+      "file": "pet_09_39.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_09_39.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4568,
+      "sha256": "387ae9d66d2d882fe83ba7384d861ba92186f2f186c4f688516ef939783b9599"
+    },
+    {
+      "id": "frame_players_pet_09_40",
+      "file": "pet_09_40.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_09_40.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4772,
+      "sha256": "ccc12fdc8899e422d657e34fe58aaa533eb2b3e5b7ceaad0e4b5744f0009f3fd"
+    },
+    {
+      "id": "frame_players_pet_09_41",
+      "file": "pet_09_41.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_09_41.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4722,
+      "sha256": "2af78c98bc2e7190763dad02a6b13d1039cefec44fb248314350f9f84bb20a8d"
+    },
+    {
+      "id": "frame_players_pet_09_42",
+      "file": "pet_09_42.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_09_42.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5064,
+      "sha256": "a91a58cc895b22d045e98a7b66e05e7cbaba576579d84607a42912cdbd27d420"
+    },
+    {
+      "id": "frame_players_pet_10_1",
+      "file": "pet_10_1.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_10_1.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6876,
+      "sha256": "51ca29a7519d9937c14e97d933b473cd66b32d1b3cd6053390213cee5f5760c5"
+    },
+    {
+      "id": "frame_players_pet_10_10",
+      "file": "pet_10_10.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_10_10.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6838,
+      "sha256": "925b8e49b38b7a8aaa23e76dc26a31cec4cb1ad3f4d3a42079f56854f84b5da9"
+    },
+    {
+      "id": "frame_players_pet_10_11",
+      "file": "pet_10_11.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_10_11.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5364,
+      "sha256": "1da68ad869963bd8c051487893643b4f2d06d9f93e2b87edabac071bdd2e5508"
+    },
+    {
+      "id": "frame_players_pet_10_18",
+      "file": "pet_10_18.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_10_18.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4758,
+      "sha256": "ca9c7867baaa3cda6e812f47ae2037ecf88834879b16d879b1bfa3f8e1271dea"
+    },
+    {
+      "id": "frame_players_pet_10_19",
+      "file": "pet_10_19.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_10_19.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5492,
+      "sha256": "42610e6ae3c7d73fc558be5d420977a0ae9b83faf492320a24f053c8795fa3bf"
+    },
+    {
+      "id": "frame_players_pet_10_2",
+      "file": "pet_10_2.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_10_2.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 7108,
+      "sha256": "635884fd71b221b306d1d285cb34223292ab0849e0b8daaa8dd62a39131d8d43"
+    },
+    {
+      "id": "frame_players_pet_10_3",
+      "file": "pet_10_3.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_10_3.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6562,
+      "sha256": "943c8498e3b534efce3a3b8bcb064e535c76da17b274e354d80e0650eeb10fd5"
+    },
+    {
+      "id": "frame_players_pet_10_38",
+      "file": "pet_10_38.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_10_38.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6396,
+      "sha256": "99e4a4f63a7b9fc19a39144cef5db9f318950b1b36702a4c33b31d8bd692a588"
+    },
+    {
+      "id": "frame_players_pet_10_39",
+      "file": "pet_10_39.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_10_39.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6764,
+      "sha256": "b6165d3817e404716045f79e607b3b6a0ce0563cc3607907fb8209b235cca33b"
+    },
+    {
+      "id": "frame_players_pet_10_40",
+      "file": "pet_10_40.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_10_40.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5700,
+      "sha256": "ea0ffcb66406e5fdefdef068ab32092a02efb2ab946a2ff7aaafa51a1f7a67f9"
+    },
+    {
+      "id": "frame_players_pet_10_41",
+      "file": "pet_10_41.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_10_41.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5774,
+      "sha256": "641f20ebb792c81afc6708f11e6f948e0c4a3b1fd0ccb22a86103d23d88ec573"
+    },
+    {
+      "id": "frame_players_pet_10_42",
+      "file": "pet_10_42.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_10_42.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6682,
+      "sha256": "927e87ffaad781db873f7a44d34d70e5d032dbd45a244b8ebee2abf627860134"
+    },
+    {
+      "id": "frame_players_pet_11_1",
+      "file": "pet_11_1.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_11_1.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4762,
+      "sha256": "95aa2952f8ea57d0459c6aa04d2b22fb4875ab4c6014e20bc4eafdab0c69b00a"
+    },
+    {
+      "id": "frame_players_pet_11_10",
+      "file": "pet_11_10.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_11_10.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4984,
+      "sha256": "2d6fde93f010c710b15420cb662c9d1f7c4c54e495f25fbf46ff589c92446922"
+    },
+    {
+      "id": "frame_players_pet_11_11",
+      "file": "pet_11_11.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_11_11.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 3558,
+      "sha256": "f4f17bc8a1c4156f02f081eff1d9c0dd6a12e742e2edcb2dc072fdf3dcafb5bb"
+    },
+    {
+      "id": "frame_players_pet_11_18",
+      "file": "pet_11_18.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_11_18.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 3472,
+      "sha256": "5948f5601f05a93d1313dbad773654dac813e4bc071d7f4cb22d68343f119dd9"
+    },
+    {
+      "id": "frame_players_pet_11_19",
+      "file": "pet_11_19.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_11_19.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4408,
+      "sha256": "ba198d0585ae0ef44e65f537378dc9aec65219b8fbd780371bf28c0cba9b17d3"
+    },
+    {
+      "id": "frame_players_pet_11_2",
+      "file": "pet_11_2.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_11_2.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5390,
+      "sha256": "390e22735e68980d2f458494f437938bbb0f76f9d03465576e8ee6a4661733bb"
+    },
+    {
+      "id": "frame_players_pet_11_3",
+      "file": "pet_11_3.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_11_3.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4662,
+      "sha256": "646fe6cf6330a3d01d5e81e9dd128695f338f4f660be925d2537e7c4c603d796"
+    },
+    {
+      "id": "frame_players_pet_11_38",
+      "file": "pet_11_38.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_11_38.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4750,
+      "sha256": "be3836e366cb7b1ea194480d5df1bf49c3a3ff91a7b8815180b4c2f463236424"
+    },
+    {
+      "id": "frame_players_pet_11_39",
+      "file": "pet_11_39.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_11_39.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4592,
+      "sha256": "0d8174c76536a549bed74bac1779a59ee45bf89eddb070add6da4a8def1fb295"
+    },
+    {
+      "id": "frame_players_pet_11_40",
+      "file": "pet_11_40.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_11_40.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4136,
+      "sha256": "a3dadfb62a84f128b84de4a214b370fca5e72ab706634737e10098e6f9ebb1f6"
+    },
+    {
+      "id": "frame_players_pet_11_41",
+      "file": "pet_11_41.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_11_41.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 3988,
+      "sha256": "206dc16371dcb6bc7740d0b2cf555a4e3ce840f5bca173cb73e27db2a03b878d"
+    },
+    {
+      "id": "frame_players_pet_11_42",
+      "file": "pet_11_42.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_11_42.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4230,
+      "sha256": "0def6974632fc54748887e8d1aa84e35e7c127a7c9eca4ffa17aef4feefd0312"
+    },
+    {
+      "id": "frame_players_pet_12_1",
+      "file": "pet_12_1.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_12_1.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5520,
+      "sha256": "520e8a7f1b5d8cc750fba3587479ca80fc4966340be3fe3ee28eabb53856a6a1"
+    },
+    {
+      "id": "frame_players_pet_12_10",
+      "file": "pet_12_10.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_12_10.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5816,
+      "sha256": "512853d01525dbbd7b09287d2e8bca167283f1b4dc31ace453944baed5e618d0"
+    },
+    {
+      "id": "frame_players_pet_12_11",
+      "file": "pet_12_11.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_12_11.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5632,
+      "sha256": "ce028afe209c98e19a259b25b16388c39ebc7248fe0fb25f2c846f84db41f2d9"
+    },
+    {
+      "id": "frame_players_pet_12_18",
+      "file": "pet_12_18.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_12_18.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4696,
+      "sha256": "bca382e922d10de81078e197af18ad5fca7378e05b3a41ab847631cf860a79da"
+    },
+    {
+      "id": "frame_players_pet_12_19",
+      "file": "pet_12_19.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_12_19.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5342,
+      "sha256": "5e8521f887bf93c32701e996701726e72092c2e3c5395a0663f7e973921dcc94"
+    },
+    {
+      "id": "frame_players_pet_12_2",
+      "file": "pet_12_2.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_12_2.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6310,
+      "sha256": "b1911a71068fc47defedaf3e22186fb6f055b2fa24ae6e2f96743aae20f8df6e"
+    },
+    {
+      "id": "frame_players_pet_12_3",
+      "file": "pet_12_3.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_12_3.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5652,
+      "sha256": "416fb59c7456fd43a252d0e8c7d61673a22a459fccf5f951ab792d9b3951dc07"
+    },
+    {
+      "id": "frame_players_pet_12_38",
+      "file": "pet_12_38.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_12_38.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6938,
+      "sha256": "481544113104833308fe2b180a091bb5c60f42b3c7658d9dac2119c65c723736"
+    },
+    {
+      "id": "frame_players_pet_12_39",
+      "file": "pet_12_39.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_12_39.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5566,
+      "sha256": "0c776b4626bce0ce4c3694eb4293163ab15f87aca9a5d2cd3bdb934b6770b05e"
+    },
+    {
+      "id": "frame_players_pet_12_40",
+      "file": "pet_12_40.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_12_40.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4944,
+      "sha256": "1e93512ef7e25bfd9512ccb2886aeb9cc602fca0d7a48efb27156fbd35715e03"
+    },
+    {
+      "id": "frame_players_pet_12_41",
+      "file": "pet_12_41.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_12_41.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6268,
+      "sha256": "184546da97daac414cd3665d8aa60c2a81572ae2ce548cc9f64ed5496f09cdc4"
+    },
+    {
+      "id": "frame_players_pet_12_42",
+      "file": "pet_12_42.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_12_42.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5580,
+      "sha256": "a48891c72326789250ebe306893aef718966bc8490ee7038b3cd5490a3643a05"
+    },
+    {
+      "id": "frame_players_pet_13_1",
+      "file": "pet_13_1.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_13_1.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4678,
+      "sha256": "4c50418951ecbdceb22d94b3d8507fd967abd2e295cf29025e1b1aac61715745"
+    },
+    {
+      "id": "frame_players_pet_13_10",
+      "file": "pet_13_10.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_13_10.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4640,
+      "sha256": "79848f14dec7ec6b8bd5181a6a8c00587f763541b6e659805d99a0179dc4a8b4"
+    },
+    {
+      "id": "frame_players_pet_13_11",
+      "file": "pet_13_11.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_13_11.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 3820,
+      "sha256": "2d83acdfe8f8d70327003b675e5b8b8f0d4999f3cd52269ff8801acefb651782"
+    },
+    {
+      "id": "frame_players_pet_13_18",
+      "file": "pet_13_18.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_13_18.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 3894,
+      "sha256": "851719f1a4822c60cd41c07d23591b604c877ae5f24c0910d568c53b4ee84f75"
+    },
+    {
+      "id": "frame_players_pet_13_19",
+      "file": "pet_13_19.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_13_19.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4334,
+      "sha256": "06ee2d5965bcffe7ee4b5ef8e4b42d89e4fd686dd3667b4085f0f2b4591ecdcb"
+    },
+    {
+      "id": "frame_players_pet_13_2",
+      "file": "pet_13_2.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_13_2.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5172,
+      "sha256": "75b6cad1cf0d650525887081fbdc244a60df35c51df4f7e530d6731b5a59de64"
+    },
+    {
+      "id": "frame_players_pet_13_3",
+      "file": "pet_13_3.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_13_3.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 3790,
+      "sha256": "4c3bf6f41598faa9ec5ad0ff84edf7576da72d4af19cd977985ae0b318dbff31"
+    },
+    {
+      "id": "frame_players_pet_13_38",
+      "file": "pet_13_38.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_13_38.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4886,
+      "sha256": "e6a064338395d72c126d70660eb36d3cbb4f20a448b890e7927cb69f255f16e6"
+    },
+    {
+      "id": "frame_players_pet_13_39",
+      "file": "pet_13_39.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_13_39.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4500,
+      "sha256": "d29557abb22f36ccdaadde60faffba565cccaf9937a1f6a19fa76bc000cc290c"
+    },
+    {
+      "id": "frame_players_pet_13_40",
+      "file": "pet_13_40.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_13_40.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4434,
+      "sha256": "daedaa855843bde852062ab2a550f2f8bdcc393a3f52fe5146146beb076fa1bc"
+    },
+    {
+      "id": "frame_players_pet_13_41",
+      "file": "pet_13_41.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_13_41.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4008,
+      "sha256": "0f6d2b774cb8887c8289edcb8f2ddb15c5359ba20269cac3b039dc14998c45dd"
+    },
+    {
+      "id": "frame_players_pet_13_42",
+      "file": "pet_13_42.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_13_42.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4716,
+      "sha256": "c5688577f6e1a313fd832e7321c8ebc2ea71735e15aa9e4b30109232f8e6e3e1"
+    },
+    {
+      "id": "frame_players_pet_14_1",
+      "file": "pet_14_1.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_14_1.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 3694,
+      "sha256": "2221c12ca23700f3d9552e5a28c624bad01c3b6135865588663d9a7a9370db99"
+    },
+    {
+      "id": "frame_players_pet_14_10",
+      "file": "pet_14_10.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_14_10.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4092,
+      "sha256": "afa29d66e1110145a7fc303b9895bec4dc2b4790042df35daca49811c1d77f7d"
+    },
+    {
+      "id": "frame_players_pet_14_11",
+      "file": "pet_14_11.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_14_11.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 3720,
+      "sha256": "a6beb2f3616e409f4aa640c81749f438be12342cc457761aa7de6473ae6c5a03"
+    },
+    {
+      "id": "frame_players_pet_14_18",
+      "file": "pet_14_18.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_14_18.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 3782,
+      "sha256": "bbfcff6f032ad8e64b8087e47562707e021d856228cca55d98dc94c82a810c26"
+    },
+    {
+      "id": "frame_players_pet_14_19",
+      "file": "pet_14_19.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_14_19.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4106,
+      "sha256": "dee9724d386f2fbe4434d00f08d0cf14ad40073ae03a88811548e13529616f31"
+    },
+    {
+      "id": "frame_players_pet_14_2",
+      "file": "pet_14_2.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_14_2.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4334,
+      "sha256": "654cdf579940cec200526806af555edf14afbf815bab79e9a324a981e5c79905"
+    },
+    {
+      "id": "frame_players_pet_14_3",
+      "file": "pet_14_3.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_14_3.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 3710,
+      "sha256": "10dc8323f89d719828e6fb94892e4fc55a4c68ed59c7167bd9c630601b71588b"
+    },
+    {
+      "id": "frame_players_pet_14_38",
+      "file": "pet_14_38.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_14_38.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4668,
+      "sha256": "9737ea67e2edfb0ed51a1da790de6410656c3299472e993c697e532b8b320651"
+    },
+    {
+      "id": "frame_players_pet_14_39",
+      "file": "pet_14_39.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_14_39.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4210,
+      "sha256": "ad2c8a0adc42b8d9b4e5f04ddfa856b3ddc7dff3fbf96a8866a72062b17143a9"
+    },
+    {
+      "id": "frame_players_pet_14_40",
+      "file": "pet_14_40.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_14_40.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 3832,
+      "sha256": "98f9619f4dbcaeb99b95af77fa1a9fbea38d9d70e3dd58f561f5b3d694d28ee2"
+    },
+    {
+      "id": "frame_players_pet_14_41",
+      "file": "pet_14_41.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_14_41.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 3946,
+      "sha256": "fcc9939688ddff1d66f024ce496a2b2560943f86f812726308cb4a3f43564e21"
+    },
+    {
+      "id": "frame_players_pet_14_42",
+      "file": "pet_14_42.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_14_42.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4252,
+      "sha256": "c83cb25f68d2330cc8a1793d050c9e72815599cc3be58c4a598a1521446633f5"
+    },
+    {
+      "id": "frame_players_pet_15_1",
+      "file": "pet_15_1.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_15_1.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5872,
+      "sha256": "cd91115804717f66f08e14bc4bba8e75236961dd3e7246f5f0f535a3fb90a12e"
+    },
+    {
+      "id": "frame_players_pet_15_10",
+      "file": "pet_15_10.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_15_10.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6140,
+      "sha256": "1815352348fcd2634ccc9a81e4c4a6b37e36cf537288a775e1beb0855188b541"
+    },
+    {
+      "id": "frame_players_pet_15_11",
+      "file": "pet_15_11.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_15_11.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4812,
+      "sha256": "96aa6f04d36efeea6dbabd3f59210b258a0c203db5234d0f061acdd82668b349"
+    },
+    {
+      "id": "frame_players_pet_15_18",
+      "file": "pet_15_18.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_15_18.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4920,
+      "sha256": "369593ad45550c2e1b6fcd95f05fdb4a956a8edcbdd42ac382c372f572362160"
+    },
+    {
+      "id": "frame_players_pet_15_19",
+      "file": "pet_15_19.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_15_19.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5310,
+      "sha256": "ad406e92919c4424e5f73ffe8caeceb9c27cc122b3d02aca52d3730842ec60a7"
+    },
+    {
+      "id": "frame_players_pet_15_2",
+      "file": "pet_15_2.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_15_2.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6446,
+      "sha256": "5aaebe064e82623a59de3970572edd9e88c6da81d113ad353ce981dc4ffa7c69"
+    },
+    {
+      "id": "frame_players_pet_15_3",
+      "file": "pet_15_3.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_15_3.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5382,
+      "sha256": "843b79267304343d60ad8cae3b83695f40068c43929682544af0789eaa0e35a9"
+    },
+    {
+      "id": "frame_players_pet_15_38",
+      "file": "pet_15_38.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_15_38.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5352,
+      "sha256": "01f0347c9a922bf869c91c4bfe39e7b04a2fb631cd93d293616f9ff5a2ac4fb4"
+    },
+    {
+      "id": "frame_players_pet_15_39",
+      "file": "pet_15_39.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_15_39.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5428,
+      "sha256": "b720e10386bb452145685d2ee0d9d93353b6c169abbb287c5751304c4c07e8c6"
+    },
+    {
+      "id": "frame_players_pet_15_40",
+      "file": "pet_15_40.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_15_40.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5002,
+      "sha256": "8e862192556631196f102b9fc71ba8373a197069e84752705c1f3fe929492f0e"
+    },
+    {
+      "id": "frame_players_pet_15_41",
+      "file": "pet_15_41.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_15_41.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5060,
+      "sha256": "779a48033a2f449ea0d1dc3fb3990c9061a82070d1b9cc0f029436458a47a0d2"
+    },
+    {
+      "id": "frame_players_pet_15_42",
+      "file": "pet_15_42.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_15_42.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5424,
+      "sha256": "6eceb49bfff288f5203f82dd2f5270aed58e3768e1feda30b853f1ca6398e2f5"
+    },
+    {
+      "id": "frame_players_pet_16_1",
+      "file": "pet_16_1.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_16_1.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5344,
+      "sha256": "9c3d33504be6ad5e555a250e08bd27e7d6ee7d5963380b2560ded42a39ad6658"
+    },
+    {
+      "id": "frame_players_pet_16_10",
+      "file": "pet_16_10.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_16_10.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5180,
+      "sha256": "39d10167ac73cb1a7e3cfd82f02a57afee4d5b8a73e6b269adbcdf7fb8f34ef4"
+    },
+    {
+      "id": "frame_players_pet_16_11",
+      "file": "pet_16_11.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_16_11.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4060,
+      "sha256": "ac3867b8399f8067cb776f48335f6c3fc2817ff6e162fb26bfa3ce3aed937f07"
+    },
+    {
+      "id": "frame_players_pet_16_18",
+      "file": "pet_16_18.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_16_18.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4118,
+      "sha256": "62ef3e2b85ef64170af0fab88a85aed51b06a0adb95a313d38561757d8535b7b"
+    },
+    {
+      "id": "frame_players_pet_16_19",
+      "file": "pet_16_19.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_16_19.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4572,
+      "sha256": "c643a1ef1468dde037d1de4215abdb0f72c604fe66421279c27306fd58c41dcd"
+    },
+    {
+      "id": "frame_players_pet_16_2",
+      "file": "pet_16_2.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_16_2.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5630,
+      "sha256": "2912bdf7ff5c258e22cfe22a3beb6b309ded0f044ee2f20c7e167381da86bc52"
+    },
+    {
+      "id": "frame_players_pet_16_3",
+      "file": "pet_16_3.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_16_3.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5246,
+      "sha256": "9b665b4faf528052025eb56a7163a076959618685d2553a57f4184472800a084"
+    },
+    {
+      "id": "frame_players_pet_16_38",
+      "file": "pet_16_38.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_16_38.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4806,
+      "sha256": "a7b9a93df6698f3de5a2cd44f2f2bbef7f6246e59bd56ad3dc7c522d204cedcc"
+    },
+    {
+      "id": "frame_players_pet_16_39",
+      "file": "pet_16_39.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_16_39.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4404,
+      "sha256": "89a0603cf7f33873fa462b21c51946c11e9cde8d86ed5a6f87ee0d850b772241"
+    },
+    {
+      "id": "frame_players_pet_16_40",
+      "file": "pet_16_40.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_16_40.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4596,
+      "sha256": "b4c46996438eae7e37e52da6a5064938fa6464b34ebfd7592d84e598874c9eb7"
+    },
+    {
+      "id": "frame_players_pet_16_41",
+      "file": "pet_16_41.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_16_41.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4464,
+      "sha256": "c0b0d2705cb3954d975cb7d0a7d02c4828628a6a873385ad63ef541a606429af"
+    },
+    {
+      "id": "frame_players_pet_16_42",
+      "file": "pet_16_42.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_16_42.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4704,
+      "sha256": "9520f3efbb9add4a4d55989c16a40d303c1143cb79b903f2a566cedefcc8872b"
+    },
+    {
+      "id": "frame_players_pet_17_1",
+      "file": "pet_17_1.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_17_1.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4596,
+      "sha256": "60af2d3cad28223b9276b59a6426188492d252fb08d9afd08ff15d0427aaf000"
+    },
+    {
+      "id": "frame_players_pet_17_10",
+      "file": "pet_17_10.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_17_10.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4530,
+      "sha256": "5b0a4dd0dbb55359836dff0ca2301590b6218675846906fdc11f35975568942f"
+    },
+    {
+      "id": "frame_players_pet_17_11",
+      "file": "pet_17_11.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_17_11.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4128,
+      "sha256": "5bb379cc5e4a5b82d961e641c8d87dcc4292cfb67612db02fdf9747b870bdd2e"
+    },
+    {
+      "id": "frame_players_pet_17_18",
+      "file": "pet_17_18.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_17_18.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4092,
+      "sha256": "6d9637a941c0a915e8b5ca543a2ddd4530ecc9911f6dce29321507723fcaff90"
+    },
+    {
+      "id": "frame_players_pet_17_19",
+      "file": "pet_17_19.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_17_19.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4304,
+      "sha256": "07b526e4121bcfc3be5537ecdddc6f2d23b79f4b4fb60ab5e594094072c0c7ab"
+    },
+    {
+      "id": "frame_players_pet_17_2",
+      "file": "pet_17_2.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_17_2.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4872,
+      "sha256": "118d5440652427f4cec6963803beccecd4b7ba246810e49a7c2a07cc5fa75e11"
+    },
+    {
+      "id": "frame_players_pet_17_3",
+      "file": "pet_17_3.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_17_3.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 3902,
+      "sha256": "4889c65dd1a3832cece8f93f6eb0801d8a31a91edc0255983a059dc5fdf66649"
+    },
+    {
+      "id": "frame_players_pet_17_38",
+      "file": "pet_17_38.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_17_38.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5292,
+      "sha256": "70347804c0fc5f23098342ad71bb317dd5bf0aa90dfe4de22cfc785b0ec88b72"
+    },
+    {
+      "id": "frame_players_pet_17_39",
+      "file": "pet_17_39.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_17_39.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4556,
+      "sha256": "95e757f85ef1d20fde7a3c640103ea589897d91245e70638e595a5bdf31a849b"
+    },
+    {
+      "id": "frame_players_pet_17_40",
+      "file": "pet_17_40.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_17_40.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4498,
+      "sha256": "e57b63c134dcaf75cc4c7480de81f0fc6d672801b48b604098859f89123aaba1"
+    },
+    {
+      "id": "frame_players_pet_17_41",
+      "file": "pet_17_41.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_17_41.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4482,
+      "sha256": "4712ac00b33ea9af96518fadb35e468790e07003f507a579a4141e86beb9c185"
+    },
+    {
+      "id": "frame_players_pet_17_42",
+      "file": "pet_17_42.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_17_42.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4694,
+      "sha256": "299050e02b231c166d68fce9b98ad233e42768c67731bd4616d5267e93dab546"
+    },
+    {
+      "id": "frame_players_pet_18_1",
+      "file": "pet_18_1.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_18_1.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5570,
+      "sha256": "e192729d89e710298bf488fec19d40730d64a6362b95ce5218a7e0cb1327a452"
+    },
+    {
+      "id": "frame_players_pet_18_10",
+      "file": "pet_18_10.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_18_10.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5786,
+      "sha256": "7a3a580d53baf41d0ad490448bef173375225260b53fbd2835e978140e676ec3"
+    },
+    {
+      "id": "frame_players_pet_18_11",
+      "file": "pet_18_11.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_18_11.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4838,
+      "sha256": "f596c96b081a5b3dcf7191c43a715b85fd84f7395715861f791112bb94c21843"
+    },
+    {
+      "id": "frame_players_pet_18_18",
+      "file": "pet_18_18.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_18_18.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4266,
+      "sha256": "bf7567db3dc89cc1b9e1cdd259fbbdafb42a03637a0ff90d1c9a168ae130fc3b"
+    },
+    {
+      "id": "frame_players_pet_18_19",
+      "file": "pet_18_19.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_18_19.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5246,
+      "sha256": "1ee02716ebe0a1756e44fe41e5e8e2518eea071a87ce176bccf5cdf4595d5040"
+    },
+    {
+      "id": "frame_players_pet_18_2",
+      "file": "pet_18_2.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_18_2.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6228,
+      "sha256": "9444f6b98b5b83e8d716787abb3bdb40dccdcc77f86c245c6c0f21d663811df1"
+    },
+    {
+      "id": "frame_players_pet_18_3",
+      "file": "pet_18_3.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_18_3.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5534,
+      "sha256": "f187700b7728307f737d236eb00c2213afa9a86d18a8b8e26b62ad851fcf8234"
+    },
+    {
+      "id": "frame_players_pet_18_38",
+      "file": "pet_18_38.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_18_38.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5304,
+      "sha256": "e98fd28a1864a3d69ff833d8a805c8099d9976f9e9cb5066fc5a6daf92204fa4"
+    },
+    {
+      "id": "frame_players_pet_18_39",
+      "file": "pet_18_39.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_18_39.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4798,
+      "sha256": "5c3c118bab3a7903a8dcbe40f3a129104ad52a841a6d05af511ba5a1334ff7e0"
+    },
+    {
+      "id": "frame_players_pet_18_40",
+      "file": "pet_18_40.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_18_40.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5034,
+      "sha256": "3219d1c45da744185ee932ae754b976d25a8bc0a94d5d3a25f328bcb5171b8c8"
+    },
+    {
+      "id": "frame_players_pet_18_41",
+      "file": "pet_18_41.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_18_41.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4532,
+      "sha256": "266686e9b8f57fabfff0092db19b5aff36796863ccc28a58e1a1f40908fbee52"
+    },
+    {
+      "id": "frame_players_pet_18_42",
+      "file": "pet_18_42.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_18_42.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4956,
+      "sha256": "7a98246888f3a4b3bf3908c46e8bfc354f3c37f4c24493b6bc4cd093640af887"
+    },
+    {
+      "id": "frame_players_pet_19_1",
+      "file": "pet_19_1.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_19_1.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6042,
+      "sha256": "e8e9f63ba1343fd74171101c5ea69d8b87a03a5e7e198b3afb1a14d8a9c9341b"
+    },
+    {
+      "id": "frame_players_pet_19_10",
+      "file": "pet_19_10.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_19_10.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5852,
+      "sha256": "d7a24b8b8587267dbdb782aa1e8df69ab503091cf8c18baa3d52b7c2112f931d"
+    },
+    {
+      "id": "frame_players_pet_19_11",
+      "file": "pet_19_11.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_19_11.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4886,
+      "sha256": "cae9ff39fe10488e6110ce14da8dd5ef4d3a4eed27fd6f9aa4b78586ba3f5efc"
+    },
+    {
+      "id": "frame_players_pet_19_18",
+      "file": "pet_19_18.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_19_18.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4630,
+      "sha256": "f510cfa72658324e0607f9b370bc83d163659448a31e7fb0cf02e023383ebbeb"
+    },
+    {
+      "id": "frame_players_pet_19_19",
+      "file": "pet_19_19.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_19_19.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5032,
+      "sha256": "7d123c885fc56252660d5956ac260ea8d82cbf2cb3eefc9529a43644a85daa26"
+    },
+    {
+      "id": "frame_players_pet_19_2",
+      "file": "pet_19_2.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_19_2.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5980,
+      "sha256": "3259d6322de4c5246a65f31e8937e49341713f6e9050ab45e0afb46208549a4e"
+    },
+    {
+      "id": "frame_players_pet_19_3",
+      "file": "pet_19_3.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_19_3.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5944,
+      "sha256": "fd0acd31ce79999c4d01c1481282b825c57a62256ee6b24473a870fcdcd0eea5"
+    },
+    {
+      "id": "frame_players_pet_19_38",
+      "file": "pet_19_38.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_19_38.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5994,
+      "sha256": "9ac046f7b7eb3031de22f07b121bcb1c56bd42b4deff70ab0d9eaca566bd7d06"
+    },
+    {
+      "id": "frame_players_pet_19_39",
+      "file": "pet_19_39.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_19_39.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5462,
+      "sha256": "983f746d2159926ec36e9e030d4c51147f31dabcfa0be929fcb8546709537411"
+    },
+    {
+      "id": "frame_players_pet_19_40",
+      "file": "pet_19_40.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_19_40.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6278,
+      "sha256": "392153ccb3596cbe96e406f674d41e7178af1f1fe9b0687b3db0003ade286a82"
+    },
+    {
+      "id": "frame_players_pet_19_41",
+      "file": "pet_19_41.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_19_41.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5792,
+      "sha256": "73ff4c93e844601b13989937553d80929fbf7a0a874332fbbb9fa8ffcb974952"
+    },
+    {
+      "id": "frame_players_pet_19_42",
+      "file": "pet_19_42.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_19_42.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5956,
+      "sha256": "6eb026a9f641424e4470740611a18a6335e7b5b36cfcba5c7aaeadb2d53f483e"
+    },
+    {
+      "id": "frame_players_pet_20_1",
+      "file": "pet_20_1.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_20_1.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6274,
+      "sha256": "b20afab753f03ebbe3b7ae2e461c336aa66b040f8923a2dc0f670a3a03459e27"
+    },
+    {
+      "id": "frame_players_pet_20_10",
+      "file": "pet_20_10.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_20_10.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6534,
+      "sha256": "cd9a7098976fb9ad1155f3303fc656f0bf670aff3a05cc27634cbc4edc58a6aa"
+    },
+    {
+      "id": "frame_players_pet_20_11",
+      "file": "pet_20_11.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_20_11.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5296,
+      "sha256": "f7a30c0384289cbb494f7a5a37052ba5d3098d2d7f6c715bd999472103fcd8cd"
+    },
+    {
+      "id": "frame_players_pet_20_18",
+      "file": "pet_20_18.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_20_18.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5318,
+      "sha256": "92c568f28fc7431e0e7b4836510c915df5411240f0c4cbaefaf7b24d288918f6"
+    },
+    {
+      "id": "frame_players_pet_20_19",
+      "file": "pet_20_19.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_20_19.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6312,
+      "sha256": "6cffeddd48e60427bdc572ac255607fb25a06e756838c78c67c57552fc56fbc2"
+    },
+    {
+      "id": "frame_players_pet_20_2",
+      "file": "pet_20_2.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_20_2.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 7212,
+      "sha256": "204496693bc5fe6ca0481427656d0a5864fb4f7a5b6fbde7f5febc13afc56738"
+    },
+    {
+      "id": "frame_players_pet_20_3",
+      "file": "pet_20_3.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_20_3.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6124,
+      "sha256": "bb9a79e4e82bd3103386a8ef936e4f452078912dc7a7bb7f6e4f3b007e18a9bd"
+    },
+    {
+      "id": "frame_players_pet_20_38",
+      "file": "pet_20_38.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_20_38.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5960,
+      "sha256": "08068583ae32ce7af4ca6baa4259ce5907cec20bf8f066fcd918eb6cd9974c61"
+    },
+    {
+      "id": "frame_players_pet_20_39",
+      "file": "pet_20_39.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_20_39.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5828,
+      "sha256": "5de57ad6044f04bbb629435c8cd3a763a269b461c1a4c2f667bdc0fdc4fd77d3"
+    },
+    {
+      "id": "frame_players_pet_20_40",
+      "file": "pet_20_40.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_20_40.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5534,
+      "sha256": "ff187aab437c00a7a532ab647d62de0371823fd1d4313f7a17b22bde63d8dba9"
+    },
+    {
+      "id": "frame_players_pet_20_41",
+      "file": "pet_20_41.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_20_41.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5080,
+      "sha256": "c339799a00f24accc78b4c1839f305196f30d96584b458979bedeb57eb2325d8"
+    },
+    {
+      "id": "frame_players_pet_20_42",
+      "file": "pet_20_42.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_20_42.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6138,
+      "sha256": "14f165d96e85b528ff682bd928285cf57c40a2582cf1b06f1b4c183d444e53fa"
+    },
+    {
+      "id": "frame_players_pet_21_1",
+      "file": "pet_21_1.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_21_1.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4902,
+      "sha256": "5cfb7ae1ef1134528d6cd0c5ce8590c06e1e31fa93901800147ec35b8236f2c8"
+    },
+    {
+      "id": "frame_players_pet_21_10",
+      "file": "pet_21_10.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_21_10.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4962,
+      "sha256": "eea002527140b48f2195532b6c4288cd262c92e13f804109a534acf49f54c145"
+    },
+    {
+      "id": "frame_players_pet_21_11",
+      "file": "pet_21_11.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_21_11.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4314,
+      "sha256": "c664a8049a7d144837c44a608246fb2ff3d58400b29fc7137f687d0f4e39dd79"
+    },
+    {
+      "id": "frame_players_pet_21_18",
+      "file": "pet_21_18.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_21_18.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4528,
+      "sha256": "fed0d4d2f7294419459411f8738218012defda4e7007c5b700dd79da3c8e7200"
+    },
+    {
+      "id": "frame_players_pet_21_19",
+      "file": "pet_21_19.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_21_19.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4784,
+      "sha256": "e890f5206dc2154e34a14929d413435da15c51c827e3438fe5d4fd5b9fd3c4ef"
+    },
+    {
+      "id": "frame_players_pet_21_2",
+      "file": "pet_21_2.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_21_2.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5536,
+      "sha256": "a417c56f283d8ee4e424522687d8efad1898ab5a91249b5e2e7624a994a808ea"
+    },
+    {
+      "id": "frame_players_pet_21_3",
+      "file": "pet_21_3.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_21_3.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4662,
+      "sha256": "25286c858d7db9378a3be4b53a8b909750645181ff1900b67d0ac28342dc9c3e"
+    },
+    {
+      "id": "frame_players_pet_21_38",
+      "file": "pet_21_38.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_21_38.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5208,
+      "sha256": "882c3617bdc45da9505d4a93457006b4efbecdba3f3fda96151c20fd506a9104"
+    },
+    {
+      "id": "frame_players_pet_21_39",
+      "file": "pet_21_39.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_21_39.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4834,
+      "sha256": "60571c256325f572cc5eae3db62f0744af34ac9beeb5fba3f9af8713bb9d023b"
+    },
+    {
+      "id": "frame_players_pet_21_40",
+      "file": "pet_21_40.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_21_40.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4736,
+      "sha256": "a957531ca5ee2879caa3b39015d93b2b6075b190d1c8f88d1046790f9033902c"
+    },
+    {
+      "id": "frame_players_pet_21_41",
+      "file": "pet_21_41.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_21_41.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4588,
+      "sha256": "038eb82b7149fc15b53b765504997be2e0172479c958b845dfe75aeaa609cc9d"
+    },
+    {
+      "id": "frame_players_pet_21_42",
+      "file": "pet_21_42.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_21_42.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5318,
+      "sha256": "e5e8b825e46602c91acee4f7d30852fcdff60e4e6ef8cecdf619f526d08b99d9"
+    },
+    {
+      "id": "frame_players_pet_22_1",
+      "file": "pet_22_1.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_22_1.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4528,
+      "sha256": "75f7430d9d068768f9e93590b034ba8e503de34f628ef892f16845dd4125b8e6"
+    },
+    {
+      "id": "frame_players_pet_22_10",
+      "file": "pet_22_10.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_22_10.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4430,
+      "sha256": "8d1eb3455ec4533c7031764affbc0e7a4daf829697bc9b5399078425956423e2"
+    },
+    {
+      "id": "frame_players_pet_22_11",
+      "file": "pet_22_11.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_22_11.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4044,
+      "sha256": "2e87e22c465511ff7494c61e53d1d7572b0f1d51d5ca20f6b8fe9a0214f1fb90"
+    },
+    {
+      "id": "frame_players_pet_22_18",
+      "file": "pet_22_18.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_22_18.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 3678,
+      "sha256": "efd87a54ad3b93496a79f0e6d6ab50eb9ac3490b11bc09bdee3b9a43d757b270"
+    },
+    {
+      "id": "frame_players_pet_22_19",
+      "file": "pet_22_19.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_22_19.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4248,
+      "sha256": "ecc4311e2950e4aeef84590876b2b9d2a0d9a0681bb06f2e033f1dc11588a953"
+    },
+    {
+      "id": "frame_players_pet_22_2",
+      "file": "pet_22_2.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_22_2.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4790,
+      "sha256": "4479665793229d03f29e1963daa3807a49ca0c3e3a527bd6bc836b65c9730351"
+    },
+    {
+      "id": "frame_players_pet_22_3",
+      "file": "pet_22_3.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_22_3.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4360,
+      "sha256": "26819a67ce09fc5c2447217177ace6f48bfc9d7e40cb006bdd9d30ad5f7a4748"
+    },
+    {
+      "id": "frame_players_pet_22_38",
+      "file": "pet_22_38.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_22_38.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4760,
+      "sha256": "cf2c5db3d534e854ed75cf2224089849dae1be06eb18c992285515a16f6e38fc"
+    },
+    {
+      "id": "frame_players_pet_22_39",
+      "file": "pet_22_39.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_22_39.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4222,
+      "sha256": "2f6f917e3f073efed7e2ae8acbf363153d4f6903e3e0fbd26aba4efcfabd2818"
+    },
+    {
+      "id": "frame_players_pet_22_40",
+      "file": "pet_22_40.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_22_40.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 3980,
+      "sha256": "8747c1fac6d6427aed88f46a8ae4b27c8b5f4d6961cfdc910b7b87638f426a08"
+    },
+    {
+      "id": "frame_players_pet_22_41",
+      "file": "pet_22_41.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_22_41.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 3948,
+      "sha256": "444ffc2ff684141368339568900e394d905cf34e5780c052f1eba47fb87a72d0"
+    },
+    {
+      "id": "frame_players_pet_22_42",
+      "file": "pet_22_42.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_22_42.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4316,
+      "sha256": "cc8263b416ee38e544903f88823dfe201a7568fd7ec291b2b4ee3f9fbafe0718"
+    },
+    {
+      "id": "frame_players_pet_23_1",
+      "file": "pet_23_1.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_23_1.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6000,
+      "sha256": "1b545a03b4f178f3dfd18536b4b45270c403f0f94f9068ca3faba41604ab292b"
+    },
+    {
+      "id": "frame_players_pet_23_10",
+      "file": "pet_23_10.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_23_10.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5980,
+      "sha256": "0397da35a8bdf1d606aac6da66316456e8407abbf8a0d67aa92c9b3e3b4d06b2"
+    },
+    {
+      "id": "frame_players_pet_23_11",
+      "file": "pet_23_11.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_23_11.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5194,
+      "sha256": "5ba5463361eeec5aac2c1ca728ea9fb4cdc0716d11827eaa9c3cbab77d2736d7"
+    },
+    {
+      "id": "frame_players_pet_23_18",
+      "file": "pet_23_18.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_23_18.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5462,
+      "sha256": "d5a27202dbecf930f6a51f3319907de194f5979e1342d6ae847e33a9b00bcb2b"
+    },
+    {
+      "id": "frame_players_pet_23_19",
+      "file": "pet_23_19.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_23_19.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6036,
+      "sha256": "c4ef2dff59da9c990d94e28545d8d51b86797dc9b2220f68d18c4c695191f121"
+    },
+    {
+      "id": "frame_players_pet_23_2",
+      "file": "pet_23_2.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_23_2.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6688,
+      "sha256": "853d77c7464b67d2ed8f3364176269a13cc0f63bc6d4aa64bd92d5fd5e006287"
+    },
+    {
+      "id": "frame_players_pet_23_3",
+      "file": "pet_23_3.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_23_3.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5040,
+      "sha256": "290b1c434b68c76c5443f5f6b0a1340106f2876aa3d63cb90b9193447097550b"
+    },
+    {
+      "id": "frame_players_pet_23_38",
+      "file": "pet_23_38.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_23_38.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6372,
+      "sha256": "3d7ee285a809a1d8e05cfb0d042d6a771ce3033c1555f56a47b3e74e7fe1257d"
+    },
+    {
+      "id": "frame_players_pet_23_39",
+      "file": "pet_23_39.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_23_39.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5738,
+      "sha256": "22b3a0ae97c115dd09b84a7db454918d4c9865066ad8323e29d59dc9021ddc88"
+    },
+    {
+      "id": "frame_players_pet_23_40",
+      "file": "pet_23_40.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_23_40.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5396,
+      "sha256": "860196f042f8dd3639d3ac61155ff6e5d20c1d28db4a47978343d75d49adbfe4"
+    },
+    {
+      "id": "frame_players_pet_23_41",
+      "file": "pet_23_41.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_23_41.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6022,
+      "sha256": "98aee917f77933d67c6127da904e350140c1459951e7ec8a09732fcfab91c80e"
+    },
+    {
+      "id": "frame_players_pet_23_42",
+      "file": "pet_23_42.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_23_42.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5960,
+      "sha256": "64a0c35d6adde51970196198d57fe1bb41d7ec630ab7a2aa84ad11fb0bfcea52"
+    },
+    {
+      "id": "frame_players_pet_24_1",
+      "file": "pet_24_1.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_24_1.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5876,
+      "sha256": "1a89c82404c33fd9ceb9ed7d2632ce477c9dcef3c8e7b254885458410b4ebf88"
+    },
+    {
+      "id": "frame_players_pet_24_10",
+      "file": "pet_24_10.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_24_10.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5876,
+      "sha256": "071eb3beb3dfba2400800c2408c450a3f55637baf03236c5f1371e88f837e56c"
+    },
+    {
+      "id": "frame_players_pet_24_11",
+      "file": "pet_24_11.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_24_11.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4762,
+      "sha256": "cf9018741c2de2ceaf05973d8a88a2538217d70c75795ce78657a0bbba70fb3c"
+    },
+    {
+      "id": "frame_players_pet_24_18",
+      "file": "pet_24_18.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_24_18.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4694,
+      "sha256": "fdd9de1bcc7fca06abaf7345e475601800aa91d49eee30713fb0031d5fd8bc5e"
+    },
+    {
+      "id": "frame_players_pet_24_19",
+      "file": "pet_24_19.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_24_19.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5268,
+      "sha256": "6d3cca443c9ffa1c248f71c3cf6a144d8bb8a586995093f5c98a7d1e6dccfbf8"
+    },
+    {
+      "id": "frame_players_pet_24_2",
+      "file": "pet_24_2.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_24_2.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6358,
+      "sha256": "2b6b1e55e4ac45b197303bc014cde162812b6d74b005f3c14d59753197f06ec7"
+    },
+    {
+      "id": "frame_players_pet_24_3",
+      "file": "pet_24_3.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_24_3.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5464,
+      "sha256": "c215e1c4e981e338928936b9e09dc25428141b3f9b0a3ae5d05fd4a872ea0847"
+    },
+    {
+      "id": "frame_players_pet_24_38",
+      "file": "pet_24_38.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_24_38.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5140,
+      "sha256": "981a526d247f19edc12d476d7be1314f98f157996f7860a1b92d93eceac32755"
+    },
+    {
+      "id": "frame_players_pet_24_39",
+      "file": "pet_24_39.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_24_39.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4980,
+      "sha256": "2f594fffb40d525cc56a77f2636f3a98378396baccf84b3b238a4f227c126742"
+    },
+    {
+      "id": "frame_players_pet_24_40",
+      "file": "pet_24_40.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_24_40.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4908,
+      "sha256": "e5aca06716e7d212288bb4dd6de03c482ae4100e771b7607aa4729ffe91aefd3"
+    },
+    {
+      "id": "frame_players_pet_24_41",
+      "file": "pet_24_41.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_24_41.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4818,
+      "sha256": "8d8b4bb874c0193fdc614fa6d92a3a5bc243c9a5f10adb22c60e11989f74f32c"
+    },
+    {
+      "id": "frame_players_pet_24_42",
+      "file": "pet_24_42.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_24_42.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5278,
+      "sha256": "ec83931feb9c9dd894966b5a18fcdc57a53b2dd1228710a0a01937dc6c9c7f20"
+    },
+    {
+      "id": "frame_players_pet_25_1",
+      "file": "pet_25_1.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_25_1.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4022,
+      "sha256": "6839afdea17e2a31d9d828cc3e504c8c03cb03adfffd4ae298500cd619f31323"
+    },
+    {
+      "id": "frame_players_pet_25_10",
+      "file": "pet_25_10.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_25_10.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4134,
+      "sha256": "ac5abf308e44eac7cb25e26b62be77b65a8425dcef277cabe98e0b7e3a123557"
+    },
+    {
+      "id": "frame_players_pet_25_11",
+      "file": "pet_25_11.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_25_11.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 3838,
+      "sha256": "34ec12297a8534713337a444afb418cb479c541045b98f200f91f7e844116a84"
+    },
+    {
+      "id": "frame_players_pet_25_18",
+      "file": "pet_25_18.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_25_18.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 3884,
+      "sha256": "764ba7198c16719a58d3bcc1a9b25d3e99f24d980624d67471b7356ce33c7d41"
+    },
+    {
+      "id": "frame_players_pet_25_19",
+      "file": "pet_25_19.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_25_19.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4210,
+      "sha256": "ec48812079773c44d5fed8d9e9e383a57aa85cdf2cdc24bbbecfa2809f4ea04b"
+    },
+    {
+      "id": "frame_players_pet_25_2",
+      "file": "pet_25_2.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_25_2.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 3998,
+      "sha256": "882dd83507b12474348a0b3f3caf7bd2e6e99f31416943d1419590b19d83c77b"
+    },
+    {
+      "id": "frame_players_pet_25_3",
+      "file": "pet_25_3.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_25_3.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 3976,
+      "sha256": "4605c42bb44abc5afa7f065e822d0f905383f38d937ea4a62e19712405ccb694"
+    },
+    {
+      "id": "frame_players_pet_25_38",
+      "file": "pet_25_38.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_25_38.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4242,
+      "sha256": "36ab59b1274535104a8a286d4e53e287e30275dd46f20f64a0e7746cd1a7b420"
+    },
+    {
+      "id": "frame_players_pet_25_39",
+      "file": "pet_25_39.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_25_39.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4472,
+      "sha256": "f92b2ad600a9b482914bf600526ed2085c5caa6b6927f5d3fd74f99642fd63f7"
+    },
+    {
+      "id": "frame_players_pet_25_40",
+      "file": "pet_25_40.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_25_40.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4232,
+      "sha256": "970b35154eaf14c432fa3ed2d8d8ff380a2b0f0f64281ab10a075286f1061e5e"
+    },
+    {
+      "id": "frame_players_pet_25_41",
+      "file": "pet_25_41.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_25_41.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 3778,
+      "sha256": "03ee6395a86dcab4e80ff4026cb6ea7750511bfec7b350913c35edd7f70ab30f"
+    },
+    {
+      "id": "frame_players_pet_25_42",
+      "file": "pet_25_42.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_25_42.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4518,
+      "sha256": "2dc7670999a1e61df38b4cd2083624ab84e87fe645039f506a498daee2ed7388"
+    },
+    {
+      "id": "frame_players_pet_26_1",
+      "file": "pet_26_1.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_26_1.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6176,
+      "sha256": "0f0f4df48e3e5e6a61a43767039b7b9ca5acf5b3b08c2052a98e2a92fa324064"
+    },
+    {
+      "id": "frame_players_pet_26_10",
+      "file": "pet_26_10.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_26_10.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6458,
+      "sha256": "b76344df05e2462a16521c52cdc8cc15c131429124f98f207e852af155ce0149"
+    },
+    {
+      "id": "frame_players_pet_26_11",
+      "file": "pet_26_11.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_26_11.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4284,
+      "sha256": "7eae12d809d416b382c0045db51b5a5338dee5c9cf8a696a981a4853d1fe7223"
+    },
+    {
+      "id": "frame_players_pet_26_18",
+      "file": "pet_26_18.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_26_18.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4130,
+      "sha256": "0e3dcd8ee5e02cbd060100ebddf2c5fdc1c9fa1f699c317c2d52e1b7cc6c6540"
+    },
+    {
+      "id": "frame_players_pet_26_19",
+      "file": "pet_26_19.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_26_19.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5388,
+      "sha256": "38fa895c09e3629cf500416293e710f86c124be889ea0ac2335b6763d39c1e50"
+    },
+    {
+      "id": "frame_players_pet_26_2",
+      "file": "pet_26_2.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_26_2.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6684,
+      "sha256": "e97bf56f57a50ffc917f7ce70f996f67e9a910bf7023a5a74cc56bc0cac6641a"
+    },
+    {
+      "id": "frame_players_pet_26_3",
+      "file": "pet_26_3.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_26_3.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6670,
+      "sha256": "90eb96fb8e14a97f70e3f43f2486af2f6ddd4955c45f10104804ef887fba08c7"
+    },
+    {
+      "id": "frame_players_pet_26_38",
+      "file": "pet_26_38.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_26_38.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5604,
+      "sha256": "54b36859e2a9c4fe854a7b65db222260f3edb7a190e7400a4e360a8497cdb21f"
+    },
+    {
+      "id": "frame_players_pet_26_39",
+      "file": "pet_26_39.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_26_39.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5014,
+      "sha256": "1ecf215a6abf240aafe387c2a25bf4524cb4ce2a45d36cc68265ebb651c4640f"
+    },
+    {
+      "id": "frame_players_pet_26_40",
+      "file": "pet_26_40.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_26_40.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4738,
+      "sha256": "dd462f12fcaa5b0af12db325de527642039bc4724adf9a69e588a9bb117e4032"
+    },
+    {
+      "id": "frame_players_pet_26_41",
+      "file": "pet_26_41.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_26_41.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5338,
+      "sha256": "476dd1cfd32e61e4495751786473461f1c7c2619dec70bd7c5052552235ee5b4"
+    },
+    {
+      "id": "frame_players_pet_26_42",
+      "file": "pet_26_42.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_26_42.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5410,
+      "sha256": "d4ae4e9c5a6006b9629a2501ab21ae7114c6b9a072fff429c8ba74a95dbbc4ce"
+    },
+    {
+      "id": "frame_players_pet_27_1",
+      "file": "pet_27_1.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_27_1.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5090,
+      "sha256": "35dc596b921c89307f70544bc1193d36623db090ebd3d9ac6e2fe942080b7528"
+    },
+    {
+      "id": "frame_players_pet_27_10",
+      "file": "pet_27_10.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_27_10.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4876,
+      "sha256": "964a875ba529b08ce7d03dbcbab44de166b2b4cc29ff77ac4698a291971a4388"
+    },
+    {
+      "id": "frame_players_pet_27_11",
+      "file": "pet_27_11.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_27_11.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4660,
+      "sha256": "4daed9b3581f0a8aa809f5ce1df543849ea620eb555299582cfada47ff23b3f2"
+    },
+    {
+      "id": "frame_players_pet_27_18",
+      "file": "pet_27_18.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_27_18.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4622,
+      "sha256": "422db1e938b970f743688df30f260a67c3479266fca8a8afb7d498540f27632e"
+    },
+    {
+      "id": "frame_players_pet_27_19",
+      "file": "pet_27_19.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_27_19.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5014,
+      "sha256": "0c4fe20098e9b6b69e83693617e4b2210a626bfaab69356034e06325e53b11e5"
+    },
+    {
+      "id": "frame_players_pet_27_2",
+      "file": "pet_27_2.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_27_2.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5598,
+      "sha256": "8f94f079dcaf7bdb26077a9869146fc99c0823997b92645f76c05548eec0f852"
+    },
+    {
+      "id": "frame_players_pet_27_3",
+      "file": "pet_27_3.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_27_3.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5004,
+      "sha256": "d59a0ed7b7fbd8710b5a5753191e394000d5761c8b238283f7fbe48c8120dcbb"
+    },
+    {
+      "id": "frame_players_pet_27_38",
+      "file": "pet_27_38.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_27_38.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5110,
+      "sha256": "b8a544d429b662310cd65da69d525ba1ce26498ccc4b5be97edd6c358bc81c02"
+    },
+    {
+      "id": "frame_players_pet_27_39",
+      "file": "pet_27_39.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_27_39.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5010,
+      "sha256": "3d462115b35c09576970eb23cb6170fba777dd6d9b13db6ed187919b3f2b4ce4"
+    },
+    {
+      "id": "frame_players_pet_27_40",
+      "file": "pet_27_40.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_27_40.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5424,
+      "sha256": "6ed440d46a0b92ab2d736cf8ef578f5fbe46e1473dd882cb1bb93650f9c36afd"
+    },
+    {
+      "id": "frame_players_pet_27_41",
+      "file": "pet_27_41.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_27_41.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4682,
+      "sha256": "724827986a58db069ae31371f7b8b445ff239bc5340d37a0766aa13948abb067"
+    },
+    {
+      "id": "frame_players_pet_27_42",
+      "file": "pet_27_42.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_27_42.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5122,
+      "sha256": "e5c406aba7a9725810e4ddda4e85f464227ff48f3cb9cad4b7ea22e155739cc3"
+    },
+    {
+      "id": "frame_players_pet_28_1",
+      "file": "pet_28_1.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_28_1.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5116,
+      "sha256": "01fcaaaad3526086e63c89c82853979b6179e854d5ff86a997ada3cf1453e5f3"
+    },
+    {
+      "id": "frame_players_pet_28_10",
+      "file": "pet_28_10.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_28_10.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5098,
+      "sha256": "2e6bc9100f5c35af52a45b3dcc68da87df9779753295263839f1c8a2f8e744b6"
+    },
+    {
+      "id": "frame_players_pet_28_11",
+      "file": "pet_28_11.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_28_11.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4302,
+      "sha256": "a48460133c4ec28403e3c2712f7943a2de2cc534b6f3665d7eafd2e883d2cbdd"
+    },
+    {
+      "id": "frame_players_pet_28_18",
+      "file": "pet_28_18.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_28_18.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4080,
+      "sha256": "55ee0fcd5b4208901b136f981dcf2c17621eb32179c32850ba8d33a3bfda65f0"
+    },
+    {
+      "id": "frame_players_pet_28_19",
+      "file": "pet_28_19.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_28_19.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5126,
+      "sha256": "c47ba031f3fcf05842e2d70405c6fc12ce8d44ac3e6419fe184f46e484359f45"
+    },
+    {
+      "id": "frame_players_pet_28_2",
+      "file": "pet_28_2.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_28_2.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5918,
+      "sha256": "133493594f01292287b0b0a24469ecbe8a2a684fac7b35234a7d68ea6f9fe823"
+    },
+    {
+      "id": "frame_players_pet_28_3",
+      "file": "pet_28_3.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_28_3.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4578,
+      "sha256": "80fe94489e7153a8192cea26a03b7b81d57c0709331e53054b894a9744c9f21e"
+    },
+    {
+      "id": "frame_players_pet_28_38",
+      "file": "pet_28_38.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_28_38.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5492,
+      "sha256": "43f53a27e69fc888354b1a6064b3af36ffe3d60f3bc228fad78fd9ee044bb454"
+    },
+    {
+      "id": "frame_players_pet_28_39",
+      "file": "pet_28_39.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_28_39.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5426,
+      "sha256": "563b134be796f703cb4e7e2eae0823d9ee934cc9f6d4871e4c52a59ecb4bc64e"
+    },
+    {
+      "id": "frame_players_pet_28_40",
+      "file": "pet_28_40.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_28_40.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5056,
+      "sha256": "dca7768de30e857cbda3de9bf27398320144845647355f00c8975320a6187f3a"
+    },
+    {
+      "id": "frame_players_pet_28_41",
+      "file": "pet_28_41.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_28_41.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4842,
+      "sha256": "b857b7ec8f92dfc8497ef614f0ceb3a5ea88b8d495cc1e33bffd3f4d6d82e266"
+    },
+    {
+      "id": "frame_players_pet_28_42",
+      "file": "pet_28_42.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_28_42.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4996,
+      "sha256": "fe795e36e8d477fb143b93a3ee9f1357b57eebef537075ed2f2393fdbfed6aab"
+    },
+    {
+      "id": "frame_players_pet_29_1",
+      "file": "pet_29_1.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_29_1.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4724,
+      "sha256": "4549a05556899ecc8b768d1de72e0671ea1f0aade49c5da9a63a257613cd6196"
+    },
+    {
+      "id": "frame_players_pet_29_10",
+      "file": "pet_29_10.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_29_10.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4606,
+      "sha256": "4f7b9b4e80bc5b874390ce9da03f518578a50d62eb0eb60c2d2e3fca980172dd"
+    },
+    {
+      "id": "frame_players_pet_29_11",
+      "file": "pet_29_11.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_29_11.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 3918,
+      "sha256": "f2cd8cb7a4ff93c4d0652d2942573f2fe58a777065c82f74b24bbb32cb4897a2"
+    },
+    {
+      "id": "frame_players_pet_29_18",
+      "file": "pet_29_18.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_29_18.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 3664,
+      "sha256": "54776c2fffb5b8478c28eebe504ac07ec08a2d59781dcb223f9e1af6328bcf9a"
+    },
+    {
+      "id": "frame_players_pet_29_19",
+      "file": "pet_29_19.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_29_19.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4302,
+      "sha256": "2e835d2bcebc15148baa086266a56e1e30bcf521c9491868ac1e03c4710bdfad"
+    },
+    {
+      "id": "frame_players_pet_29_2",
+      "file": "pet_29_2.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_29_2.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4944,
+      "sha256": "c369bdeec3e3f88fada8abd334b23e34382f68910dcc7a5635227a88ab0ec953"
+    },
+    {
+      "id": "frame_players_pet_29_3",
+      "file": "pet_29_3.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_29_3.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4214,
+      "sha256": "8d976637de4da68809001ebc0b2a9a2f1bfe921eef85d7382d81b2d798ff051b"
+    },
+    {
+      "id": "frame_players_pet_29_38",
+      "file": "pet_29_38.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_29_38.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4456,
+      "sha256": "a7506408fe619a6989c9c62325a7be79a1397a09a8d4f82b14676cbb78afdc50"
+    },
+    {
+      "id": "frame_players_pet_29_39",
+      "file": "pet_29_39.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_29_39.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4184,
+      "sha256": "9836380c6b12ca57f84bc62b46773bcf6f118fd4ff2049e2d7c5a3cd32c7f38a"
+    },
+    {
+      "id": "frame_players_pet_29_40",
+      "file": "pet_29_40.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_29_40.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4210,
+      "sha256": "c3fc8fab0101f8d31cc0cc4b448011e6682a227480e744fdaa121468b6e8de29"
+    },
+    {
+      "id": "frame_players_pet_29_41",
+      "file": "pet_29_41.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_29_41.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4476,
+      "sha256": "44a7f4fc249b0197ddbed0de19e0a83b75d02b12679f6e711c00149750b32787"
+    },
+    {
+      "id": "frame_players_pet_29_42",
+      "file": "pet_29_42.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_29_42.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4680,
+      "sha256": "d0959f1f2a4ce56aa8c9b0e6f3c47122e5257ecb3e42852916f046bb212a4a3f"
+    },
+    {
+      "id": "frame_players_pet_30_1",
+      "file": "pet_30_1.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_30_1.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4140,
+      "sha256": "30283558bab3ad4b604b379856f7c4c339a394100f159a1804ee57e92442c69b"
+    },
+    {
+      "id": "frame_players_pet_30_10",
+      "file": "pet_30_10.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_30_10.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4376,
+      "sha256": "e9653d9a9ed9d7843017f80c9b763717806b9c28b609bab530bc7dc13b68e126"
+    },
+    {
+      "id": "frame_players_pet_30_11",
+      "file": "pet_30_11.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_30_11.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 3458,
+      "sha256": "b5bd911ac1d395a448947e1c2937c5754bdf1b1bae8bfe1d3bbdbf74c86ea227"
+    },
+    {
+      "id": "frame_players_pet_30_18",
+      "file": "pet_30_18.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_30_18.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 3578,
+      "sha256": "045f8a2150cac1ad11cccc0035fcc21f29e602a5f2dc28b9d0045bb12b418b7c"
+    },
+    {
+      "id": "frame_players_pet_30_19",
+      "file": "pet_30_19.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_30_19.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4346,
+      "sha256": "6ca0e70961d6281bd8c20d11e26f0e0defb731267bd6840b6dd06ad5a8ac0608"
+    },
+    {
+      "id": "frame_players_pet_30_2",
+      "file": "pet_30_2.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_30_2.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4486,
+      "sha256": "9318473ff435174e09fccdb3ed699010cba6350a7c1a86dcc8472a7eec003712"
+    },
+    {
+      "id": "frame_players_pet_30_3",
+      "file": "pet_30_3.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_30_3.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4016,
+      "sha256": "8feb9a6c9797fa28cf13e1ac8fa52c94a5c6a867f70fc8be4dd37e0339e30854"
+    },
+    {
+      "id": "frame_players_pet_30_38",
+      "file": "pet_30_38.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_30_38.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4014,
+      "sha256": "2bc77488c4e838307ee4dc9e1129edc43fe55a3ea72150474e67d36b631ff69c"
+    },
+    {
+      "id": "frame_players_pet_30_39",
+      "file": "pet_30_39.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_30_39.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 3276,
+      "sha256": "7409ab61b7bd7843c42dd5289c756ff8136fe0d487de421df0680360452ec97d"
+    },
+    {
+      "id": "frame_players_pet_30_40",
+      "file": "pet_30_40.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_30_40.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4226,
+      "sha256": "76cddf43fcc754a0e0a5069443c2513b9d386351fcc836b4d35076e6f16df8f8"
+    },
+    {
+      "id": "frame_players_pet_30_41",
+      "file": "pet_30_41.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_30_41.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 3332,
+      "sha256": "d4cba8b3c46a27663154a8a7094c01558aa2ff2f331e35db027dee1e3cf9da17"
+    },
+    {
+      "id": "frame_players_pet_30_42",
+      "file": "pet_30_42.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_30_42.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4436,
+      "sha256": "c56da7fe00b9c14437ae51785b168dc67ab4d923cd9bb849453ed45dae63098d"
+    },
+    {
+      "id": "frame_players_pet_31_1",
+      "file": "pet_31_1.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_31_1.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 8134,
+      "sha256": "4749d0ea4f29b5afb938618b962254954464b0056bc4c9dc6199f854d229c5b5"
+    },
+    {
+      "id": "frame_players_pet_31_10",
+      "file": "pet_31_10.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_31_10.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 7468,
+      "sha256": "64773dd0de8d2cc80615f433e087cdbc2d1a006f518512d04b53cca45504714a"
+    },
+    {
+      "id": "frame_players_pet_31_11",
+      "file": "pet_31_11.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_31_11.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5744,
+      "sha256": "64f18c22bf27b8ee8d97e4da682c53dff0c59cdb97c5c81681cdb8f1e6a3e3cc"
+    },
+    {
+      "id": "frame_players_pet_31_18",
+      "file": "pet_31_18.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_31_18.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4898,
+      "sha256": "b97138457f3a061a1b4cf7fe227253a59d14dc15e55bb5cde4f382ba7d365812"
+    },
+    {
+      "id": "frame_players_pet_31_19",
+      "file": "pet_31_19.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_31_19.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5882,
+      "sha256": "38ed90e6ffcd9ac60633d20332037aa5a9749e09c07575743ddd67c4b8e4a4ee"
+    },
+    {
+      "id": "frame_players_pet_31_2",
+      "file": "pet_31_2.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_31_2.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 8460,
+      "sha256": "24b9299ce43f68fe9fc5d5071432ecf5b1f9a312d39ccd96c06256555dcd2368"
+    },
+    {
+      "id": "frame_players_pet_31_3",
+      "file": "pet_31_3.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_31_3.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 7566,
+      "sha256": "50afe870c98218427a432ac9ee6d005a1b48922373ddf44537acf97170170859"
+    },
+    {
+      "id": "frame_players_pet_31_38",
+      "file": "pet_31_38.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_31_38.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6428,
+      "sha256": "6707f95d86d05fd96e8570d46334347725c7aacc7c00c04ee334caeed1170a7a"
+    },
+    {
+      "id": "frame_players_pet_31_39",
+      "file": "pet_31_39.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_31_39.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6274,
+      "sha256": "3da5ff5acf34f18accf373be7087139d026ca080b0d9f1967416310bb059c3cf"
+    },
+    {
+      "id": "frame_players_pet_31_40",
+      "file": "pet_31_40.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_31_40.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6882,
+      "sha256": "668c995ef17ff05ea32f99b92a55ee6386f622390e50a1c3d0b711746eb2d66d"
+    },
+    {
+      "id": "frame_players_pet_31_41",
+      "file": "pet_31_41.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_31_41.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6266,
+      "sha256": "908505a27987d6ec2ae24e688970d4a6c6542a9cb7c69b0a8b27d56b04abfd67"
+    },
+    {
+      "id": "frame_players_pet_31_42",
+      "file": "pet_31_42.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/players/pet_31_42.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6340,
+      "sha256": "305dcd837b919f73ab8978717902758e1391e50864b7dbfc3f929ed00568e8d5"
+    }
+  ]
+}

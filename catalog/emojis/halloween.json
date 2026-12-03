@@ -1,0 +1,128 @@
+{
+  "schema_version": 1,
+  "kind": "emojis",
+  "id": "halloween",
+  "title": "Halloween",
+  "items": [
+    {
+      "id": "emoji_halloween_01",
+      "file": "e_01.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/halloween/e_01.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 14378,
+      "sha256": "942604013ecb14c18596303d2aeec0cab36e31faba0549ae7dce57d3c44c309d"
+    },
+    {
+      "id": "emoji_halloween_02",
+      "file": "e_02.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/halloween/e_02.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 11738,
+      "sha256": "8b386f9d4cec99a8c8455d58248b7630222b52237b375d62ae7955f906e1fa5b"
+    },
+    {
+      "id": "emoji_halloween_03",
+      "file": "e_03.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/halloween/e_03.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 9792,
+      "sha256": "9510af200a88361e8df30e5a601df8623480dfdcd7de10bff6848f0165748ab9"
+    },
+    {
+      "id": "emoji_halloween_04",
+      "file": "e_04.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/halloween/e_04.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 11870,
+      "sha256": "b0fb18e923102d3b0c38ee89e699e11993f119e90bb6bff8bd7477bce67720b0"
+    },
+    {
+      "id": "emoji_halloween_05",
+      "file": "e_05.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/halloween/e_05.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 13030,
+      "sha256": "5c097bd8fe834cca02baa75a400b29710103fdda9dd24002bc303976d09ca7b4"
+    },
+    {
+      "id": "emoji_halloween_06",
+      "file": "e_06.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/halloween/e_06.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 10624,
+      "sha256": "50ff8503ac454894141dea67e10aac3eb708cf3c42486e3ad4266160ef2d6b03"
+    },
+    {
+      "id": "emoji_halloween_07",
+      "file": "e_07.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/halloween/e_07.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 14376,
+      "sha256": "243d2b68c7c9748a397ce65c95a5d2608b29d3f6be111834378c95586033576a"
+    },
+    {
+      "id": "emoji_halloween_08",
+      "file": "e_08.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/halloween/e_08.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 12042,
+      "sha256": "c30d1728c0b199a7839bb15637aa670c7850a2f57405c8a319ec7664212338ac"
+    },
+    {
+      "id": "emoji_halloween_09",
+      "file": "e_09.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/halloween/e_09.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 14602,
+      "sha256": "1e6752e7e36d9d3f5ea5ae0d863c6f9b38bc4ce46a1de23f6089b5e6ba53813d"
+    },
+    {
+      "id": "emoji_halloween_10",
+      "file": "e_10.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/halloween/e_10.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 16244,
+      "sha256": "f423621d9aa0346d692a4ab63fc72d220b840ce4cac670ae3c696216c8b18417"
+    },
+    {
+      "id": "emoji_halloween_11",
+      "file": "e_11.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/halloween/e_11.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 14958,
+      "sha256": "e924e245e67aadf0d90e3aa146d7ff5967fa6c76e2edd6048128f661da9d2e71"
+    },
+    {
+      "id": "emoji_halloween_12",
+      "file": "e_12.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/halloween/e_12.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 13036,
+      "sha256": "b861796456e2b9add5e170984af40046823622ba711e78a6a5fb6f680cf19efe"
+    }
+  ]
+}

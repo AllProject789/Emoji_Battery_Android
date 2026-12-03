@@ -1,0 +1,2168 @@
+{
+  "schema_version": 1,
+  "kind": "pet_frames",
+  "id": "christmas",
+  "title": "Christmas",
+  "items": [
+    {
+      "id": "frame_christmas_christmas_01_1",
+      "file": "christmas_01_1.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/christmas/christmas_01_1.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 7558,
+      "sha256": "6603e0146c28fa30668df5cb1abf2b76007be9495c79100f5690e49dbb519a08"
+    },
+    {
+      "id": "frame_christmas_christmas_01_10",
+      "file": "christmas_01_10.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/christmas/christmas_01_10.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 7388,
+      "sha256": "0f959a78530ccbdc33182988ccddad24018380ab2d239dfb7c03ba4a5fe47810"
+    },
+    {
+      "id": "frame_christmas_christmas_01_11",
+      "file": "christmas_01_11.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/christmas/christmas_01_11.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 7854,
+      "sha256": "4812f8a23edb23151fde76c7f13c8e97dcfb516c3caf218c0aefbaff15f8011a"
+    },
+    {
+      "id": "frame_christmas_christmas_01_18",
+      "file": "christmas_01_18.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/christmas/christmas_01_18.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 7200,
+      "sha256": "f0cf78711ea2eeae897684be314c47f5a5b4b51c311bc52a930b5383779e0ec2"
+    },
+    {
+      "id": "frame_christmas_christmas_01_19",
+      "file": "christmas_01_19.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/christmas/christmas_01_19.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 7354,
+      "sha256": "cd33ccf81d1df63c7c10281850ddf36b0de8145cb723ecfe6aed7b105d173058"
+    },
+    {
+      "id": "frame_christmas_christmas_01_2",
+      "file": "christmas_01_2.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/christmas/christmas_01_2.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 7616,
+      "sha256": "aac847c6d7db6e63d6a45bb716b517bbccbde8db7c8b1bc91ec5f0c31ff054ad"
+    },
+    {
+      "id": "frame_christmas_christmas_01_3",
+      "file": "christmas_01_3.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/christmas/christmas_01_3.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 7436,
+      "sha256": "a83fc4664c8a1bbfea2be6efde87d03cb1c5b83e2da69dc60bfcc9742846cd07"
+    },
+    {
+      "id": "frame_christmas_christmas_01_38",
+      "file": "christmas_01_38.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/christmas/christmas_01_38.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 7498,
+      "sha256": "300db4e1eb1307b3ad8d628a098c3c9dd0898e4baa2b8c2087cc686e693b7d45"
+    },
+    {
+      "id": "frame_christmas_christmas_01_39",
+      "file": "christmas_01_39.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/christmas/christmas_01_39.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 7510,
+      "sha256": "ebace6985412cf8ee061ea279abe608fe72f467b674fca25671fe5053984779c"
+    },
+    {
+      "id": "frame_christmas_christmas_01_40",
+      "file": "christmas_01_40.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/christmas/christmas_01_40.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 7722,
+      "sha256": "4badc42fd8e5efc8c51d8386a6f1e5a13612848346a590184d891b0b131bd098"
+    },
+    {
+      "id": "frame_christmas_christmas_01_41",
+      "file": "christmas_01_41.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/christmas/christmas_01_41.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 7440,
+      "sha256": "d040e1e13a05283aa7f377df15a2f49515fad966dc8a38913568a86cfd0146b3"
+    },
+    {
+      "id": "frame_christmas_christmas_01_42",
+      "file": "christmas_01_42.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/christmas/christmas_01_42.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 7804,
+      "sha256": "b6ef2c99fc13832770c393a3f3162c9aee3786800d711a201ab05fe6aca545ba"
+    },
+    {
+      "id": "frame_christmas_christmas_02_1",
+      "file": "christmas_02_1.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/christmas/christmas_02_1.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 7168,
+      "sha256": "e64944e4d406da7729d7158f2c08044170740d8022f78d3de1ae05965007b288"
+    },
+    {
+      "id": "frame_christmas_christmas_02_10",
+      "file": "christmas_02_10.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/christmas/christmas_02_10.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 7042,
+      "sha256": "3a9f2fe1e20ff2fa7908cdcda61634b3587ad94a5270757474e86256bd34b9cf"
+    },
+    {
+      "id": "frame_christmas_christmas_02_11",
+      "file": "christmas_02_11.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/christmas/christmas_02_11.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6342,
+      "sha256": "e8d986c0228f730120c3f737d2ea5de30b61108ba7ef1f7cb885390bcb7f9cca"
+    },
+    {
+      "id": "frame_christmas_christmas_02_18",
+      "file": "christmas_02_18.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/christmas/christmas_02_18.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6342,
+      "sha256": "888e5b35a9a2723c4b14290e1bed2adb2cddbec21ba15114cbb0b90f94bb130f"
+    },
+    {
+      "id": "frame_christmas_christmas_02_19",
+      "file": "christmas_02_19.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/christmas/christmas_02_19.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6650,
+      "sha256": "39d656dc4b4be355b05f1e73f2db224df5f766f14cfefdee515ce5e37b030475"
+    },
+    {
+      "id": "frame_christmas_christmas_02_2",
+      "file": "christmas_02_2.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/christmas/christmas_02_2.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 7108,
+      "sha256": "cb0483ff6a584f8839648f39ee234e28f0ea7f119ae48a78807d336316f9aeea"
+    },
+    {
+      "id": "frame_christmas_christmas_02_3",
+      "file": "christmas_02_3.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/christmas/christmas_02_3.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6752,
+      "sha256": "6eadc0ef85dcecfbad16d99ce91cea243df1458360749e2e0d07116e261dea3c"
+    },
+    {
+      "id": "frame_christmas_christmas_02_38",
+      "file": "christmas_02_38.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/christmas/christmas_02_38.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6650,
+      "sha256": "39d656dc4b4be355b05f1e73f2db224df5f766f14cfefdee515ce5e37b030475"
+    },
+    {
+      "id": "frame_christmas_christmas_02_39",
+      "file": "christmas_02_39.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/christmas/christmas_02_39.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6308,
+      "sha256": "39f2a610365b7f97c081e20534f61d84e1f9b8eda3ac784386268da6c74d0c71"
+    },
+    {
+      "id": "frame_christmas_christmas_02_40",
+      "file": "christmas_02_40.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/christmas/christmas_02_40.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6308,
+      "sha256": "39f2a610365b7f97c081e20534f61d84e1f9b8eda3ac784386268da6c74d0c71"
+    },
+    {
+      "id": "frame_christmas_christmas_02_41",
+      "file": "christmas_02_41.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/christmas/christmas_02_41.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6868,
+      "sha256": "4528aa9909b67a4d46dde9f3ec1fd2ab1fdecfd458b79d1c901f81c018c2b6e7"
+    },
+    {
+      "id": "frame_christmas_christmas_02_42",
+      "file": "christmas_02_42.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/christmas/christmas_02_42.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6496,
+      "sha256": "bbadb1e7276fef2f0d74a317cf41b8f8942b55f07b103f41656197377205c895"
+    },
+    {
+      "id": "frame_christmas_christmas_03_1",
+      "file": "christmas_03_1.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/christmas/christmas_03_1.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 7080,
+      "sha256": "6544d206041b45c1aa920fd43607d279ed49f167d25036aa5ae9fa08871dbd21"
+    },
+    {
+      "id": "frame_christmas_christmas_03_10",
+      "file": "christmas_03_10.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/christmas/christmas_03_10.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 7474,
+      "sha256": "f872365b75879fbaad37c5f28e13c2980aa100dfd662e4ce2430ac898380715c"
+    },
+    {
+      "id": "frame_christmas_christmas_03_11",
+      "file": "christmas_03_11.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/christmas/christmas_03_11.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 7168,
+      "sha256": "1e26cdd6878ea6fa85b56ddbdd02e74c1941c22054db672b41ca1696203053c5"
+    },
+    {
+      "id": "frame_christmas_christmas_03_18",
+      "file": "christmas_03_18.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/christmas/christmas_03_18.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6698,
+      "sha256": "30fafdec5a45bc69633e37d18fa9da5050278304ece96504f007e58dfdeb55b6"
+    },
+    {
+      "id": "frame_christmas_christmas_03_19",
+      "file": "christmas_03_19.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/christmas/christmas_03_19.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 8846,
+      "sha256": "5ed14dff36e39916a2f64258020f6bb635336a90ac0baaf9f5ba8013e7d69d17"
+    },
+    {
+      "id": "frame_christmas_christmas_03_2",
+      "file": "christmas_03_2.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/christmas/christmas_03_2.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 7618,
+      "sha256": "17fa74f457b9368d795db2f670f30f3e3ce9049d8df02aead7a6e643326de257"
+    },
+    {
+      "id": "frame_christmas_christmas_03_3",
+      "file": "christmas_03_3.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/christmas/christmas_03_3.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 7136,
+      "sha256": "b3304850783ac5f8e90f446c320ee0a2980760f965be204607357151c537fab9"
+    },
+    {
+      "id": "frame_christmas_christmas_03_38",
+      "file": "christmas_03_38.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/christmas/christmas_03_38.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 8362,
+      "sha256": "fc9f047a1dbec409eb2a6c9deb918ed945250652d087fb7be78f8faa29e28f4e"
+    },
+    {
+      "id": "frame_christmas_christmas_03_39",
+      "file": "christmas_03_39.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/christmas/christmas_03_39.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 8388,
+      "sha256": "e67ba89d8cd42852f4ab374086bbfee4ca743d25cf04eda389bc3ccf7eaaacb7"
+    },
+    {
+      "id": "frame_christmas_christmas_03_40",
+      "file": "christmas_03_40.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/christmas/christmas_03_40.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 8840,
+      "sha256": "dd9b30531fda1b264fd3393860c1a7fc9187d559b4e6f5e759d52221e54bb107"
+    },
+    {
+      "id": "frame_christmas_christmas_03_41",
+      "file": "christmas_03_41.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/christmas/christmas_03_41.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 7680,
+      "sha256": "96d712c482192238d4c071622e2bda02a07451a6359d80793949a8c7feba6c86"
+    },
+    {
+      "id": "frame_christmas_christmas_03_42",
+      "file": "christmas_03_42.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/christmas/christmas_03_42.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 8566,
+      "sha256": "1e26e6ca378782ace8e555a0dea0908d3968edb82c2f04caf12be60e33206c1b"
+    },
+    {
+      "id": "frame_christmas_christmas_04_1",
+      "file": "christmas_04_1.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/christmas/christmas_04_1.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 7792,
+      "sha256": "95a7de7ce06cd098f3692225d7ae1305ab4ee8109a03d87709e1845bfdf22378"
+    },
+    {
+      "id": "frame_christmas_christmas_04_10",
+      "file": "christmas_04_10.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/christmas/christmas_04_10.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 7700,
+      "sha256": "f36abd7efc54582996eba338ae4ad173a6f2547e5a8bcf1a90fb8e6c3abc2051"
+    },
+    {
+      "id": "frame_christmas_christmas_04_11",
+      "file": "christmas_04_11.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/christmas/christmas_04_11.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 7400,
+      "sha256": "dd87d88c602511439d772d84172baade7150dd6a48e37ce95b2585dfd65e573e"
+    },
+    {
+      "id": "frame_christmas_christmas_04_18",
+      "file": "christmas_04_18.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/christmas/christmas_04_18.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 7022,
+      "sha256": "53a3906e3980e1f78d94602b465c683d8ffed87e65a5eacff97a3d5d9518f9c4"
+    },
+    {
+      "id": "frame_christmas_christmas_04_19",
+      "file": "christmas_04_19.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/christmas/christmas_04_19.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 7588,
+      "sha256": "d4ed8d6aaa67be4844ea20fb474c4cd03207ad7472f9224e3f1493acec622fd4"
+    },
+    {
+      "id": "frame_christmas_christmas_04_2",
+      "file": "christmas_04_2.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/christmas/christmas_04_2.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 7070,
+      "sha256": "b694ee35b923fe00d00a7d01ea46cb9705979cec0d8463248abd973582966ba1"
+    },
+    {
+      "id": "frame_christmas_christmas_04_3",
+      "file": "christmas_04_3.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/christmas/christmas_04_3.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 7700,
+      "sha256": "f36abd7efc54582996eba338ae4ad173a6f2547e5a8bcf1a90fb8e6c3abc2051"
+    },
+    {
+      "id": "frame_christmas_christmas_04_38",
+      "file": "christmas_04_38.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/christmas/christmas_04_38.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 7538,
+      "sha256": "51e0dcafe76b4aa079c796bf1b93c5800983d0ebb348984e9f9a26566fb6a958"
+    },
+    {
+      "id": "frame_christmas_christmas_04_39",
+      "file": "christmas_04_39.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/christmas/christmas_04_39.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 7884,
+      "sha256": "659d241d3ce30c0927964f21bfd9b7100b626d1bbf96f16a9595ed90c99752cc"
+    },
+    {
+      "id": "frame_christmas_christmas_04_40",
+      "file": "christmas_04_40.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/christmas/christmas_04_40.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 7646,
+      "sha256": "16abf488b5ed755619732dc84320d65d6cfab860947030d78f72e46296de2237"
+    },
+    {
+      "id": "frame_christmas_christmas_04_41",
+      "file": "christmas_04_41.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/christmas/christmas_04_41.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 7562,
+      "sha256": "53243ccbe2f88c022bfc3b6b3f7f4f00fba83f4cdb47efd2aeeaa0e681f3c0ee"
+    },
+    {
+      "id": "frame_christmas_christmas_04_42",
+      "file": "christmas_04_42.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/christmas/christmas_04_42.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 7244,
+      "sha256": "ed426d2b999de64a9e55b60fae275c924639b6c5ca103220f209ae6289ef69ee"
+    },
+    {
+      "id": "frame_christmas_christmas_05_1",
+      "file": "christmas_05_1.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/christmas/christmas_05_1.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 8186,
+      "sha256": "27db29f122c7573447d2f76fd5993c2d478de3ae1d23504ea8b6a33fb175c54d"
+    },
+    {
+      "id": "frame_christmas_christmas_05_10",
+      "file": "christmas_05_10.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/christmas/christmas_05_10.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 8372,
+      "sha256": "88fc9fdd7d61d09ebd6edcffa5e5a582d975cb00dfb850d771dfd5fb23d19d5f"
+    },
+    {
+      "id": "frame_christmas_christmas_05_11",
+      "file": "christmas_05_11.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/christmas/christmas_05_11.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 7524,
+      "sha256": "5bfe4f456d14c41aa2a95c533adb35a4cbe46fea0b5020a749e039c7f6b22f21"
+    },
+    {
+      "id": "frame_christmas_christmas_05_18",
+      "file": "christmas_05_18.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/christmas/christmas_05_18.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 7714,
+      "sha256": "08740cbfad3a3042239088453b352e8432b1f39e32f73f99be11f20ca40d7ca6"
+    },
+    {
+      "id": "frame_christmas_christmas_05_19",
+      "file": "christmas_05_19.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/christmas/christmas_05_19.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 9852,
+      "sha256": "5a826ee20f342f479d52af0380f1242925fb3a3ae8d8387e7574e7f11a22084f"
+    },
+    {
+      "id": "frame_christmas_christmas_05_2",
+      "file": "christmas_05_2.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/christmas/christmas_05_2.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 8310,
+      "sha256": "2bb0bd5e02a3b1c9613163fc40030f223a2598b63758f4066f5a8e2a8a5aa159"
+    },
+    {
+      "id": "frame_christmas_christmas_05_3",
+      "file": "christmas_05_3.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/christmas/christmas_05_3.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 8468,
+      "sha256": "c95c636202cf20facfc6cfe29050c90c284d1dbe4940218fd1f2bca527e7721d"
+    },
+    {
+      "id": "frame_christmas_christmas_05_38",
+      "file": "christmas_05_38.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/christmas/christmas_05_38.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 7632,
+      "sha256": "7d955bcb16635e8ab27835ca4487c70a2a992d3de8c771ac1e23986adb80afb7"
+    },
+    {
+      "id": "frame_christmas_christmas_05_39",
+      "file": "christmas_05_39.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/christmas/christmas_05_39.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 7524,
+      "sha256": "912cc34cd3d956b3667eb4ab271e486a03a18da881c27a2f9aa439100a877f1e"
+    },
+    {
+      "id": "frame_christmas_christmas_05_40",
+      "file": "christmas_05_40.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/christmas/christmas_05_40.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 9696,
+      "sha256": "212f458bdd4353223c15c318a7fe1b9d2aec61fd43e7980195731ef0d3156eee"
+    },
+    {
+      "id": "frame_christmas_christmas_05_41",
+      "file": "christmas_05_41.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/christmas/christmas_05_41.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 7232,
+      "sha256": "13069dcb40096d7680793a3eaa9887a2fd683234bb0b5149fdbcae8cbca2366d"
+    },
+    {
+      "id": "frame_christmas_christmas_05_42",
+      "file": "christmas_05_42.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/christmas/christmas_05_42.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 8484,
+      "sha256": "e0b37ffe1ab035728fea824916b88318f5c1aa9f68ff5fc3c2db57c217b1a8e2"
+    },
+    {
+      "id": "frame_christmas_christmas_06_1",
+      "file": "christmas_06_1.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/christmas/christmas_06_1.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 7782,
+      "sha256": "9a0a413209248cc38c8dd4ad2796f93dc7fd3beb032d139271d4b58c0f6cd12b"
+    },
+    {
+      "id": "frame_christmas_christmas_06_10",
+      "file": "christmas_06_10.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/christmas/christmas_06_10.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6908,
+      "sha256": "e85fb9338b18a1f25e6bf5aee7093ea649afed4ad2529cd1e219741bf3527127"
+    },
+    {
+      "id": "frame_christmas_christmas_06_11",
+      "file": "christmas_06_11.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/christmas/christmas_06_11.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5718,
+      "sha256": "06ccd31a937236b11b1f961270cb790c8ad1b81fbdf0e175faab43127d25ac7c"
+    },
+    {
+      "id": "frame_christmas_christmas_06_18",
+      "file": "christmas_06_18.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/christmas/christmas_06_18.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5528,
+      "sha256": "69049ed6a5f621529ba0fe028324fc7eb0b70ba5ccf4dd0e56be37e95d6cefee"
+    },
+    {
+      "id": "frame_christmas_christmas_06_19",
+      "file": "christmas_06_19.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/christmas/christmas_06_19.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 7064,
+      "sha256": "4e9ff112536781b021df601aadb4379f9ec330002079c820693a6042c6065838"
+    },
+    {
+      "id": "frame_christmas_christmas_06_2",
+      "file": "christmas_06_2.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/christmas/christmas_06_2.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 7004,
+      "sha256": "fb2284d5bd45bd4496f400c30e863f22254ed2c179761c0d1cec7232a7214602"
+    },
+    {
+      "id": "frame_christmas_christmas_06_3",
+      "file": "christmas_06_3.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/christmas/christmas_06_3.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 7716,
+      "sha256": "00913790e29c89d82a033c15e0d7d8be38c14612beacc859fdea497da4d3cafc"
+    },
+    {
+      "id": "frame_christmas_christmas_06_38",
+      "file": "christmas_06_38.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/christmas/christmas_06_38.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6934,
+      "sha256": "965fca5d7232d435c9021731a5d33f76edbd5113dd99655952427e2b099b2975"
+    },
+    {
+      "id": "frame_christmas_christmas_06_39",
+      "file": "christmas_06_39.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/christmas/christmas_06_39.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6544,
+      "sha256": "e1e4909c889b74ccee47730326b91cb623fa1cdc4901e4c95189202ee4d9feb2"
+    },
+    {
+      "id": "frame_christmas_christmas_06_40",
+      "file": "christmas_06_40.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/christmas/christmas_06_40.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6934,
+      "sha256": "965fca5d7232d435c9021731a5d33f76edbd5113dd99655952427e2b099b2975"
+    },
+    {
+      "id": "frame_christmas_christmas_06_41",
+      "file": "christmas_06_41.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/christmas/christmas_06_41.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5646,
+      "sha256": "b37a90cda651c38ff532f9261a38df0e1ba5c00f3005b144b507ad836f71b9e8"
+    },
+    {
+      "id": "frame_christmas_christmas_06_42",
+      "file": "christmas_06_42.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/christmas/christmas_06_42.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6850,
+      "sha256": "18d9e73309aaffd686868beadf57892258e5be32d00a5b15b9c802ea89fb23fc"
+    },
+    {
+      "id": "frame_christmas_christmas_07_1",
+      "file": "christmas_07_1.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/christmas/christmas_07_1.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6860,
+      "sha256": "8217711ad735e0a0ae7edb79429e51e1f692b13c913e90c43cc0e2989d21b576"
+    },
+    {
+      "id": "frame_christmas_christmas_07_10",
+      "file": "christmas_07_10.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/christmas/christmas_07_10.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5842,
+      "sha256": "541a53ebe48c71ec84a6129fd4bf019c0ce639dd045dc1b60b314035953a4f76"
+    },
+    {
+      "id": "frame_christmas_christmas_07_11",
+      "file": "christmas_07_11.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/christmas/christmas_07_11.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6338,
+      "sha256": "939530c3d8cd4758d61680207f631ae23c0a44a76f665e4d6772bae27e531060"
+    },
+    {
+      "id": "frame_christmas_christmas_07_18",
+      "file": "christmas_07_18.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/christmas/christmas_07_18.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5738,
+      "sha256": "616d310cfdf0d90c659e1bd8124fa4e22c0269ee75bb8c93028dd70416fe2494"
+    },
+    {
+      "id": "frame_christmas_christmas_07_19",
+      "file": "christmas_07_19.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/christmas/christmas_07_19.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6168,
+      "sha256": "cffdaa51055cb45d55fcb7249e0dfa22ff2fe29c34696bb4550bc337cc5243ce"
+    },
+    {
+      "id": "frame_christmas_christmas_07_2",
+      "file": "christmas_07_2.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/christmas/christmas_07_2.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5810,
+      "sha256": "1956bc10f72d796f968b1e3024249c88577264add52d31ae7e5eaa0f913dab47"
+    },
+    {
+      "id": "frame_christmas_christmas_07_3",
+      "file": "christmas_07_3.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/christmas/christmas_07_3.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6814,
+      "sha256": "dd2f578359dc6ad9647f7a1f130d42c7280a6e64aad68e6e7d0378d016d053dd"
+    },
+    {
+      "id": "frame_christmas_christmas_07_38",
+      "file": "christmas_07_38.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/christmas/christmas_07_38.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6764,
+      "sha256": "f4c668b9fbfe8795dcbc02dd91b28b454ba0802b2a006f5dca9649da2ff3026e"
+    },
+    {
+      "id": "frame_christmas_christmas_07_39",
+      "file": "christmas_07_39.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/christmas/christmas_07_39.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6928,
+      "sha256": "3759b634d4d2eb6efa582c88ea400b59275bd968d9bf03d1c8ef28de43c09e80"
+    },
+    {
+      "id": "frame_christmas_christmas_07_40",
+      "file": "christmas_07_40.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/christmas/christmas_07_40.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6770,
+      "sha256": "365cd10c82f83f5752b3b1c3a8f7d97413e5c855fdab6cd317dd8d8c7c9aacbd"
+    },
+    {
+      "id": "frame_christmas_christmas_07_41",
+      "file": "christmas_07_41.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/christmas/christmas_07_41.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6176,
+      "sha256": "1dcf150fb124eb8071ade92a3352b90cb4636dd23b452913f419e3431ba793b4"
+    },
+    {
+      "id": "frame_christmas_christmas_07_42",
+      "file": "christmas_07_42.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/christmas/christmas_07_42.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 7124,
+      "sha256": "500492dd589800520282c4a5ff536d58034497e6e40642c463ddb2c0c1e0566b"
+    },
+    {
+      "id": "frame_christmas_christmas_08_1",
+      "file": "christmas_08_1.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/christmas/christmas_08_1.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6438,
+      "sha256": "3015d91c70940be2cd65b56cc500d41e8e9fc79ee72ac0d89473b9ee490ed18e"
+    },
+    {
+      "id": "frame_christmas_christmas_08_10",
+      "file": "christmas_08_10.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/christmas/christmas_08_10.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6002,
+      "sha256": "517014440d00465d13faa234973169bd100362fc79f1f9574face551e2e4b198"
+    },
+    {
+      "id": "frame_christmas_christmas_08_11",
+      "file": "christmas_08_11.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/christmas/christmas_08_11.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5924,
+      "sha256": "49f65a341a9f5e23dc11e12f6f6cf107adeb2f972cd3168d7a94800b406ea0bb"
+    },
+    {
+      "id": "frame_christmas_christmas_08_18",
+      "file": "christmas_08_18.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/christmas/christmas_08_18.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5780,
+      "sha256": "cabe1b182e399351b09ba32ab998e0c0b48d74560cfd242ff9dad99280c953f1"
+    },
+    {
+      "id": "frame_christmas_christmas_08_19",
+      "file": "christmas_08_19.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/christmas/christmas_08_19.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6248,
+      "sha256": "c34a46a5031b92ba2154429defc435a4a626e41aaafcb7e4bcb60805449d2580"
+    },
+    {
+      "id": "frame_christmas_christmas_08_2",
+      "file": "christmas_08_2.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/christmas/christmas_08_2.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5984,
+      "sha256": "61bba1f53faca8fc2a64ec0681ab2e21320d58a9d6fe0a57844ab3de1a535c45"
+    },
+    {
+      "id": "frame_christmas_christmas_08_3",
+      "file": "christmas_08_3.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/christmas/christmas_08_3.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6192,
+      "sha256": "79831aca309063adcca38955efa5824f7d1b66c1647f93902bc52f0fd020d2d8"
+    },
+    {
+      "id": "frame_christmas_christmas_08_38",
+      "file": "christmas_08_38.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/christmas/christmas_08_38.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6338,
+      "sha256": "0b245e8814c9eda3412966605dda1e6699838141624de8ee21f5354ce60aaa77"
+    },
+    {
+      "id": "frame_christmas_christmas_08_39",
+      "file": "christmas_08_39.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/christmas/christmas_08_39.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 7236,
+      "sha256": "6925026c4e58780c64866c2e0aa44afbb2e66c40345005f7d9f39d6d54313d48"
+    },
+    {
+      "id": "frame_christmas_christmas_08_40",
+      "file": "christmas_08_40.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/christmas/christmas_08_40.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 7742,
+      "sha256": "802da16c095f6d3be87a2927dc36be931032d270d40ebf47cb7a065e8218782e"
+    },
+    {
+      "id": "frame_christmas_christmas_08_41",
+      "file": "christmas_08_41.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/christmas/christmas_08_41.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6354,
+      "sha256": "cefe19e23f29c679412f73acf24d88f35090bc3eed8d750a1bc2b365eb48847b"
+    },
+    {
+      "id": "frame_christmas_christmas_08_42",
+      "file": "christmas_08_42.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/christmas/christmas_08_42.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6870,
+      "sha256": "04de302f138ea51e44313db31c75e72023ecf37495545d4e512392c29b7c3fbc"
+    },
+    {
+      "id": "frame_christmas_christmas_09_1",
+      "file": "christmas_09_1.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/christmas/christmas_09_1.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4758,
+      "sha256": "8c29da4ded4d1ac0ffa7224d5e81a010f2634128143b0b7cd8ec2436f908df39"
+    },
+    {
+      "id": "frame_christmas_christmas_09_10",
+      "file": "christmas_09_10.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/christmas/christmas_09_10.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4716,
+      "sha256": "6e953d3440a6fd91b8e6c5622bb7d3b86a26fd96d18e6e6031091cf1d4ffee3e"
+    },
+    {
+      "id": "frame_christmas_christmas_09_11",
+      "file": "christmas_09_11.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/christmas/christmas_09_11.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4996,
+      "sha256": "704a085d753e0d3fcc54b7eba7e2c8bb054b49ae2e3e66633a49353be5f8d6ec"
+    },
+    {
+      "id": "frame_christmas_christmas_09_18",
+      "file": "christmas_09_18.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/christmas/christmas_09_18.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4678,
+      "sha256": "fd2e80a916d3f847848899ebb992cba2134737f580ad9ee13d06911bb02278a9"
+    },
+    {
+      "id": "frame_christmas_christmas_09_19",
+      "file": "christmas_09_19.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/christmas/christmas_09_19.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4788,
+      "sha256": "23f6502011e538ae9ad2fc1d7f63eb4cbd43ed74fab73c39a053a84f83a75685"
+    },
+    {
+      "id": "frame_christmas_christmas_09_2",
+      "file": "christmas_09_2.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/christmas/christmas_09_2.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4770,
+      "sha256": "21035d7588def010f0fe4ab061330b5c00a2c6ea2a18e418a1a46d23a47b746c"
+    },
+    {
+      "id": "frame_christmas_christmas_09_3",
+      "file": "christmas_09_3.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/christmas/christmas_09_3.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4768,
+      "sha256": "4069df71fea18c29e0e33fe2108f0a4ac4b3ecc3c81e8e6cdb1b1e0516d99008"
+    },
+    {
+      "id": "frame_christmas_christmas_09_38",
+      "file": "christmas_09_38.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/christmas/christmas_09_38.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5248,
+      "sha256": "21db7df84eb2046ea89214501431f2f55b65a65ae75bb7d55173dde81863352b"
+    },
+    {
+      "id": "frame_christmas_christmas_09_39",
+      "file": "christmas_09_39.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/christmas/christmas_09_39.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5266,
+      "sha256": "cff46dbd4de7fc21519130ed9d443c801715afd66f5df9c4ba5d05094ae7dd04"
+    },
+    {
+      "id": "frame_christmas_christmas_09_40",
+      "file": "christmas_09_40.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/christmas/christmas_09_40.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5176,
+      "sha256": "96d9ba3f9595ea6f4be0137745f3d5f197f2f79081002e2984842d7c5dec2abf"
+    },
+    {
+      "id": "frame_christmas_christmas_09_41",
+      "file": "christmas_09_41.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/christmas/christmas_09_41.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4824,
+      "sha256": "26b02d4f425b2cc11f005c249f103e5c1b04f097a641e95471c382a8d87a5e36"
+    },
+    {
+      "id": "frame_christmas_christmas_09_42",
+      "file": "christmas_09_42.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/christmas/christmas_09_42.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5526,
+      "sha256": "ec2335dbed708616e0fc7550995d4b40ff9f2f32d98f40e83a61e52e07bb6a66"
+    },
+    {
+      "id": "frame_christmas_christmas_10_1",
+      "file": "christmas_10_1.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/christmas/christmas_10_1.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6984,
+      "sha256": "4c7252a5e1f604b43ffac71d40a289eb8bab6a5446c1d9e12412d49dfef17ee5"
+    },
+    {
+      "id": "frame_christmas_christmas_10_10",
+      "file": "christmas_10_10.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/christmas/christmas_10_10.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6602,
+      "sha256": "e6a85f1ceb908a8931a4b1074b33ddbe02a2801befa03d0470f4834b0099a0f7"
+    },
+    {
+      "id": "frame_christmas_christmas_10_11",
+      "file": "christmas_10_11.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/christmas/christmas_10_11.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6848,
+      "sha256": "f3043d7fc6d34da8756fe43162f497198dc26150f096a64196c5c0c250038e6d"
+    },
+    {
+      "id": "frame_christmas_christmas_10_18",
+      "file": "christmas_10_18.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/christmas/christmas_10_18.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6294,
+      "sha256": "b919f0e35f24b8e2ac796c5266e7fbb0516bc2bbb392aa10ce92110e4e4fd302"
+    },
+    {
+      "id": "frame_christmas_christmas_10_19",
+      "file": "christmas_10_19.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/christmas/christmas_10_19.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6966,
+      "sha256": "8db241f796ef6fe681e87b100ed4f48e4cc7c78faafdda31f73477cd88fe21ba"
+    },
+    {
+      "id": "frame_christmas_christmas_10_2",
+      "file": "christmas_10_2.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/christmas/christmas_10_2.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6562,
+      "sha256": "5e567d1e4ec09008259370472a3b54092708ca4cbfa74311d282a40e468a642d"
+    },
+    {
+      "id": "frame_christmas_christmas_10_3",
+      "file": "christmas_10_3.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/christmas/christmas_10_3.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6966,
+      "sha256": "eaa8b156562be2c3c08e9fcd4d272ed6d73ad6316ac6a58dd4eb2c6f1cee6e7e"
+    },
+    {
+      "id": "frame_christmas_christmas_10_38",
+      "file": "christmas_10_38.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/christmas/christmas_10_38.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6904,
+      "sha256": "cfbc0afa208ed1ae76a8431509b485875badcc1e8f3b5b50db88747e3366c370"
+    },
+    {
+      "id": "frame_christmas_christmas_10_39",
+      "file": "christmas_10_39.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/christmas/christmas_10_39.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 7002,
+      "sha256": "e547cb774d896c1643d037e692006f469fd89dc0bef863a1cc7e802f955e112b"
+    },
+    {
+      "id": "frame_christmas_christmas_10_40",
+      "file": "christmas_10_40.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/christmas/christmas_10_40.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 7790,
+      "sha256": "c62b071cd648fc713ad051650f4cffff01b96900e6e9e3c12e22f743a616b1e2"
+    },
+    {
+      "id": "frame_christmas_christmas_10_41",
+      "file": "christmas_10_41.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/christmas/christmas_10_41.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6530,
+      "sha256": "40069859ae128ebd91f6e80252064fc97c3f84636811e64f757ab1e578401804"
+    },
+    {
+      "id": "frame_christmas_christmas_10_42",
+      "file": "christmas_10_42.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/christmas/christmas_10_42.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6630,
+      "sha256": "3126b41cdf5f96e326d3e312e8962058105cd88aff67fa6267174d41dbbbabc2"
+    },
+    {
+      "id": "frame_christmas_christmas_11_1",
+      "file": "christmas_11_1.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/christmas/christmas_11_1.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 8070,
+      "sha256": "3cbc2f802b66e6b41a01e333b3954e5df88ac69b2a6eed12c4f24fe99362533b"
+    },
+    {
+      "id": "frame_christmas_christmas_11_10",
+      "file": "christmas_11_10.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/christmas/christmas_11_10.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 7552,
+      "sha256": "67b77f00d72eb76df7a2021d0176304a4c6759f41bf54e0677a072ba904d5e94"
+    },
+    {
+      "id": "frame_christmas_christmas_11_11",
+      "file": "christmas_11_11.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/christmas/christmas_11_11.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 8536,
+      "sha256": "92185c5e4a662d46e81ae5c4b01d0c68f6963d8b71b69013a7e45d7f0bef9006"
+    },
+    {
+      "id": "frame_christmas_christmas_11_18",
+      "file": "christmas_11_18.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/christmas/christmas_11_18.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 7204,
+      "sha256": "846abaf5de79ffbfed39c4e825120a5df91ed5cce96fcfe06010a5931aaf5d7f"
+    },
+    {
+      "id": "frame_christmas_christmas_11_19",
+      "file": "christmas_11_19.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/christmas/christmas_11_19.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 8840,
+      "sha256": "d24f87df96427ebc2c3e05b7b28003d9058432edee6d91ee997bb0929d83c373"
+    },
+    {
+      "id": "frame_christmas_christmas_11_2",
+      "file": "christmas_11_2.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/christmas/christmas_11_2.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 7616,
+      "sha256": "54f3516452d3e17e4e52e4d19839ecfbd5f148e2f81d03cbd824ee8cfb7a57dc"
+    },
+    {
+      "id": "frame_christmas_christmas_11_3",
+      "file": "christmas_11_3.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/christmas/christmas_11_3.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 7722,
+      "sha256": "82c88a4d745674464f2365cf8f6e63e31236bd8bae5d4bef9681c104d9b78733"
+    },
+    {
+      "id": "frame_christmas_christmas_11_38",
+      "file": "christmas_11_38.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/christmas/christmas_11_38.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 8840,
+      "sha256": "d24f87df96427ebc2c3e05b7b28003d9058432edee6d91ee997bb0929d83c373"
+    },
+    {
+      "id": "frame_christmas_christmas_11_39",
+      "file": "christmas_11_39.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/christmas/christmas_11_39.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 9048,
+      "sha256": "0894b085cfee5e19a184d8a303778c55e9ad7eafaba0f825781a750990271c62"
+    },
+    {
+      "id": "frame_christmas_christmas_11_40",
+      "file": "christmas_11_40.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/christmas/christmas_11_40.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 9164,
+      "sha256": "007aa4cd27806d047ea65f95b5e8aa25b9cf77dc1aa8c969191fdbd7812f8d62"
+    },
+    {
+      "id": "frame_christmas_christmas_11_41",
+      "file": "christmas_11_41.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/christmas/christmas_11_41.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 8080,
+      "sha256": "0c3f61c8a8c9fe4b6ccec9f0c9b838eb1996f7e6f8051a100901d3a422ee0e7a"
+    },
+    {
+      "id": "frame_christmas_christmas_11_42",
+      "file": "christmas_11_42.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/christmas/christmas_11_42.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 8344,
+      "sha256": "48d9f6994b727b273da10d024edbb0b7720d9c2d1ef05b26181d250d322b8938"
+    },
+    {
+      "id": "frame_christmas_christmas_12_1",
+      "file": "christmas_12_1.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/christmas/christmas_12_1.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 7998,
+      "sha256": "9d3dd87bf8754625a4b64ea4c1709bb085fab038ee65be978f7c7465ac2955fc"
+    },
+    {
+      "id": "frame_christmas_christmas_12_10",
+      "file": "christmas_12_10.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/christmas/christmas_12_10.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 7678,
+      "sha256": "e7d2270d100561e7bf26f78f399647348573497764e2504faebcadd240dea206"
+    },
+    {
+      "id": "frame_christmas_christmas_12_11",
+      "file": "christmas_12_11.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/christmas/christmas_12_11.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 7484,
+      "sha256": "6bbe5b42d1122192eed7078463a3910467200a9c795de9cd583ea1b95c2bb9d1"
+    },
+    {
+      "id": "frame_christmas_christmas_12_18",
+      "file": "christmas_12_18.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/christmas/christmas_12_18.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 7812,
+      "sha256": "9ed1f02b766729fb830055bcd0cff90b1eb39695160a8c4d226598b9deb93faf"
+    },
+    {
+      "id": "frame_christmas_christmas_12_19",
+      "file": "christmas_12_19.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/christmas/christmas_12_19.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 8196,
+      "sha256": "c1cbfad06b5fc078759ce8ffb55b601bb0ff210d7d61bb29c37742cc8697d39e"
+    },
+    {
+      "id": "frame_christmas_christmas_12_2",
+      "file": "christmas_12_2.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/christmas/christmas_12_2.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 7562,
+      "sha256": "bf5e1291cac274906383e1eebbdc0500018b9fabbbb4408b97d68e25ddd1f4c3"
+    },
+    {
+      "id": "frame_christmas_christmas_12_3",
+      "file": "christmas_12_3.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/christmas/christmas_12_3.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 7950,
+      "sha256": "bc294fd2727bc188a65d865d24986fe570ec3539d1f46046476f69bae2940763"
+    },
+    {
+      "id": "frame_christmas_christmas_12_38",
+      "file": "christmas_12_38.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/christmas/christmas_12_38.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 8096,
+      "sha256": "50fefbb7e5ceb029f1464e44168640644a0acba7b12d8ca165b06c526cab1bc8"
+    },
+    {
+      "id": "frame_christmas_christmas_12_39",
+      "file": "christmas_12_39.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/christmas/christmas_12_39.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 8004,
+      "sha256": "23e38085f7c7497e4281fbd1300d40b3bed3292f85ee8de7bc06571398ef8696"
+    },
+    {
+      "id": "frame_christmas_christmas_12_40",
+      "file": "christmas_12_40.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/christmas/christmas_12_40.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 9030,
+      "sha256": "1700667fb04c4ab09d4fd7b881363c12907b633616ed0d4fdbe8cac1e7185497"
+    },
+    {
+      "id": "frame_christmas_christmas_12_41",
+      "file": "christmas_12_41.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/christmas/christmas_12_41.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 8866,
+      "sha256": "6d760d6851113c93ca67d0a9764a9f02bced8cd641239825822133fa13e63cd8"
+    },
+    {
+      "id": "frame_christmas_christmas_12_42",
+      "file": "christmas_12_42.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/christmas/christmas_12_42.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 8200,
+      "sha256": "333a45bf158c0899923901e81df74c79e8e27b87cba897dcd03197dfcd9192cf"
+    },
+    {
+      "id": "frame_christmas_christmas_13_1",
+      "file": "christmas_13_1.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/christmas/christmas_13_1.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5834,
+      "sha256": "3544c34ac07dda163450ccb467a1b33a80d264c8b721a7d0f7b2b5a049e745cb"
+    },
+    {
+      "id": "frame_christmas_christmas_13_10",
+      "file": "christmas_13_10.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/christmas/christmas_13_10.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4942,
+      "sha256": "bd23f0b0945e0e1eda4463a83f8929953d4ac3a1d2b3844c7fef392bc60df02d"
+    },
+    {
+      "id": "frame_christmas_christmas_13_11",
+      "file": "christmas_13_11.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/christmas/christmas_13_11.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5480,
+      "sha256": "209eca2f785cc9a7df76d61372d81e39f324dd6df22b7b6b60e098f735f2c065"
+    },
+    {
+      "id": "frame_christmas_christmas_13_18",
+      "file": "christmas_13_18.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/christmas/christmas_13_18.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5188,
+      "sha256": "8123004fcdc2393b53b217d533e001d145d0f2391595a9d8134601b119aec252"
+    },
+    {
+      "id": "frame_christmas_christmas_13_19",
+      "file": "christmas_13_19.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/christmas/christmas_13_19.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5628,
+      "sha256": "b68415882e78444a30847953ce7581a1af35a292ac95da6b183ce53b7f46d9ad"
+    },
+    {
+      "id": "frame_christmas_christmas_13_2",
+      "file": "christmas_13_2.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/christmas/christmas_13_2.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5116,
+      "sha256": "95484a4ee63951b1487dca3fe2687ff9e1c64318496d7b38b4947dd859ffbc2d"
+    },
+    {
+      "id": "frame_christmas_christmas_13_3",
+      "file": "christmas_13_3.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/christmas/christmas_13_3.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5700,
+      "sha256": "344dd0f10fc3564e743c5128e7f8df343e6ffa07559a54b7f512872f73ffb93b"
+    },
+    {
+      "id": "frame_christmas_christmas_13_38",
+      "file": "christmas_13_38.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/christmas/christmas_13_38.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5388,
+      "sha256": "cab367ad7ce373db04479125fd39f7928bc785acc18e1dc08be2347ef59b6782"
+    },
+    {
+      "id": "frame_christmas_christmas_13_39",
+      "file": "christmas_13_39.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/christmas/christmas_13_39.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5650,
+      "sha256": "fa1e50341e71322124fc078c18c2d1479cd9ac2e11858c68bf5654a00ac9c84d"
+    },
+    {
+      "id": "frame_christmas_christmas_13_40",
+      "file": "christmas_13_40.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/christmas/christmas_13_40.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6514,
+      "sha256": "9f059ba10702da4a05b2ff735641abae3fddfa6d4b60545059c06a9c6f76b10a"
+    },
+    {
+      "id": "frame_christmas_christmas_13_41",
+      "file": "christmas_13_41.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/christmas/christmas_13_41.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4718,
+      "sha256": "d1e7ea76af3ac82b0bb333e59866bb23558ca179647e92eac8312f5a89a87b89"
+    },
+    {
+      "id": "frame_christmas_christmas_13_42",
+      "file": "christmas_13_42.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/christmas/christmas_13_42.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6512,
+      "sha256": "febb3d3ea95791f33eaf238eeffab9401e0374e87fefd833884bc9eca870c802"
+    },
+    {
+      "id": "frame_christmas_christmas_14_1",
+      "file": "christmas_14_1.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/christmas/christmas_14_1.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6634,
+      "sha256": "d3aacceac8bb27fb93491b6db1b4bf4fae6f7ca72544b4ae3a05fe25efed4cd9"
+    },
+    {
+      "id": "frame_christmas_christmas_14_10",
+      "file": "christmas_14_10.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/christmas/christmas_14_10.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6546,
+      "sha256": "ac6e6098ed209ee585e4fad7ddeb8e210bcd8c20236627a8283c7550b1fc0841"
+    },
+    {
+      "id": "frame_christmas_christmas_14_11",
+      "file": "christmas_14_11.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/christmas/christmas_14_11.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6648,
+      "sha256": "fff564f9833be1867e22adc8c1a4a8644a8e532b4ba3a2c0bdfd0778e4998cc8"
+    },
+    {
+      "id": "frame_christmas_christmas_14_18",
+      "file": "christmas_14_18.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/christmas/christmas_14_18.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6476,
+      "sha256": "9d307aeb02ae1417d51b85749bf9644480bc5bf788d6792c9c860d5acbf439ff"
+    },
+    {
+      "id": "frame_christmas_christmas_14_19",
+      "file": "christmas_14_19.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/christmas/christmas_14_19.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6064,
+      "sha256": "687d13eb854a98aa2ea90049b4cfaaf125c717a99897c5c9d7355a7758e9cd71"
+    },
+    {
+      "id": "frame_christmas_christmas_14_2",
+      "file": "christmas_14_2.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/christmas/christmas_14_2.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6544,
+      "sha256": "06bae6a15a4e31aa424b374c2707f328b37bf075ae4b8bca3ae68cab5ce18ff8"
+    },
+    {
+      "id": "frame_christmas_christmas_14_3",
+      "file": "christmas_14_3.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/christmas/christmas_14_3.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6524,
+      "sha256": "f4b54760023f050e73603344dcc9b076a7c6d434815bf26c0588a7de732eebfe"
+    },
+    {
+      "id": "frame_christmas_christmas_14_38",
+      "file": "christmas_14_38.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/christmas/christmas_14_38.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6956,
+      "sha256": "2f9693c8f174c771acbce8b239f98f905aa0c684a914820c1ca3d305b7900646"
+    },
+    {
+      "id": "frame_christmas_christmas_14_39",
+      "file": "christmas_14_39.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/christmas/christmas_14_39.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6542,
+      "sha256": "1d3c6d98e8c4f0d1da83222466a4d5a0c523a703c78d6de0696be6fe5a04fa8c"
+    },
+    {
+      "id": "frame_christmas_christmas_14_40",
+      "file": "christmas_14_40.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/christmas/christmas_14_40.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 7040,
+      "sha256": "fe4c9840af11966d62d8c357c43f3f619819ea3049bfe9d4a636ddce93fcf606"
+    },
+    {
+      "id": "frame_christmas_christmas_14_41",
+      "file": "christmas_14_41.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/christmas/christmas_14_41.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6074,
+      "sha256": "ec7a635845d941d6feb850d720acf6f93c51995e39b0505829e64362eac5e3ae"
+    },
+    {
+      "id": "frame_christmas_christmas_14_42",
+      "file": "christmas_14_42.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/christmas/christmas_14_42.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 7398,
+      "sha256": "4a5dcde7373139ff5d362a4fc39ddd3118d21aac3d1cee49fcd1ca1d6fec0798"
+    },
+    {
+      "id": "frame_christmas_christmas_15_1",
+      "file": "christmas_15_1.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/christmas/christmas_15_1.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4788,
+      "sha256": "d054b944cbfe2f48431bd77931e2d697dd64d4223e697b368c4e0ca32d658631"
+    },
+    {
+      "id": "frame_christmas_christmas_15_10",
+      "file": "christmas_15_10.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/christmas/christmas_15_10.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4492,
+      "sha256": "58b179f741b8dcf5c779d5bd9cb263e5c9937a8a2a06ce1268ce9b54e7998364"
+    },
+    {
+      "id": "frame_christmas_christmas_15_11",
+      "file": "christmas_15_11.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/christmas/christmas_15_11.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5354,
+      "sha256": "9c2a3e0f1e01eb20c6eef4cbc2739e57844cd6fe849b03479473aeb5b4eb7611"
+    },
+    {
+      "id": "frame_christmas_christmas_15_18",
+      "file": "christmas_15_18.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/christmas/christmas_15_18.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5246,
+      "sha256": "4aee3b8d5653214743e17f8d01558cb2551f6855811148dec001b774c5059f27"
+    },
+    {
+      "id": "frame_christmas_christmas_15_19",
+      "file": "christmas_15_19.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/christmas/christmas_15_19.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5748,
+      "sha256": "6ac5b2825033873aa85dc1f4721063fdba02e78e64840809ba4cecfc6ff28970"
+    },
+    {
+      "id": "frame_christmas_christmas_15_2",
+      "file": "christmas_15_2.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/christmas/christmas_15_2.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4462,
+      "sha256": "185f6e29528dc529cae27090aaf0b1b0133ca1effed8e6523c795fa1210cadff"
+    },
+    {
+      "id": "frame_christmas_christmas_15_3",
+      "file": "christmas_15_3.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/christmas/christmas_15_3.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4806,
+      "sha256": "a0ea6d05112c377e299dd7a7e14894348c1ce20910c65c79f6bcc2bf1f64882c"
+    },
+    {
+      "id": "frame_christmas_christmas_15_38",
+      "file": "christmas_15_38.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/christmas/christmas_15_38.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5748,
+      "sha256": "6ac5b2825033873aa85dc1f4721063fdba02e78e64840809ba4cecfc6ff28970"
+    },
+    {
+      "id": "frame_christmas_christmas_15_39",
+      "file": "christmas_15_39.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/christmas/christmas_15_39.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5726,
+      "sha256": "af672e70a94a45947e6c50fed6544c62cfe6cf93578a251c5daf73a06f4b46de"
+    },
+    {
+      "id": "frame_christmas_christmas_15_40",
+      "file": "christmas_15_40.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/christmas/christmas_15_40.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5660,
+      "sha256": "0d4a9cbde55c27f0613b30c912d9907b4734074835c7db43fb88ce131c731537"
+    },
+    {
+      "id": "frame_christmas_christmas_15_41",
+      "file": "christmas_15_41.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/christmas/christmas_15_41.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5058,
+      "sha256": "a29e97262109ee6662f4ddef749968987a39cfd437eeb8748ad230d600849195"
+    },
+    {
+      "id": "frame_christmas_christmas_15_42",
+      "file": "christmas_15_42.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/christmas/christmas_15_42.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5654,
+      "sha256": "57225c6b4b141e6fd0160f8a4b56fd278a63eba15431f931227ba8444fdb9991"
+    },
+    {
+      "id": "frame_christmas_christmas_16_1",
+      "file": "christmas_16_1.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/christmas/christmas_16_1.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5846,
+      "sha256": "d2aac45c28db26cd62b5d9a177988bbdf0f23b44add1789b7d0f54c038e8ad40"
+    },
+    {
+      "id": "frame_christmas_christmas_16_10",
+      "file": "christmas_16_10.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/christmas/christmas_16_10.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5392,
+      "sha256": "541a2ae184ba1afcef1323ea0ab7e99613f0ac9cce28ed14e930a71c89f6d5f7"
+    },
+    {
+      "id": "frame_christmas_christmas_16_11",
+      "file": "christmas_16_11.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/christmas/christmas_16_11.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6324,
+      "sha256": "6abd21e3621cd423ecdb87fc03fed54f7436e93b7316f6e1983cdc03be394468"
+    },
+    {
+      "id": "frame_christmas_christmas_16_18",
+      "file": "christmas_16_18.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/christmas/christmas_16_18.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6456,
+      "sha256": "358cdb5b580669bff49c3f9fb6c1db4908a0d0f6308a296b9332cae63069df81"
+    },
+    {
+      "id": "frame_christmas_christmas_16_19",
+      "file": "christmas_16_19.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/christmas/christmas_16_19.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 8134,
+      "sha256": "d32e49d2c2009a7e4cd2b338a75714454bff55548571f5ff9accb8d2cbdd61eb"
+    },
+    {
+      "id": "frame_christmas_christmas_16_2",
+      "file": "christmas_16_2.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/christmas/christmas_16_2.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5394,
+      "sha256": "8a6d059b8c313d885a53658b20b47b09cb4ee98e7cf5f7413440979dc4f6ea59"
+    },
+    {
+      "id": "frame_christmas_christmas_16_3",
+      "file": "christmas_16_3.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/christmas/christmas_16_3.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5754,
+      "sha256": "31aaa57d25b3511c406e74140d2c780c496dc3c0e2d27cea54ae3def3903efbe"
+    },
+    {
+      "id": "frame_christmas_christmas_16_38",
+      "file": "christmas_16_38.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/christmas/christmas_16_38.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6604,
+      "sha256": "6105eed0de849614ea1d6c942ac082b75628651140778c381f831f14c2cf230c"
+    },
+    {
+      "id": "frame_christmas_christmas_16_39",
+      "file": "christmas_16_39.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/christmas/christmas_16_39.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6330,
+      "sha256": "d18dd958f9e9a847449edd5e053b09f1e02869e06e4cccb3a3f470309db06d95"
+    },
+    {
+      "id": "frame_christmas_christmas_16_40",
+      "file": "christmas_16_40.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/christmas/christmas_16_40.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 7406,
+      "sha256": "30e07613b3ce0e4812a3faf6069a27dfa066c9afd46d3c4cbd1c6f8f2e1b6dd8"
+    },
+    {
+      "id": "frame_christmas_christmas_16_41",
+      "file": "christmas_16_41.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/christmas/christmas_16_41.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6258,
+      "sha256": "a2619ef902daf0ceb68c22535c9293782bc1f302fa010e7daa893daa33ad657f"
+    },
+    {
+      "id": "frame_christmas_christmas_16_42",
+      "file": "christmas_16_42.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/christmas/christmas_16_42.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 7778,
+      "sha256": "cbcf5d5c175472e1629f44dc663fafa3bbb3ca7bd2e3a777507f89cd77726be3"
+    },
+    {
+      "id": "frame_christmas_christmas_17_1",
+      "file": "christmas_17_1.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/christmas/christmas_17_1.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 7060,
+      "sha256": "7c05c8e3fcc55ad4d4ae796b9413fc6c2b34f0f3c3f30a39b6dd67d1b1f87f1a"
+    },
+    {
+      "id": "frame_christmas_christmas_17_10",
+      "file": "christmas_17_10.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/christmas/christmas_17_10.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5672,
+      "sha256": "83d721a8087d1a2a57368c998a2a1337ec47f6f9dfeebca55d1a79bd2f0c027e"
+    },
+    {
+      "id": "frame_christmas_christmas_17_11",
+      "file": "christmas_17_11.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/christmas/christmas_17_11.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4822,
+      "sha256": "01ffb7d528c34c28421d41e4c577e3bbc21d319fa7669fa30b29616f45329c7c"
+    },
+    {
+      "id": "frame_christmas_christmas_17_18",
+      "file": "christmas_17_18.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/christmas/christmas_17_18.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5338,
+      "sha256": "8e1fc8552c6517419c71faedf0b7b3103bc97171ef32f2817195b3cd56862ba1"
+    },
+    {
+      "id": "frame_christmas_christmas_17_19",
+      "file": "christmas_17_19.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/christmas/christmas_17_19.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 7230,
+      "sha256": "d6943209ec5fde802e0b1dc38eeaa1196a4682ebdd628ab7834f7e26e77ef4f0"
+    },
+    {
+      "id": "frame_christmas_christmas_17_2",
+      "file": "christmas_17_2.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/christmas/christmas_17_2.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5582,
+      "sha256": "647daaacfec3c6e754b8d4b06fca72049526d8eb5be7d9daa385ddfd220f103e"
+    },
+    {
+      "id": "frame_christmas_christmas_17_3",
+      "file": "christmas_17_3.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/christmas/christmas_17_3.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6874,
+      "sha256": "6d9aad31c84983c46f043358b0f7074aded98585e0729989a5f25a6e72379904"
+    },
+    {
+      "id": "frame_christmas_christmas_17_38",
+      "file": "christmas_17_38.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/christmas/christmas_17_38.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 7230,
+      "sha256": "d6943209ec5fde802e0b1dc38eeaa1196a4682ebdd628ab7834f7e26e77ef4f0"
+    },
+    {
+      "id": "frame_christmas_christmas_17_39",
+      "file": "christmas_17_39.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/christmas/christmas_17_39.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5540,
+      "sha256": "52f2200a98afde3b5621063db0836e3f964e2727da022f41e6bbe5489eda3192"
+    },
+    {
+      "id": "frame_christmas_christmas_17_40",
+      "file": "christmas_17_40.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/christmas/christmas_17_40.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 7494,
+      "sha256": "383d85fa5a4520773cacba12cd923cf5d59b227114c4b41d9074b0426135c1b7"
+    },
+    {
+      "id": "frame_christmas_christmas_17_41",
+      "file": "christmas_17_41.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/christmas/christmas_17_41.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4948,
+      "sha256": "ca65b67cdb48b2b3f13279b15d2b0e725b32bd6bc54302b3e2811972e50757b3"
+    },
+    {
+      "id": "frame_christmas_christmas_17_42",
+      "file": "christmas_17_42.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/christmas/christmas_17_42.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 7018,
+      "sha256": "6558548745307ceac2672e175ccd1ee490046bc06a5476ecc0ed5ba926927bed"
+    },
+    {
+      "id": "frame_christmas_christmas_18_1",
+      "file": "christmas_18_1.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/christmas/christmas_18_1.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4788,
+      "sha256": "d054b944cbfe2f48431bd77931e2d697dd64d4223e697b368c4e0ca32d658631"
+    },
+    {
+      "id": "frame_christmas_christmas_18_10",
+      "file": "christmas_18_10.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/christmas/christmas_18_10.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4492,
+      "sha256": "58b179f741b8dcf5c779d5bd9cb263e5c9937a8a2a06ce1268ce9b54e7998364"
+    },
+    {
+      "id": "frame_christmas_christmas_18_11",
+      "file": "christmas_18_11.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/christmas/christmas_18_11.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4764,
+      "sha256": "7de76b2c39c8213467854360aaae685ea3292efba3a3d6355cf789c98af59240"
+    },
+    {
+      "id": "frame_christmas_christmas_18_18",
+      "file": "christmas_18_18.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/christmas/christmas_18_18.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5246,
+      "sha256": "4aee3b8d5653214743e17f8d01558cb2551f6855811148dec001b774c5059f27"
+    },
+    {
+      "id": "frame_christmas_christmas_18_19",
+      "file": "christmas_18_19.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/christmas/christmas_18_19.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5684,
+      "sha256": "d263dec05621e7f853f26363774c6fcea621c6b3ba06ea4c804549899d6d3270"
+    },
+    {
+      "id": "frame_christmas_christmas_18_2",
+      "file": "christmas_18_2.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/christmas/christmas_18_2.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4462,
+      "sha256": "185f6e29528dc529cae27090aaf0b1b0133ca1effed8e6523c795fa1210cadff"
+    },
+    {
+      "id": "frame_christmas_christmas_18_3",
+      "file": "christmas_18_3.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/christmas/christmas_18_3.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4806,
+      "sha256": "a0ea6d05112c377e299dd7a7e14894348c1ce20910c65c79f6bcc2bf1f64882c"
+    },
+    {
+      "id": "frame_christmas_christmas_18_38",
+      "file": "christmas_18_38.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/christmas/christmas_18_38.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6182,
+      "sha256": "4a1b00d0d7a5c3662416adc577c95773009e196e883e4f3d5177f30c43ebf57b"
+    },
+    {
+      "id": "frame_christmas_christmas_18_39",
+      "file": "christmas_18_39.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/christmas/christmas_18_39.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5726,
+      "sha256": "af672e70a94a45947e6c50fed6544c62cfe6cf93578a251c5daf73a06f4b46de"
+    },
+    {
+      "id": "frame_christmas_christmas_18_40",
+      "file": "christmas_18_40.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/christmas/christmas_18_40.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5660,
+      "sha256": "0d4a9cbde55c27f0613b30c912d9907b4734074835c7db43fb88ce131c731537"
+    },
+    {
+      "id": "frame_christmas_christmas_18_41",
+      "file": "christmas_18_41.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/christmas/christmas_18_41.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5058,
+      "sha256": "a29e97262109ee6662f4ddef749968987a39cfd437eeb8748ad230d600849195"
+    },
+    {
+      "id": "frame_christmas_christmas_18_42",
+      "file": "christmas_18_42.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/christmas/christmas_18_42.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5654,
+      "sha256": "57225c6b4b141e6fd0160f8a4b56fd278a63eba15431f931227ba8444fdb9991"
+    }
+  ]
+}

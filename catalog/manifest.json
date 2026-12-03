@@ -1,12 +1,18 @@
 {
   "schema_version": 2,
-  "catalog_version": "2026.12.03-085821",
-  "generated_at": "2026-12-03T08:58:21Z",
+  "catalog_version": "2026.12.03-090223",
+  "generated_at": "2026-12-03T09:02:23Z",
   "raw_base_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/",
   "totals": {
     "batteries": 216,
     "stickers": 49,
-    "notch": 8
+    "notch": 8,
+    "emojis": 216,
+    "backgrounds": 36,
+    "troll": 12,
+    "animations": 6,
+    "pets": 50,
+    "pet_frames": 600
   },
   "sections": [
     {
@@ -165,6 +171,200 @@
       "flat": true,
       "total": 8,
       "file": "catalog/notch.json"
+    },
+    {
+      "kind": "emojis",
+      "total": 216,
+      "categories": [
+        {
+          "id": "trending",
+          "title": "Trending",
+          "count": 12,
+          "file": "catalog/emojis/trending.json"
+        },
+        {
+          "id": "christmas",
+          "title": "Christmas",
+          "count": 12,
+          "file": "catalog/emojis/christmas.json"
+        },
+        {
+          "id": "gta6",
+          "title": "GTA 6",
+          "count": 12,
+          "file": "catalog/emojis/gta6.json"
+        },
+        {
+          "id": "ninja",
+          "title": "Ninja",
+          "count": 12,
+          "file": "catalog/emojis/ninja.json"
+        },
+        {
+          "id": "cute",
+          "title": "Cute",
+          "count": 12,
+          "file": "catalog/emojis/cute.json"
+        },
+        {
+          "id": "animal",
+          "title": "Animal",
+          "count": 12,
+          "file": "catalog/emojis/animal.json"
+        },
+        {
+          "id": "fruit",
+          "title": "Fruit",
+          "count": 12,
+          "file": "catalog/emojis/fruit.json"
+        },
+        {
+          "id": "love",
+          "title": "Love",
+          "count": 12,
+          "file": "catalog/emojis/love.json"
+        },
+        {
+          "id": "nature",
+          "title": "Nature",
+          "count": 12,
+          "file": "catalog/emojis/nature.json"
+        },
+        {
+          "id": "bunnies",
+          "title": "Bunnies",
+          "count": 12,
+          "file": "catalog/emojis/bunnies.json"
+        },
+        {
+          "id": "ocean",
+          "title": "Ocean",
+          "count": 12,
+          "file": "catalog/emojis/ocean.json"
+        },
+        {
+          "id": "sweets",
+          "title": "Sweets",
+          "count": 12,
+          "file": "catalog/emojis/sweets.json"
+        },
+        {
+          "id": "space",
+          "title": "Space",
+          "count": 12,
+          "file": "catalog/emojis/space.json"
+        },
+        {
+          "id": "dino",
+          "title": "Dino",
+          "count": 12,
+          "file": "catalog/emojis/dino.json"
+        },
+        {
+          "id": "halloween",
+          "title": "Halloween",
+          "count": 12,
+          "file": "catalog/emojis/halloween.json"
+        },
+        {
+          "id": "football",
+          "title": "Football",
+          "count": 12,
+          "file": "catalog/emojis/football.json"
+        },
+        {
+          "id": "kpop",
+          "title": "K-Pop",
+          "count": 12,
+          "file": "catalog/emojis/kpop.json"
+        },
+        {
+          "id": "food",
+          "title": "Food",
+          "count": 12,
+          "file": "catalog/emojis/food.json"
+        }
+      ]
+    },
+    {
+      "kind": "backgrounds",
+      "flat": true,
+      "total": 36,
+      "file": "catalog/backgrounds.json"
+    },
+    {
+      "kind": "troll",
+      "flat": true,
+      "total": 12,
+      "file": "catalog/troll.json"
+    },
+    {
+      "kind": "animations",
+      "flat": true,
+      "total": 6,
+      "file": "catalog/animations.json"
+    },
+    {
+      "kind": "pets",
+      "total": 50,
+      "categories": [
+        {
+          "id": "christmas",
+          "title": "Christmas",
+          "count": 18,
+          "file": "catalog/pets/christmas.json"
+        },
+        {
+          "id": "players",
+          "title": "Players",
+          "count": 25,
+          "file": "catalog/pets/players.json"
+        },
+        {
+          "id": "wc2026",
+          "title": "WC 2026",
+          "count": 6,
+          "file": "catalog/pets/wc2026.json"
+        },
+        {
+          "id": "cute",
+          "title": "Cute",
+          "count": 1,
+          "file": "catalog/pets/cute.json",
+          "retired": true
+        }
+      ]
+    },
+    {
+      "kind": "pet_frames",
+      "total": 600,
+      "categories": [
+        {
+          "id": "christmas",
+          "title": "Christmas",
+          "count": 216,
+          "file": "catalog/pet_frames/christmas.json"
+        },
+        {
+          "id": "players",
+          "title": "Players",
+          "count": 300,
+          "file": "catalog/pet_frames/players.json"
+        },
+        {
+          "id": "wc2026",
+          "title": "WC 2026",
+          "count": 72,
+          "file": "catalog/pet_frames/wc2026.json"
+        },
+        {
+          "id": "cute",
+          "title": "Cute",
+          "count": 12,
+          "file": "catalog/pet_frames/cute.json",
+          "retired": true
+        }
+      ]
     }
   ]
 }

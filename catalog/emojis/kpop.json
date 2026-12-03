@@ -1,0 +1,128 @@
+{
+  "schema_version": 1,
+  "kind": "emojis",
+  "id": "kpop",
+  "title": "K-Pop",
+  "items": [
+    {
+      "id": "emoji_kpop_01",
+      "file": "e_01.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/kpop/e_01.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 18272,
+      "sha256": "6b121eb47e50bfe8ab1d46c370e0e5b5788fe3af87048e49c4535268c7c33ccc"
+    },
+    {
+      "id": "emoji_kpop_02",
+      "file": "e_02.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/kpop/e_02.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 14916,
+      "sha256": "8ebda82b6e4ffe58613b03e6e885bccb83923faaa6caeec14154cc892fb8c838"
+    },
+    {
+      "id": "emoji_kpop_03",
+      "file": "e_03.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/kpop/e_03.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 17434,
+      "sha256": "35101ac4b64f8f941e15f31927b5fee5240ba92c8fc9a414031e5fa87bcb366a"
+    },
+    {
+      "id": "emoji_kpop_04",
+      "file": "e_04.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/kpop/e_04.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 9938,
+      "sha256": "7aad2e3557f2101d34a8919b3d2b3e400d69b6171141bd02366cd00035a4945f"
+    },
+    {
+      "id": "emoji_kpop_05",
+      "file": "e_05.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/kpop/e_05.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 18628,
+      "sha256": "53b2686626c7f399f0b4bb20fdee9aa026d9d84974522a52c1f9983ba62d9a46"
+    },
+    {
+      "id": "emoji_kpop_06",
+      "file": "e_06.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/kpop/e_06.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 12616,
+      "sha256": "aa52c1592d4687a3c87679e60242774b79d23179319e0a7c7336adbb6888eabe"
+    },
+    {
+      "id": "emoji_kpop_07",
+      "file": "e_07.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/kpop/e_07.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 16752,
+      "sha256": "b03edb2867513de7c3ca2f1b665d0dac02af182df6e465279201603ca2fd5885"
+    },
+    {
+      "id": "emoji_kpop_08",
+      "file": "e_08.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/kpop/e_08.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 10470,
+      "sha256": "25da991f86f8a1f73a1570da3e4629bdeeba04166b48751aeb59cc1c2caeccc9"
+    },
+    {
+      "id": "emoji_kpop_09",
+      "file": "e_09.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/kpop/e_09.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 14666,
+      "sha256": "9eabff5e9210ba9615a391c1e58cdaba9a97da9e4774e5401bd81c7e706d6eee"
+    },
+    {
+      "id": "emoji_kpop_10",
+      "file": "e_10.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/kpop/e_10.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 13106,
+      "sha256": "1dd195175c57c41760c9f2d4f31c7cf52ca59fd8730fc9544752bcbde4516ea7"
+    },
+    {
+      "id": "emoji_kpop_11",
+      "file": "e_11.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/kpop/e_11.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 9084,
+      "sha256": "547fc53eb1bf7aef161ebb1a823d32e10956898b4e8cfa877521b75f089b7db6"
+    },
+    {
+      "id": "emoji_kpop_12",
+      "file": "e_12.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/kpop/e_12.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 14018,
+      "sha256": "a92f358b8f760ee2b07724654df52c87d49130f94d42fe2fec18d35aec1a799a"
+    }
+  ]
+}

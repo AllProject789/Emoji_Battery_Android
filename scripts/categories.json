@@ -1,39 +1,109 @@
 {
-  "_comment": "One section per art type. images/<kind>/<category>/ (or images/<kind>/ when flat). Category order = the app's order. Item id = <id_prefix>_<category>_<NN> (flat: <id_prefix>_<NN>), matching the app's MockCatalog ids.",
+  "_comment": "One section per art type. images/<kind>/<category>/ (or images/<kind>/ when flat). Category order = the app's order. Item id = <id_prefix>_<category>_<NN> (flat: <id_prefix>_<NN>), matching the app's MockCatalog ids. id_from=stem: id = <id_prefix>_<category>_<file stem> (pets, pose frames).",
   "sections": [
     {
       "kind": "batteries",
       "id_prefix": "battery",
       "categories": [
-        {"id": "trending", "title": "Trending"},
-        {"id": "christmas", "title": "Christmas"},
-        {"id": "gta6", "title": "GTA 6"},
-        {"id": "ninja", "title": "Ninja"},
-        {"id": "cute", "title": "Cute"},
-        {"id": "animal", "title": "Animal"},
-        {"id": "fruit", "title": "Fruit"},
-        {"id": "love", "title": "Love"},
-        {"id": "nature", "title": "Nature"},
-        {"id": "bunnies", "title": "Bunnies"},
-        {"id": "ocean", "title": "Ocean"},
-        {"id": "sweets", "title": "Sweets"},
-        {"id": "space", "title": "Space"},
-        {"id": "dino", "title": "Dino"},
-        {"id": "halloween", "title": "Halloween"},
-        {"id": "football", "title": "Football"},
-        {"id": "kpop", "title": "K-Pop"},
-        {"id": "food", "title": "Food"}
+        {
+          "id": "trending",
+          "title": "Trending"
+        },
+        {
+          "id": "christmas",
+          "title": "Christmas"
+        },
+        {
+          "id": "gta6",
+          "title": "GTA 6"
+        },
+        {
+          "id": "ninja",
+          "title": "Ninja"
+        },
+        {
+          "id": "cute",
+          "title": "Cute"
+        },
+        {
+          "id": "animal",
+          "title": "Animal"
+        },
+        {
+          "id": "fruit",
+          "title": "Fruit"
+        },
+        {
+          "id": "love",
+          "title": "Love"
+        },
+        {
+          "id": "nature",
+          "title": "Nature"
+        },
+        {
+          "id": "bunnies",
+          "title": "Bunnies"
+        },
+        {
+          "id": "ocean",
+          "title": "Ocean"
+        },
+        {
+          "id": "sweets",
+          "title": "Sweets"
+        },
+        {
+          "id": "space",
+          "title": "Space"
+        },
+        {
+          "id": "dino",
+          "title": "Dino"
+        },
+        {
+          "id": "halloween",
+          "title": "Halloween"
+        },
+        {
+          "id": "football",
+          "title": "Football"
+        },
+        {
+          "id": "kpop",
+          "title": "K-Pop"
+        },
+        {
+          "id": "food",
+          "title": "Food"
+        }
       ]
     },
     {
       "kind": "stickers",
       "id_prefix": "sticker",
       "categories": [
-        {"id": "chibi", "title": "Chibi"},
-        {"id": "festival", "title": "Festival"},
-        {"id": "sports", "title": "Sports"},
-        {"id": "gta6", "title": "GTA 6"},
-        {"id": "love", "title": "Love", "retired": true}
+        {
+          "id": "chibi",
+          "title": "Chibi"
+        },
+        {
+          "id": "festival",
+          "title": "Festival"
+        },
+        {
+          "id": "sports",
+          "title": "Sports"
+        },
+        {
+          "id": "gta6",
+          "title": "GTA 6"
+        },
+        {
+          "id": "love",
+          "title": "Love",
+          "retired": true
+        }
       ]
     },
     {
@@ -41,6 +111,150 @@
       "id_prefix": "notch",
       "flat": true,
       "title": "Notch"
+    },
+    {
+      "kind": "emojis",
+      "id_prefix": "emoji",
+      "categories": [
+        {
+          "id": "trending",
+          "title": "Trending"
+        },
+        {
+          "id": "christmas",
+          "title": "Christmas"
+        },
+        {
+          "id": "gta6",
+          "title": "GTA 6"
+        },
+        {
+          "id": "ninja",
+          "title": "Ninja"
+        },
+        {
+          "id": "cute",
+          "title": "Cute"
+        },
+        {
+          "id": "animal",
+          "title": "Animal"
+        },
+        {
+          "id": "fruit",
+          "title": "Fruit"
+        },
+        {
+          "id": "love",
+          "title": "Love"
+        },
+        {
+          "id": "nature",
+          "title": "Nature"
+        },
+        {
+          "id": "bunnies",
+          "title": "Bunnies"
+        },
+        {
+          "id": "ocean",
+          "title": "Ocean"
+        },
+        {
+          "id": "sweets",
+          "title": "Sweets"
+        },
+        {
+          "id": "space",
+          "title": "Space"
+        },
+        {
+          "id": "dino",
+          "title": "Dino"
+        },
+        {
+          "id": "halloween",
+          "title": "Halloween"
+        },
+        {
+          "id": "football",
+          "title": "Football"
+        },
+        {
+          "id": "kpop",
+          "title": "K-Pop"
+        },
+        {
+          "id": "food",
+          "title": "Food"
+        }
+      ]
+    },
+    {
+      "kind": "backgrounds",
+      "id_prefix": "bg",
+      "flat": true,
+      "title": "Backgrounds"
+    },
+    {
+      "kind": "troll",
+      "id_prefix": "troll",
+      "flat": true,
+      "title": "Battery Troll"
+    },
+    {
+      "kind": "animations",
+      "id_prefix": "anim",
+      "flat": true,
+      "title": "Animations"
+    },
+    {
+      "kind": "pets",
+      "id_prefix": "pet",
+      "id_from": "stem",
+      "categories": [
+        {
+          "id": "christmas",
+          "title": "Christmas"
+        },
+        {
+          "id": "players",
+          "title": "Players"
+        },
+        {
+          "id": "wc2026",
+          "title": "WC 2026"
+        },
+        {
+          "id": "cute",
+          "title": "Cute",
+          "retired": true
+        }
+      ]
+    },
+    {
+      "kind": "pet_frames",
+      "id_prefix": "frame",
+      "id_from": "stem",
+      "categories": [
+        {
+          "id": "christmas",
+          "title": "Christmas"
+        },
+        {
+          "id": "players",
+          "title": "Players"
+        },
+        {
+          "id": "wc2026",
+          "title": "WC 2026"
+        },
+        {
+          "id": "cute",
+          "title": "Cute",
+          "retired": true
+        }
+      ]
     }
   ]
 }

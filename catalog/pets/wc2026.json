@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "kind": "pets",
+  "id": "wc2026",
+  "title": "WC 2026",
+  "items": [
+    {
+      "id": "pet_wc2026_pet_01",
+      "file": "pet_01.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pets/wc2026/pet_01.webp",
+      "width": 192,
+      "height": 208,
+      "animated": true,
+      "bytes": 20942,
+      "sha256": "52ae8f5ec8aef8618cfab6ba70ca4714999d653b7eb2d5e79dafacb9a1451d1a"
+    },
+    {
+      "id": "pet_wc2026_pet_02",
+      "file": "pet_02.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pets/wc2026/pet_02.webp",
+      "width": 192,
+      "height": 208,
+      "animated": true,
+      "bytes": 20984,
+      "sha256": "2e954bd22f00b096888fc0ec70b37639dc479b31fbeb51351de4ebb005187788"
+    },
+    {
+      "id": "pet_wc2026_pet_03",
+      "file": "pet_03.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pets/wc2026/pet_03.webp",
+      "width": 192,
+      "height": 208,
+      "animated": true,
+      "bytes": 22954,
+      "sha256": "9e352e502099dad560e43568b5c722a01af23091c8c582966242293c7723c561"
+    },
+    {
+      "id": "pet_wc2026_pet_04",
+      "file": "pet_04.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pets/wc2026/pet_04.webp",
+      "width": 192,
+      "height": 208,
+      "animated": true,
+      "bytes": 18014,
+      "sha256": "53b7f61439eeccd974e7d6bffde372a50b767a893e5dc8e0909876b370bf91bc"
+    },
+    {
+      "id": "pet_wc2026_pet_05",
+      "file": "pet_05.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pets/wc2026/pet_05.webp",
+      "width": 192,
+      "height": 208,
+      "animated": true,
+      "bytes": 21664,
+      "sha256": "2e881c6935988ba1bddb072b423c949069ca08f0fd8a968db950842a134f10ab"
+    },
+    {
+      "id": "pet_wc2026_pet_06",
+      "file": "pet_06.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pets/wc2026/pet_06.webp",
+      "width": 192,
+      "height": 208,
+      "animated": true,
+      "bytes": 19396,
+      "sha256": "d5955df92b087cb9d3d8d9c9e5c165d8c990aad0e443beb93e9ef204659fa5a3"
+    }
+  ]
+}

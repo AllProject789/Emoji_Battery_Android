@@ -1,0 +1,128 @@
+{
+  "schema_version": 1,
+  "kind": "emojis",
+  "id": "animal",
+  "title": "Animal",
+  "items": [
+    {
+      "id": "emoji_animal_01",
+      "file": "e_01.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/animal/e_01.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 18332,
+      "sha256": "5d57acffd0dcbe5909d3fb2805d05acf378c6cf984e17c0bae55c33777da5101"
+    },
+    {
+      "id": "emoji_animal_02",
+      "file": "e_02.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/animal/e_02.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 14848,
+      "sha256": "eb66eda3b0518caaf32af0ed53c8acd7ea965170a90613edcfe3ac6b2e0a20a0"
+    },
+    {
+      "id": "emoji_animal_03",
+      "file": "e_03.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/animal/e_03.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 15838,
+      "sha256": "fd4de1879607fd06d62529e350a8b0730e61f5ca8f2fafd25752be0326c3a000"
+    },
+    {
+      "id": "emoji_animal_04",
+      "file": "e_04.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/animal/e_04.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 17094,
+      "sha256": "442b3740eb2f4aefebd6bb448a5b8ae63335f956a21394992ec65b2db697279c"
+    },
+    {
+      "id": "emoji_animal_05",
+      "file": "e_05.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/animal/e_05.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 15532,
+      "sha256": "385158333ee1d052c8ba1b3cf25e5be56f4001c05d9a5295ca61569bbe67dad4"
+    },
+    {
+      "id": "emoji_animal_06",
+      "file": "e_06.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/animal/e_06.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 16286,
+      "sha256": "fa3aaa0b3fd73332f0411707c2318a52baf5ee0d2a431f2728e57b4474098494"
+    },
+    {
+      "id": "emoji_animal_07",
+      "file": "e_07.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/animal/e_07.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 15496,
+      "sha256": "3651cc5d2aeb5d5a7d303d3a2bd458e4f73d9f965ec23753abab2013fa06394b"
+    },
+    {
+      "id": "emoji_animal_08",
+      "file": "e_08.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/animal/e_08.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 15376,
+      "sha256": "a3d8fefe8fdba66d10d61a10087c81616c907d8cf0e14774a86f9da23de54d8b"
+    },
+    {
+      "id": "emoji_animal_09",
+      "file": "e_09.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/animal/e_09.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 16412,
+      "sha256": "c3e632adb1e3718eb2e761446292b06d66c4f4b4e70d494d4162b806337bf3ae"
+    },
+    {
+      "id": "emoji_animal_10",
+      "file": "e_10.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/animal/e_10.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 18030,
+      "sha256": "1653bc1180caf338a9a90156dfb826dce855b0724f0211449cfb2ae40432136d"
+    },
+    {
+      "id": "emoji_animal_11",
+      "file": "e_11.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/animal/e_11.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 18582,
+      "sha256": "a678a18901cedef9205da2e47f760fbc80cb091ec25c0c0f31aa86b4bbc6955d"
+    },
+    {
+      "id": "emoji_animal_12",
+      "file": "e_12.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/animal/e_12.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 16906,
+      "sha256": "29585a48f92ee172cef486b5a1a84d3af79b4b5f2ee6dd03fdce6e29da3271d9"
+    }
+  ]
+}

@@ -1,0 +1,128 @@
+{
+  "schema_version": 1,
+  "kind": "emojis",
+  "id": "nature",
+  "title": "Nature",
+  "items": [
+    {
+      "id": "emoji_nature_01",
+      "file": "e_01.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/nature/e_01.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 12840,
+      "sha256": "c469f4b5457b648710666f5d3ec26375751eb55140225a2b9d75e6954900d7f5"
+    },
+    {
+      "id": "emoji_nature_02",
+      "file": "e_02.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/nature/e_02.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 14206,
+      "sha256": "a2cd0a75276d6216246d8f09335308ac44867b52c476c57d025ecc3b88ab1b94"
+    },
+    {
+      "id": "emoji_nature_03",
+      "file": "e_03.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/nature/e_03.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 11682,
+      "sha256": "fefd5f3d3bb1d0170bf97b174cc9b361cbc0aa0506fd1b4570398382368f6574"
+    },
+    {
+      "id": "emoji_nature_04",
+      "file": "e_04.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/nature/e_04.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 13552,
+      "sha256": "5c9f8f61a9131d5abbe87c5b97ba9990775ff863c8459208d96d43af13028fa9"
+    },
+    {
+      "id": "emoji_nature_05",
+      "file": "e_05.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/nature/e_05.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 13496,
+      "sha256": "425ce4705ca7c0bfef0fdbc32735cfa971927de4246eecf2d340cd8dc817dea7"
+    },
+    {
+      "id": "emoji_nature_06",
+      "file": "e_06.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/nature/e_06.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 12478,
+      "sha256": "9cf0db29dfda5205a16ac39e9e4602ad247ac29383409028610af728be51683f"
+    },
+    {
+      "id": "emoji_nature_07",
+      "file": "e_07.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/nature/e_07.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 11120,
+      "sha256": "5c5cdc274711356406cc7b5a0c2777d96424752f401900db473766d44d44ca06"
+    },
+    {
+      "id": "emoji_nature_08",
+      "file": "e_08.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/nature/e_08.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 12300,
+      "sha256": "d775b3709261931758cbdd35185b57361b9bc16730d6ee78c29b46a8072655c8"
+    },
+    {
+      "id": "emoji_nature_09",
+      "file": "e_09.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/nature/e_09.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 14258,
+      "sha256": "7c0316b082bb4806c2ba00e69f9118e6c7a504f8367bfd83897a3e54cbf834a0"
+    },
+    {
+      "id": "emoji_nature_10",
+      "file": "e_10.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/nature/e_10.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 11760,
+      "sha256": "66a8aa2f91ae9ff4317ebe52281b9f11c26fff7af736c043a2e33c8459f55364"
+    },
+    {
+      "id": "emoji_nature_11",
+      "file": "e_11.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/nature/e_11.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 14470,
+      "sha256": "a0dd36bc7d0b62f09e48c8f191d223484ea34456d6656077d06ccc345398910e"
+    },
+    {
+      "id": "emoji_nature_12",
+      "file": "e_12.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/nature/e_12.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 16160,
+      "sha256": "149774d7cf4bb4d1c1d857b9806611132428bb535e3407322588d70eedcf1135"
+    }
+  ]
+}

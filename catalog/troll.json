@@ -1,0 +1,127 @@
+{
+  "schema_version": 1,
+  "kind": "troll",
+  "title": "Battery Troll",
+  "items": [
+    {
+      "id": "troll_01",
+      "file": "t_01.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/troll/t_01.webp",
+      "width": 512,
+      "height": 256,
+      "animated": false,
+      "bytes": 23698,
+      "sha256": "d2cda1e6cc5a51b7de34df7543923801e1e610b6d032b988d733cb96356a3098"
+    },
+    {
+      "id": "troll_02",
+      "file": "t_02.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/troll/t_02.webp",
+      "width": 512,
+      "height": 256,
+      "animated": false,
+      "bytes": 16840,
+      "sha256": "dc215ae0a7c2dfa98eced66fac0e4032586a42140e9a5f801c26c15c37af7760"
+    },
+    {
+      "id": "troll_03",
+      "file": "t_03.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/troll/t_03.webp",
+      "width": 512,
+      "height": 256,
+      "animated": false,
+      "bytes": 18048,
+      "sha256": "d19d11b03c0a6a74f4f77b011a5283a47ec75e364d5e0858a44b9c3e3bcc972c"
+    },
+    {
+      "id": "troll_04",
+      "file": "t_04.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/troll/t_04.webp",
+      "width": 512,
+      "height": 256,
+      "animated": false,
+      "bytes": 18184,
+      "sha256": "490282af71ebf432247e64f07c6bfb0cc65b46f1324a12ae8fff5846ca4d6ebc"
+    },
+    {
+      "id": "troll_05",
+      "file": "t_05.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/troll/t_05.webp",
+      "width": 512,
+      "height": 256,
+      "animated": false,
+      "bytes": 19752,
+      "sha256": "6a2681ff42f7614d0f01a666bf571eb0084743aeae7d8f736f3f09c567093d65"
+    },
+    {
+      "id": "troll_06",
+      "file": "t_06.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/troll/t_06.webp",
+      "width": 512,
+      "height": 256,
+      "animated": false,
+      "bytes": 20568,
+      "sha256": "fb52de78ed7fc4d8b5ef81a49ae041ca69eb705803cd74c9501e96aad88312a4"
+    },
+    {
+      "id": "troll_07",
+      "file": "t_07.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/troll/t_07.webp",
+      "width": 512,
+      "height": 256,
+      "animated": false,
+      "bytes": 19894,
+      "sha256": "cf44fc5e0b4a0139d8f0cbd17747e0f5699724954bcc40d43ba4d9e7a92f6820"
+    },
+    {
+      "id": "troll_08",
+      "file": "t_08.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/troll/t_08.webp",
+      "width": 512,
+      "height": 256,
+      "animated": false,
+      "bytes": 17112,
+      "sha256": "bc543ed6989126da004d1cbf40363710af7688537d358340a6748b943df69265"
+    },
+    {
+      "id": "troll_09",
+      "file": "t_09.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/troll/t_09.webp",
+      "width": 512,
+      "height": 256,
+      "animated": false,
+      "bytes": 20554,
+      "sha256": "f82477c5c250ad8aa0ecbb8495781b851346b898c4cf35a3a357ea331c99aebe"
+    },
+    {
+      "id": "troll_10",
+      "file": "t_10.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/troll/t_10.webp",
+      "width": 512,
+      "height": 256,
+      "animated": false,
+      "bytes": 20760,
+      "sha256": "a2587d509581361446c330ee44a3fea789cb993973f773bd44ee3b1492390bcc"
+    },
+    {
+      "id": "troll_11",
+      "file": "t_11.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/troll/t_11.webp",
+      "width": 512,
+      "height": 256,
+      "animated": false,
+      "bytes": 18902,
+      "sha256": "d6a91ef50ab5a390a83c2cc6aefa97c646b1e1a5620f7ae0bc196a829a413da2"
+    },
+    {
+      "id": "troll_12",
+      "file": "t_12.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/troll/t_12.webp",
+      "width": 512,
+      "height": 256,
+      "animated": false,
+      "bytes": 19974,
+      "sha256": "fe55888242fce68e2879a292895f8c1117263e92ee40f96fed8ab8b3513be105"
+    }
+  ]
+}

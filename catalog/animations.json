@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "kind": "animations",
+  "title": "Animations",
+  "items": [
+    {
+      "id": "anim_01",
+      "file": "a_01.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/animations/a_01.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 13596,
+      "sha256": "b6d78a1bc5e0f1e87f5b0040d327b193a1c60fd25f4cdbba7a041e2a38d5dd31"
+    },
+    {
+      "id": "anim_02",
+      "file": "a_02.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/animations/a_02.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 16026,
+      "sha256": "ed3c492b204a0e190dc2f24cb7abeeea5c55866354e04ffbf16f0ecc856f08f7"
+    },
+    {
+      "id": "anim_03",
+      "file": "a_03.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/animations/a_03.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 13624,
+      "sha256": "36b873edca3788f63caac28805d155ddecc954d885298686e6a8f333dd458f6b"
+    },
+    {
+      "id": "anim_04",
+      "file": "a_04.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/animations/a_04.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 16190,
+      "sha256": "e44a2a1683206d8dbeda26bb71ff06cb777a79aa5ee57761ea2dd45ac75449ef"
+    },
+    {
+      "id": "anim_05",
+      "file": "a_05.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/animations/a_05.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 16004,
+      "sha256": "b324894198914ffa91608805114f16d61028c48c44d2dbacac7cbfabb25a3321"
+    },
+    {
+      "id": "anim_06",
+      "file": "a_06.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/animations/a_06.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 14048,
+      "sha256": "ad870da514f3d8ea9c0e40d85afcfee06befcbd0da8fad23f027c4406eb8fd37"
+    }
+  ]
+}

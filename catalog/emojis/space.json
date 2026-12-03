@@ -1,0 +1,128 @@
+{
+  "schema_version": 1,
+  "kind": "emojis",
+  "id": "space",
+  "title": "Space",
+  "items": [
+    {
+      "id": "emoji_space_01",
+      "file": "e_01.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/space/e_01.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 14930,
+      "sha256": "0f2a6e1388ee03e0b5bcbe6c8a09803ba5cb85d15ad338b119d766e108e8e190"
+    },
+    {
+      "id": "emoji_space_02",
+      "file": "e_02.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/space/e_02.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 11458,
+      "sha256": "3ba04619d21dd2e4a75b4b2e1806ddb7bc8971c54c87e0581e34c28af8cab326"
+    },
+    {
+      "id": "emoji_space_03",
+      "file": "e_03.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/space/e_03.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 12146,
+      "sha256": "6d19d5bcc505791f29bf84ee3395a27ccd9eeb5759018c34898686d59da3aea7"
+    },
+    {
+      "id": "emoji_space_04",
+      "file": "e_04.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/space/e_04.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 13968,
+      "sha256": "1eaeae6a8340b1314ea5375b702232924f2b092d90486fa3c8deefc3175a27fc"
+    },
+    {
+      "id": "emoji_space_05",
+      "file": "e_05.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/space/e_05.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 14204,
+      "sha256": "53a387695f33070e936f1e3f01646b9b5458f64efa8ccb9afe4b182307db9e7d"
+    },
+    {
+      "id": "emoji_space_06",
+      "file": "e_06.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/space/e_06.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 11226,
+      "sha256": "6dfeec8dd8e70b492d8901dc309b4fae9c1d0676b750129038e9dbb10895b54e"
+    },
+    {
+      "id": "emoji_space_07",
+      "file": "e_07.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/space/e_07.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 11028,
+      "sha256": "7ffd66178895b9ebbb8abec1a7742b50914a2faaed750c31cdebe4c5d87646b6"
+    },
+    {
+      "id": "emoji_space_08",
+      "file": "e_08.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/space/e_08.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 14320,
+      "sha256": "185bb2528f1b4c4d554ec6d6b1656188fe497346f0acd965e337092a22d138fd"
+    },
+    {
+      "id": "emoji_space_09",
+      "file": "e_09.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/space/e_09.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 14352,
+      "sha256": "a28462a3be28ba1bc69049e22755ff882d79c7ce0701dc10f115e0d3ff22c331"
+    },
+    {
+      "id": "emoji_space_10",
+      "file": "e_10.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/space/e_10.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 16100,
+      "sha256": "2372aea53e86164132e2a733cf15e2138d284d17b93fc727afd086c93be4fdfe"
+    },
+    {
+      "id": "emoji_space_11",
+      "file": "e_11.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/space/e_11.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 12554,
+      "sha256": "f939420e1e723a413de0bc8362ae66c806d4f1c4a861d9d4ea95625180cddd99"
+    },
+    {
+      "id": "emoji_space_12",
+      "file": "e_12.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/space/e_12.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 14678,
+      "sha256": "9164666095ed97ba4a2ddaa3074bd860e9c4fba1c151b0af968ab66359d395ed"
+    }
+  ]
+}

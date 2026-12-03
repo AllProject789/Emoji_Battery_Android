@@ -1,0 +1,128 @@
+{
+  "schema_version": 1,
+  "kind": "emojis",
+  "id": "fruit",
+  "title": "Fruit",
+  "items": [
+    {
+      "id": "emoji_fruit_01",
+      "file": "e_01.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/fruit/e_01.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 11712,
+      "sha256": "9e10182f2ec7ebea85800e83989abc4fe0818de0b17a1cb94b7c01190647e894"
+    },
+    {
+      "id": "emoji_fruit_02",
+      "file": "e_02.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/fruit/e_02.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 14316,
+      "sha256": "5d654a05b86966a81825e4518f58b999407a884bc192a3be4a613bccae202b22"
+    },
+    {
+      "id": "emoji_fruit_03",
+      "file": "e_03.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/fruit/e_03.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 13836,
+      "sha256": "5d4d837b36cd482240139f8ebfd3f1ec9d269789062527b7b160f00f1514b6b1"
+    },
+    {
+      "id": "emoji_fruit_04",
+      "file": "e_04.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/fruit/e_04.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 10270,
+      "sha256": "2ca75332796a2dcdfe3aef1afb81dc6e4146017245ce195c825cfb3b16f69406"
+    },
+    {
+      "id": "emoji_fruit_05",
+      "file": "e_05.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/fruit/e_05.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 14712,
+      "sha256": "55fce431d2a812f324e018e8abcd31494560fcbb7cb07744df5f014441122511"
+    },
+    {
+      "id": "emoji_fruit_06",
+      "file": "e_06.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/fruit/e_06.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 13862,
+      "sha256": "9095e63da18c61dca6e970452f38bd3e874b470b2b63ab2b052b2660eed5c8e7"
+    },
+    {
+      "id": "emoji_fruit_07",
+      "file": "e_07.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/fruit/e_07.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 14492,
+      "sha256": "bb0c9758d288d66c87bb873bcd06914f759150d6fe3092d28f95bf560456fcea"
+    },
+    {
+      "id": "emoji_fruit_08",
+      "file": "e_08.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/fruit/e_08.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 11510,
+      "sha256": "6095fc19aabab5c87fd6cc51b6cf2a01181c8889f5254b751b6fd7c565ce48a9"
+    },
+    {
+      "id": "emoji_fruit_09",
+      "file": "e_09.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/fruit/e_09.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 13118,
+      "sha256": "d664f8dbdf92d933d0765be43fb4c427e88c30c886740d3caa0c84a6ac4255a1"
+    },
+    {
+      "id": "emoji_fruit_10",
+      "file": "e_10.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/fruit/e_10.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 14760,
+      "sha256": "fa925c0bdbe7b1fef119e9bcb8b6910b2179e936d05aca51c8311138ab3929fb"
+    },
+    {
+      "id": "emoji_fruit_11",
+      "file": "e_11.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/fruit/e_11.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 11204,
+      "sha256": "0c8424b6b05493e830c5e0c7f1f8cd518e8a0d25755b93eb3ee0a527c5b5e6e4"
+    },
+    {
+      "id": "emoji_fruit_12",
+      "file": "e_12.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/fruit/e_12.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 13330,
+      "sha256": "6617384f93eac7b25b5100924d8fcc175669b6fb6380994ad1d51a54a18d9d7b"
+    }
+  ]
+}

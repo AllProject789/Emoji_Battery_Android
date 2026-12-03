@@ -1,0 +1,128 @@
+{
+  "schema_version": 1,
+  "kind": "emojis",
+  "id": "dino",
+  "title": "Dino",
+  "items": [
+    {
+      "id": "emoji_dino_01",
+      "file": "e_01.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/dino/e_01.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 14140,
+      "sha256": "d4f818265c68bb644ac5e3e5a6c2a798968c22847864b89eb0946521060bbebc"
+    },
+    {
+      "id": "emoji_dino_02",
+      "file": "e_02.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/dino/e_02.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 13798,
+      "sha256": "4c1b8b30b7bb609704bd9c7b0c86279927259d35068a60b9ac3b1de5312f1a85"
+    },
+    {
+      "id": "emoji_dino_03",
+      "file": "e_03.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/dino/e_03.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 13542,
+      "sha256": "99376d0ff7e6254118d234558584b5626f9026a7a43154ea6b33120c56d01527"
+    },
+    {
+      "id": "emoji_dino_04",
+      "file": "e_04.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/dino/e_04.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 13720,
+      "sha256": "ffb9ab227a4d2b5ee6366ac0ca3cb21dffb893f82eee1c8f473504fb9bdf64fc"
+    },
+    {
+      "id": "emoji_dino_05",
+      "file": "e_05.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/dino/e_05.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 13936,
+      "sha256": "47de3d8b56d790590fce723b36339e3cd555e6eb204beedd64c395647c40ba72"
+    },
+    {
+      "id": "emoji_dino_06",
+      "file": "e_06.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/dino/e_06.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 12362,
+      "sha256": "b15a9bf28a482b08fd86bab07a03fbabee9e5d73ef0a77fdef1648f4eeb70ad2"
+    },
+    {
+      "id": "emoji_dino_07",
+      "file": "e_07.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/dino/e_07.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 14628,
+      "sha256": "86886841042a42ac18604891fdeec97bf43c106039b835bec71772d19bd87aff"
+    },
+    {
+      "id": "emoji_dino_08",
+      "file": "e_08.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/dino/e_08.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 14480,
+      "sha256": "7d7fb2abbdae9a51c41c4f7b85a8b6acaf093e6a85422f563775f8babcac954c"
+    },
+    {
+      "id": "emoji_dino_09",
+      "file": "e_09.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/dino/e_09.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 13646,
+      "sha256": "a6975007c3384a4123bc824a93553cc5ca89962947749a4f6ab879c9a69c8c8d"
+    },
+    {
+      "id": "emoji_dino_10",
+      "file": "e_10.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/dino/e_10.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 12822,
+      "sha256": "0241168cc77df59af2c007bedb0e11d75fcafec423331f2b94400c9e31451ab7"
+    },
+    {
+      "id": "emoji_dino_11",
+      "file": "e_11.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/dino/e_11.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 17794,
+      "sha256": "dffed6048cfb48425082d16d0f6ee5fddf609105216b1f503d958a0b90ce81eb"
+    },
+    {
+      "id": "emoji_dino_12",
+      "file": "e_12.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/dino/e_12.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 15940,
+      "sha256": "6d8e35771e29e6060f1363f35353821687c5710d242419455bcb4a7b75bebead"
+    }
+  ]
+}

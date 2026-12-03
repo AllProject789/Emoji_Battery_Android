@@ -1,0 +1,128 @@
+{
+  "schema_version": 1,
+  "kind": "emojis",
+  "id": "cute",
+  "title": "Cute",
+  "items": [
+    {
+      "id": "emoji_cute_01",
+      "file": "e_01.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/cute/e_01.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 11920,
+      "sha256": "472535e2c4413a898ddfc21d00113d0bb294352bc1590b179bf7c5bea25a9a8a"
+    },
+    {
+      "id": "emoji_cute_02",
+      "file": "e_02.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/cute/e_02.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 13970,
+      "sha256": "78efba1138d6d5cc8817f6ecc4844705a6f9604bb839f29d50573f9ee7743a77"
+    },
+    {
+      "id": "emoji_cute_03",
+      "file": "e_03.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/cute/e_03.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 13784,
+      "sha256": "1cc6769da352fb25cb11824d82f1257aedfe04c22a24c26ad085d78f9f0fd568"
+    },
+    {
+      "id": "emoji_cute_04",
+      "file": "e_04.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/cute/e_04.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 13548,
+      "sha256": "aa23f2477415bc0ca90a5de7fc872bf93c145caa6baa1c202185bb3aaf13ee91"
+    },
+    {
+      "id": "emoji_cute_05",
+      "file": "e_05.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/cute/e_05.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 14668,
+      "sha256": "f9417eff41e8a3bc24cbfc660af9385ed88860f3d6b8ccb0680e90329d52b08c"
+    },
+    {
+      "id": "emoji_cute_06",
+      "file": "e_06.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/cute/e_06.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 12658,
+      "sha256": "ca89e24d5ca90515adbba2f7917cf961afc517136b6bb3a9aa5195aa313a0f12"
+    },
+    {
+      "id": "emoji_cute_07",
+      "file": "e_07.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/cute/e_07.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 14206,
+      "sha256": "0a1b4b7a1ec7cc7d0c629d07276d9a7ecd18d02448b50701cd57a7a7b9c87c2d"
+    },
+    {
+      "id": "emoji_cute_08",
+      "file": "e_08.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/cute/e_08.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 13968,
+      "sha256": "18f0fa8b328f32b73909030008728f582a79aa0e15222c6981f797d0e77d3d8a"
+    },
+    {
+      "id": "emoji_cute_09",
+      "file": "e_09.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/cute/e_09.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 9608,
+      "sha256": "9661a33c14f21c1999a01e2f6cd0787e1d9c07b8c03eb2fe037054ec654054a3"
+    },
+    {
+      "id": "emoji_cute_10",
+      "file": "e_10.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/cute/e_10.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 14902,
+      "sha256": "d59b352e52ffbefa9f1e3312a35117e4ef8456df59be8aae0bde3987762b83c4"
+    },
+    {
+      "id": "emoji_cute_11",
+      "file": "e_11.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/cute/e_11.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 15180,
+      "sha256": "0f197b4856faff8ca6050dd7d58421989b358ba332af7ef6257cce5583f33602"
+    },
+    {
+      "id": "emoji_cute_12",
+      "file": "e_12.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/cute/e_12.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 13196,
+      "sha256": "ff1bf3686c8d73b23ad2c6d9d06d916db881a75a56d411b0ab7deb1be56cdc32"
+    }
+  ]
+}

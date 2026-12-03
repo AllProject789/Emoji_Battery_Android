@@ -48,7 +48,7 @@ def webp_info(data: bytes) -> tuple[int, int, bool] | None:
     return None
 
 
-def scan(folder: Path, id_base: str, problems: list[str]) -> list[dict]:
+def scan(folder: Path, id_base: str, problems: list[str], full_stem: bool = False) -> list[dict]:
     items = []
     for img in sorted(folder.glob("*.webp")):
         data = img.read_bytes()
@@ -60,7 +60,7 @@ def scan(folder: Path, id_base: str, problems: list[str]) -> list[dict]:
         if len(data) > MAX_BYTES:
             problems.append(f"too large ({len(data)} B): {rel}")
         items.append({
-            "id": f"{id_base}_{img.stem.split('_')[-1]}",
+            "id": f"{id_base}_{img.stem if full_stem else img.stem.split('_')[-1]}",
             "file": img.name,
             "image_url": RAW_BASE + rel,
             "width": info[0],
@@ -82,12 +82,13 @@ def build() -> tuple[dict, dict[str, dict], list[str]]:
     sections = []
     for sec in config:
         kind, prefix = sec["kind"], sec["id_prefix"]
+        full_stem = sec.get("id_from") == "stem"
         base = ROOT / "images" / kind
         if not base.is_dir():
             problems.append(f"missing folder images/{kind}")
             continue
         if sec.get("flat"):
-            items = scan(base, prefix, problems)
+            items = scan(base, prefix, problems, full_stem)
             rel_file = f"catalog/{kind}.json"
             files[rel_file] = {"schema_version": 1, "kind": kind, "title": sec.get("title", kind), "items": items}
             sections.append({"kind": kind, "flat": True, "total": len(items), "file": rel_file})
@@ -102,7 +103,7 @@ def build() -> tuple[dict, dict[str, dict], list[str]]:
             if not folder.is_dir():
                 problems.append(f"missing folder images/{kind}/{c['id']}")
                 continue
-            items = scan(folder, f"{prefix}_{c['id']}", problems)
+            items = scan(folder, f"{prefix}_{c['id']}", problems, full_stem)
             rel_file = f"catalog/{kind}/{c['id']}.json"
             files[rel_file] = {"schema_version": 1, "kind": kind, "id": c["id"], "title": c["title"], "items": items}
             entry = {"id": c["id"], "title": c["title"], "count": len(items), "file": rel_file}
@@ -142,14 +143,20 @@ def main() -> int:
 
     for stale in CATALOG.rglob("*.json"):
         rel = stale.relative_to(ROOT).as_posix()
-        if rel != "catalog/manifest.json" and rel not in files:
+        if rel not in ("catalog/manifest.json", "catalog/app_index.json") and rel not in files:
             stale.unlink()
     for rel, body in files.items():
         out = ROOT / rel
         out.parent.mkdir(parents=True, exist_ok=True)
         out.write_text(json.dumps(body, indent=2, ensure_ascii=False) + "\n")
     (CATALOG / "manifest.json").write_text(json.dumps(manifest, indent=2, ensure_ascii=False) + "\n")
-    print("wrote catalog/manifest.json +", len(files), "files")
+    # File list for the app's AssetIndex (discovery of pets/stickers/frames without bundling them).
+    # Copy it to the app as assets/config/remote_index.json after every change.
+    index = sorted(
+        "assets/" + item["image_url"][len(RAW_BASE):] for body in files.values() for item in body["items"]
+    )
+    (CATALOG / "app_index.json").write_text(json.dumps({"catalog_version": manifest["catalog_version"], "files": index}) + "\n")
+    print("wrote catalog/manifest.json + app_index.json +", len(files), "files")
     return 0
 
 

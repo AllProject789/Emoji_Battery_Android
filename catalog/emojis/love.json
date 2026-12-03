@@ -1,0 +1,128 @@
+{
+  "schema_version": 1,
+  "kind": "emojis",
+  "id": "love",
+  "title": "Love",
+  "items": [
+    {
+      "id": "emoji_love_01",
+      "file": "e_01.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/love/e_01.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 12238,
+      "sha256": "63d07aad1923fcab9bbe89a371e1acb6955582b74d5071b6509293107c9d5676"
+    },
+    {
+      "id": "emoji_love_02",
+      "file": "e_02.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/love/e_02.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 10150,
+      "sha256": "b065befaf78f5279dc573432e2f8742ed1e9af1c3fca9b5b79cb7b6d6fd5c327"
+    },
+    {
+      "id": "emoji_love_03",
+      "file": "e_03.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/love/e_03.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 14030,
+      "sha256": "d971b9518a310063b60891bd38a7f605122cb9e11440630a7d1c2f956741df96"
+    },
+    {
+      "id": "emoji_love_04",
+      "file": "e_04.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/love/e_04.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 13866,
+      "sha256": "eb15e70bdd5b2a0faf8eb6be08b6c27225cf1f3ce1caa609e473caedd786f1f8"
+    },
+    {
+      "id": "emoji_love_05",
+      "file": "e_05.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/love/e_05.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 11114,
+      "sha256": "53f9fc0139bc2f3d2ccf3b3b6974574a5bcb21b917ae36ac3ef9672e82deb6a5"
+    },
+    {
+      "id": "emoji_love_06",
+      "file": "e_06.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/love/e_06.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 14236,
+      "sha256": "d639a69ade663d5560ac8a899a4fb8e61a4c9df576d90012fc6886e0207b0492"
+    },
+    {
+      "id": "emoji_love_07",
+      "file": "e_07.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/love/e_07.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 14362,
+      "sha256": "d70d8578c280cd302f88848e819a92829a7344699ff5bacc114e721ea6a97f21"
+    },
+    {
+      "id": "emoji_love_08",
+      "file": "e_08.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/love/e_08.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 14074,
+      "sha256": "be3d0152627c0888b8378a95ffbd8c80ef5532110ffba47f1c1207ba9fd46643"
+    },
+    {
+      "id": "emoji_love_09",
+      "file": "e_09.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/love/e_09.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 13214,
+      "sha256": "eadaff3002c99a3b4a420a004798150612b7a597224b40695a6928df706d489f"
+    },
+    {
+      "id": "emoji_love_10",
+      "file": "e_10.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/love/e_10.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 13710,
+      "sha256": "cbfff904430ecf7baf575e7985607d9d791d074ee1f2e54726387bebb7b1794e"
+    },
+    {
+      "id": "emoji_love_11",
+      "file": "e_11.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/love/e_11.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 11774,
+      "sha256": "15f0c1a69af17d48ae81ccaa70e7be302b85813c85cee3d289ea6d51a982f68b"
+    },
+    {
+      "id": "emoji_love_12",
+      "file": "e_12.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/love/e_12.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 14860,
+      "sha256": "25ebc8b8f2b312fe536b6494be48f4c03ce95cf3980e71d0cd0a73bdbd28dba6"
+    }
+  ]
+}

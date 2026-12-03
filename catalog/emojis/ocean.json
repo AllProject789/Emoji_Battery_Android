@@ -1,0 +1,128 @@
+{
+  "schema_version": 1,
+  "kind": "emojis",
+  "id": "ocean",
+  "title": "Ocean",
+  "items": [
+    {
+      "id": "emoji_ocean_01",
+      "file": "e_01.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/ocean/e_01.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 13576,
+      "sha256": "5c995c5e97441e6cca3021c36fc5cbc54c321a2a197dc5f2184f6d24382f43fe"
+    },
+    {
+      "id": "emoji_ocean_02",
+      "file": "e_02.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/ocean/e_02.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 10584,
+      "sha256": "50faf0e6202898180a74a5d2f44493c511716708ec249246444559c8351de7a4"
+    },
+    {
+      "id": "emoji_ocean_03",
+      "file": "e_03.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/ocean/e_03.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 15230,
+      "sha256": "4e922660452a862e0dbd35c2bea13ad889a8d893571c0062f4f5fc3bad51a9df"
+    },
+    {
+      "id": "emoji_ocean_04",
+      "file": "e_04.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/ocean/e_04.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 12900,
+      "sha256": "34a013b990d22b796c37aeb09fd3c6be2410daecfbb5e9a7fc64b05756c755b1"
+    },
+    {
+      "id": "emoji_ocean_05",
+      "file": "e_05.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/ocean/e_05.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 14726,
+      "sha256": "b70603ccc33ee37c6dbf85bbec9862aa07b035281a67399f90f71e69a50b1a88"
+    },
+    {
+      "id": "emoji_ocean_06",
+      "file": "e_06.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/ocean/e_06.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 13420,
+      "sha256": "fb1841827189221b63cd68cbc1145c6742298ba734914648a51b7fa7e3079b8a"
+    },
+    {
+      "id": "emoji_ocean_07",
+      "file": "e_07.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/ocean/e_07.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 11380,
+      "sha256": "0a5586e79cbf18e3cc7fc2c07741a298bcb2a58d6b4034c25e939aba67a99d06"
+    },
+    {
+      "id": "emoji_ocean_08",
+      "file": "e_08.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/ocean/e_08.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 12504,
+      "sha256": "e4e943100567658b9bfca93e1c3a5e7201ddccedf9bd1ab3685823770d3727af"
+    },
+    {
+      "id": "emoji_ocean_09",
+      "file": "e_09.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/ocean/e_09.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 12086,
+      "sha256": "04e06c0b44492533ee19f6f56dbfee345b168f6e6d79a40972e1115e2e094103"
+    },
+    {
+      "id": "emoji_ocean_10",
+      "file": "e_10.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/ocean/e_10.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 14516,
+      "sha256": "6b9be649782f5b3628bde23d8ee700abb31bd78044a530fac51a75fab26abb2e"
+    },
+    {
+      "id": "emoji_ocean_11",
+      "file": "e_11.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/ocean/e_11.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 11708,
+      "sha256": "d1ff677db1da3e04c6f7d7b45b8115ac16b0535db23a768f37bf335ffd9d3a07"
+    },
+    {
+      "id": "emoji_ocean_12",
+      "file": "e_12.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/ocean/e_12.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 14590,
+      "sha256": "db49912d823d10892c23cc5a0156bb105a5125bee04a9069798e14cb80a3a52d"
+    }
+  ]
+}

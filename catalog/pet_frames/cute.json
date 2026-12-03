@@ -1,0 +1,128 @@
+{
+  "schema_version": 1,
+  "kind": "pet_frames",
+  "id": "cute",
+  "title": "Cute",
+  "items": [
+    {
+      "id": "frame_cute_bear_1",
+      "file": "bear_1.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/cute/bear_1.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 3994,
+      "sha256": "bc4dc8f74b6daeefe728a7cf8a1671b86471ba9efc0bfdc736c88a2218cf723a"
+    },
+    {
+      "id": "frame_cute_bear_10",
+      "file": "bear_10.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/cute/bear_10.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4394,
+      "sha256": "dc34c4162127dc2e7e81ebbd6736f3d39062d04117e100d86f07f7cad08307c7"
+    },
+    {
+      "id": "frame_cute_bear_11",
+      "file": "bear_11.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/cute/bear_11.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4680,
+      "sha256": "04687e5205d8b922fed0422e1e0ae109b8225216406d8f710114717d43e0d208"
+    },
+    {
+      "id": "frame_cute_bear_18",
+      "file": "bear_18.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/cute/bear_18.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4656,
+      "sha256": "dba858dc550b3bbec955f8384c9df228154436abc15f99dac91c09ad0afbea7b"
+    },
+    {
+      "id": "frame_cute_bear_19",
+      "file": "bear_19.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/cute/bear_19.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5272,
+      "sha256": "c57df5db9a79a0a4bcb936336e7639cc883b08c9a1b19dd37d1d7dbef6bb85e8"
+    },
+    {
+      "id": "frame_cute_bear_2",
+      "file": "bear_2.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/cute/bear_2.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4558,
+      "sha256": "2c01cd8cd5ff74e0c5fca211f0f91d64eab4aaabb8ddbacbe4cb5848cbc1e32c"
+    },
+    {
+      "id": "frame_cute_bear_3",
+      "file": "bear_3.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/cute/bear_3.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4110,
+      "sha256": "0254a95e559c7ffac3e2d53fc7d319ea82f8baa12d524f35a12cef81cbfd6fec"
+    },
+    {
+      "id": "frame_cute_bear_38",
+      "file": "bear_38.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/cute/bear_38.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4914,
+      "sha256": "6ac2bc8eb7bcb96abd260b862961df29666baf6440e9e37e18ecbc27378862f6"
+    },
+    {
+      "id": "frame_cute_bear_39",
+      "file": "bear_39.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/cute/bear_39.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5554,
+      "sha256": "e2eb3cd2816eff1417528acab9a598a41858cd65b302840149028cc840379064"
+    },
+    {
+      "id": "frame_cute_bear_40",
+      "file": "bear_40.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/cute/bear_40.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6268,
+      "sha256": "f3a73089295562256ac775f3f13b96ac6df442a223659dd8354ccbe94db778f4"
+    },
+    {
+      "id": "frame_cute_bear_41",
+      "file": "bear_41.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/cute/bear_41.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5512,
+      "sha256": "6a902c9ee692de6550ac4e32fff2efa587da1fd2bf0b6f584cdcbd14a08738ac"
+    },
+    {
+      "id": "frame_cute_bear_42",
+      "file": "bear_42.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/cute/bear_42.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5930,
+      "sha256": "844fd79dc7a67c9364ccabefee4392d6b5242b264ffd45d8a38d6e9c38f24e6d"
+    }
+  ]
+}

@@ -1,0 +1,128 @@
+{
+  "schema_version": 1,
+  "kind": "emojis",
+  "id": "sweets",
+  "title": "Sweets",
+  "items": [
+    {
+      "id": "emoji_sweets_01",
+      "file": "e_01.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/sweets/e_01.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 14544,
+      "sha256": "468a19cab87ba39900fb090887ed015ff66670ef365978d28792dff90a9781fe"
+    },
+    {
+      "id": "emoji_sweets_02",
+      "file": "e_02.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/sweets/e_02.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 12584,
+      "sha256": "a0434ae20b3dd3f20251d4cdc613077018de2cfcca4464321647aeba7d42a7bf"
+    },
+    {
+      "id": "emoji_sweets_03",
+      "file": "e_03.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/sweets/e_03.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 11884,
+      "sha256": "a5d90eef2f033e8268b90037a1736a92af2f05dd0b25b17dcfcf37d5f0033a02"
+    },
+    {
+      "id": "emoji_sweets_04",
+      "file": "e_04.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/sweets/e_04.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 11844,
+      "sha256": "8aff2607d7630bff6af75afa18339429961ebe862285f8e9f195b445e8ad397b"
+    },
+    {
+      "id": "emoji_sweets_05",
+      "file": "e_05.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/sweets/e_05.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 11484,
+      "sha256": "62ee827c497caa4dbe6f9a235122e6709383206f2d2973f7cbe14c97d4f4b416"
+    },
+    {
+      "id": "emoji_sweets_06",
+      "file": "e_06.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/sweets/e_06.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 11492,
+      "sha256": "afab50fa91ff4a31a84c3ff96e7e160670093ac94bb22eef59b0358125af4f68"
+    },
+    {
+      "id": "emoji_sweets_07",
+      "file": "e_07.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/sweets/e_07.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 11258,
+      "sha256": "fadd93426eca880bd5ed22d8d6becc35b7b9490c9513a61cc131110433098f2a"
+    },
+    {
+      "id": "emoji_sweets_08",
+      "file": "e_08.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/sweets/e_08.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 12540,
+      "sha256": "09a9841c31f9d2ecf4510e685615626ccd0972ec9a97c2e41ec64acfed03ffc0"
+    },
+    {
+      "id": "emoji_sweets_09",
+      "file": "e_09.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/sweets/e_09.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 8598,
+      "sha256": "2eb914ee3b1e172c3b4e54d4bf16144036d0011a3632147b09a060c4baaaa087"
+    },
+    {
+      "id": "emoji_sweets_10",
+      "file": "e_10.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/sweets/e_10.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 8178,
+      "sha256": "56198a71ba1e8a3b70517ba67de058417f6ddd51c5d1f05d8d75acb12713760e"
+    },
+    {
+      "id": "emoji_sweets_11",
+      "file": "e_11.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/sweets/e_11.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 10410,
+      "sha256": "2da229316124bc58e35bc5e0d7a9f5f6dada9d42176823625e888e232414c95e"
+    },
+    {
+      "id": "emoji_sweets_12",
+      "file": "e_12.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/sweets/e_12.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 12438,
+      "sha256": "058b6432ab009d900d4277a5d1694e671431806735dfe60364d3da2b4a5d8f13"
+    }
+  ]
+}
