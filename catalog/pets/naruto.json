@@ -1,0 +1,158 @@
+{
+  "schema_version": 1,
+  "kind": "pets",
+  "id": "naruto",
+  "title": "Naruto",
+  "items": [
+    {
+      "id": "pet_naruto_ref_1639",
+      "file": "ref_1639.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pets/naruto/ref_1639.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 7036,
+      "sha256": "53ce537e02607cd2a6fab7fc7ea82410ec4f7fee9e5654f490d774e87f5ae501"
+    },
+    {
+      "id": "pet_naruto_ref_1640",
+      "file": "ref_1640.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pets/naruto/ref_1640.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 7948,
+      "sha256": "c3f25d798f3c4fe80e19089549b3bf6cb57e073366952fe080f81f7f7456f15a"
+    },
+    {
+      "id": "pet_naruto_ref_1641",
+      "file": "ref_1641.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pets/naruto/ref_1641.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5826,
+      "sha256": "b78940163c44e19589c52869456fab8aa78ae2b3e1a869250a82e2765e0c47af"
+    },
+    {
+      "id": "pet_naruto_ref_1642",
+      "file": "ref_1642.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pets/naruto/ref_1642.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 7572,
+      "sha256": "ba6c9b0deebb43a7ba539501c06b8a823f00ef9055f783355f55ac9027059852"
+    },
+    {
+      "id": "pet_naruto_ref_1643",
+      "file": "ref_1643.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pets/naruto/ref_1643.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5958,
+      "sha256": "01794ec6699b63165fcee42f2629a22cb9589cb862958dd9348fc3451c4aabbb"
+    },
+    {
+      "id": "pet_naruto_ref_1644",
+      "file": "ref_1644.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pets/naruto/ref_1644.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 7542,
+      "sha256": "611a73f4ae54e3fb288cc5219578ce3f1c955f49ebcd13e3baac04d67e49601f"
+    },
+    {
+      "id": "pet_naruto_ref_1645",
+      "file": "ref_1645.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pets/naruto/ref_1645.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6140,
+      "sha256": "64e2bd3c4cbb0868af19f470a7a1a491ee5cb38ce69c5c5936a7ecd4c8b16c27"
+    },
+    {
+      "id": "pet_naruto_ref_1646",
+      "file": "ref_1646.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pets/naruto/ref_1646.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5640,
+      "sha256": "63cf944e4d77e27a731571494c883d928c4b48410eb17084fe26fa95f015f6e8"
+    },
+    {
+      "id": "pet_naruto_ref_1647",
+      "file": "ref_1647.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pets/naruto/ref_1647.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6492,
+      "sha256": "62c808f69cafb02e572c94ded3ca1ca5568d177baf702b5886f0763210029278"
+    },
+    {
+      "id": "pet_naruto_ref_1648",
+      "file": "ref_1648.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pets/naruto/ref_1648.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5700,
+      "sha256": "782a55c5f57a40e93acbd89ae494b1dd07d5410bda61e288733c5a5239ff527c"
+    },
+    {
+      "id": "pet_naruto_ref_1649",
+      "file": "ref_1649.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pets/naruto/ref_1649.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 7620,
+      "sha256": "142da97460b52530f916d647f60abd7d2b439b554222422d53c7550914040035"
+    },
+    {
+      "id": "pet_naruto_ref_1650",
+      "file": "ref_1650.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pets/naruto/ref_1650.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 8180,
+      "sha256": "778fc9ee2c64eb03cad40fcaf9cf8ff015f82167e9c35275a5a1c5f2997ee8ce"
+    },
+    {
+      "id": "pet_naruto_ref_1651",
+      "file": "ref_1651.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pets/naruto/ref_1651.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5950,
+      "sha256": "30b10111483dee25a402c939e95ec25ab87b73119d52f8ff8b7a269cd57c179e"
+    },
+    {
+      "id": "pet_naruto_ref_1652",
+      "file": "ref_1652.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pets/naruto/ref_1652.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 7228,
+      "sha256": "1347a3652d9f04a312ba7e5a44f78729918f5604a46257c276724fd988fe7a1a"
+    },
+    {
+      "id": "pet_naruto_ref_1653",
+      "file": "ref_1653.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pets/naruto/ref_1653.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 7012,
+      "sha256": "dfb04f312db0ae7c7ec8c69edaf4e0c961f14e6f20240df8ebb136831730a94d"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "kind": "pets",
+  "id": "stitch",
+  "title": "Stitch",
+  "items": [
+    {
+      "id": "pet_stitch_ref_1176",
+      "file": "ref_1176.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pets/stitch/ref_1176.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6550,
+      "sha256": "ec3d5271e3633244efac03e394849a07efc480f4dab3b8f9093d67055ffb02b4"
+    },
+    {
+      "id": "pet_stitch_ref_1177",
+      "file": "ref_1177.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pets/stitch/ref_1177.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5648,
+      "sha256": "a18e5e1f2d97156b00a61110930ae90b62574c14712e474052bf9a9f906f9a29"
+    },
+    {
+      "id": "pet_stitch_ref_1179",
+      "file": "ref_1179.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pets/stitch/ref_1179.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 9028,
+      "sha256": "4af6553f0abfef99a8fcd095fc70527ffde8b0a1397334ed26301870118c84e9"
+    }
+  ]
+}

@@ -76,6 +76,66 @@
         {
           "id": "food",
           "title": "Food"
+        },
+        {
+          "id": "oggy",
+          "title": "Oggy"
+        },
+        {
+          "id": "tom_and_jerry",
+          "title": "Tom & Jerry"
+        },
+        {
+          "id": "premier_league",
+          "title": "Premier League"
+        },
+        {
+          "id": "mr_bean",
+          "title": "Mr Bean"
+        },
+        {
+          "id": "flower",
+          "title": "Flower"
+        },
+        {
+          "id": "mickey",
+          "title": "Mickey"
+        },
+        {
+          "id": "cartoon",
+          "title": "Cartoon"
+        },
+        {
+          "id": "heart",
+          "title": "Heart"
+        },
+        {
+          "id": "loopy",
+          "title": "Loopy"
+        },
+        {
+          "id": "brainrot",
+          "title": "Brainrot"
+        },
+        {
+          "id": "avatar",
+          "title": "Avatar"
+        },
+        {
+          "id": "shin_chan",
+          "title": "Shin-chan"
+        },
+        {
+          "id": "marvel",
+          "title": "Marvel"
+        },
+        {
+          "id": "nba",
+          "title": "NBA"
+        },
+        {
+          "id": "leopard_print",
+          "title": "Leopard Print"
         }
       ]
     },
@@ -103,6 +163,26 @@
           "id": "love",
           "title": "Love",
           "retired": true
+        },
+        {
+          "id": "christmas",
+          "title": "Christmas"
+        },
+        {
+          "id": "marvel",
+          "title": "Marvel"
+        },
+        {
+          "id": "pokemon",
+          "title": "Pokemon"
+        },
+        {
+          "id": "heart",
+          "title": "Heart"
+        },
+        {
+          "id": "halloween",
+          "title": "Halloween"
         }
       ]
     },
@@ -187,6 +267,38 @@
         {
           "id": "food",
           "title": "Food"
+        },
+        {
+          "id": "marvel",
+          "title": "Marvel"
+        },
+        {
+          "id": "mr_bean",
+          "title": "Mr Bean"
+        },
+        {
+          "id": "actor",
+          "title": "Actor"
+        },
+        {
+          "id": "labubu",
+          "title": "Labubu"
+        },
+        {
+          "id": "mickey",
+          "title": "Mickey"
+        },
+        {
+          "id": "heart",
+          "title": "Heart"
+        },
+        {
+          "id": "oggy",
+          "title": "Oggy"
+        },
+        {
+          "id": "anime",
+          "title": "Anime"
         }
       ]
     },
@@ -229,6 +341,30 @@
           "id": "cute",
           "title": "Cute",
           "retired": true
+        },
+        {
+          "id": "naruto",
+          "title": "Naruto"
+        },
+        {
+          "id": "stitch",
+          "title": "Stitch"
+        },
+        {
+          "id": "loopy",
+          "title": "Loopy"
+        },
+        {
+          "id": "tom_and_jerry",
+          "title": "Tom & Jerry"
+        },
+        {
+          "id": "zootopia",
+          "title": "Zootopia"
+        },
+        {
+          "id": "f1",
+          "title": "F1"
         }
       ]
     },
@@ -253,6 +389,30 @@
           "id": "cute",
           "title": "Cute",
           "retired": true
+        },
+        {
+          "id": "naruto",
+          "title": "Naruto"
+        },
+        {
+          "id": "stitch",
+          "title": "Stitch"
+        },
+        {
+          "id": "loopy",
+          "title": "Loopy"
+        },
+        {
+          "id": "tom_and_jerry",
+          "title": "Tom & Jerry"
+        },
+        {
+          "id": "zootopia",
+          "title": "Zootopia"
+        },
+        {
+          "id": "f1",
+          "title": "F1"
         }
       ]
     }

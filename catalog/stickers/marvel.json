@@ -1,0 +1,108 @@
+{
+  "schema_version": 1,
+  "kind": "stickers",
+  "id": "marvel",
+  "title": "Marvel",
+  "items": [
+    {
+      "id": "sticker_marvel_01",
+      "file": "s_01.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/stickers/marvel/s_01.webp",
+      "width": 109,
+      "height": 109,
+      "animated": true,
+      "bytes": 70552,
+      "sha256": "7c7679c721143302a524387ce825e78d7cbf66aca0c39941f971f22453dce141"
+    },
+    {
+      "id": "sticker_marvel_02",
+      "file": "s_02.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/stickers/marvel/s_02.webp",
+      "width": 109,
+      "height": 109,
+      "animated": true,
+      "bytes": 64910,
+      "sha256": "d6bcf1be08652a2ee7c7b9d4519946c744d2c9c887d3368106cd02a4a1c10758"
+    },
+    {
+      "id": "sticker_marvel_03",
+      "file": "s_03.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/stickers/marvel/s_03.webp",
+      "width": 109,
+      "height": 109,
+      "animated": true,
+      "bytes": 43068,
+      "sha256": "50b208916eaf40c663d11fbbd1a044bbc741eb8a00ffa8e3e567d2c0f6b68d9f"
+    },
+    {
+      "id": "sticker_marvel_04",
+      "file": "s_04.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/stickers/marvel/s_04.webp",
+      "width": 109,
+      "height": 109,
+      "animated": true,
+      "bytes": 50390,
+      "sha256": "e54a6cdaf3eabc22e7af63867b3dffb061e0ec1e667e4d15e245fe802b3140e8"
+    },
+    {
+      "id": "sticker_marvel_05",
+      "file": "s_05.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/stickers/marvel/s_05.webp",
+      "width": 109,
+      "height": 109,
+      "animated": true,
+      "bytes": 40260,
+      "sha256": "fea3237bcaf55f4e8031944fcb51d1562b680effd899692a275f6bd5cdd0e185"
+    },
+    {
+      "id": "sticker_marvel_06",
+      "file": "s_06.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/stickers/marvel/s_06.webp",
+      "width": 109,
+      "height": 109,
+      "animated": true,
+      "bytes": 34698,
+      "sha256": "2d5dac829c8da12725a803afaab09dc78a6874e3ae61e1dbc9f4456a93391e5c"
+    },
+    {
+      "id": "sticker_marvel_07",
+      "file": "s_07.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/stickers/marvel/s_07.webp",
+      "width": 109,
+      "height": 109,
+      "animated": true,
+      "bytes": 35204,
+      "sha256": "0cc359aa4df8f6e9a3e888b5833429d8a8a1247bcd7b3199e414c1613dc9f442"
+    },
+    {
+      "id": "sticker_marvel_08",
+      "file": "s_08.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/stickers/marvel/s_08.webp",
+      "width": 109,
+      "height": 109,
+      "animated": true,
+      "bytes": 35684,
+      "sha256": "be6b756b1ce599850070db4003e712b0491cac31772ea9a9454053e11c8dd316"
+    },
+    {
+      "id": "sticker_marvel_09",
+      "file": "s_09.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/stickers/marvel/s_09.webp",
+      "width": 109,
+      "height": 109,
+      "animated": true,
+      "bytes": 31652,
+      "sha256": "dffd191aecd03d92e171ad7dfd48b144512121a20c2305d4b41e50f945698c08"
+    },
+    {
+      "id": "sticker_marvel_10",
+      "file": "s_10.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/stickers/marvel/s_10.webp",
+      "width": 109,
+      "height": 109,
+      "animated": true,
+      "bytes": 36510,
+      "sha256": "274ce7671c411575c59ddfb9ff918ee02a347dfc90620ab9f68bd03eb2fd54a2"
+    }
+  ]
+}

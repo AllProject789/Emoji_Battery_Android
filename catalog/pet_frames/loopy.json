@@ -1,0 +1,2648 @@
+{
+  "schema_version": 1,
+  "kind": "pet_frames",
+  "id": "loopy",
+  "title": "Loopy",
+  "items": [
+    {
+      "id": "frame_loopy_ref_1133_1",
+      "file": "ref_1133_1.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1133_1.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5760,
+      "sha256": "cb558228c8a46bb82f80435d9286f2bc10ab74a97fd156925f4e530d96a148d0"
+    },
+    {
+      "id": "frame_loopy_ref_1133_10",
+      "file": "ref_1133_10.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1133_10.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5580,
+      "sha256": "34c5649c712296b194bbae20541e11aa409bd8e4325d8cc8d8c33bdc21732dd6"
+    },
+    {
+      "id": "frame_loopy_ref_1133_11",
+      "file": "ref_1133_11.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1133_11.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4048,
+      "sha256": "00545e799d773766d2ee71400f1053b66c78750a6456c82deb19eb0a84c69dbd"
+    },
+    {
+      "id": "frame_loopy_ref_1133_12",
+      "file": "ref_1133_12.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1133_12.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4102,
+      "sha256": "845d6e498a1239e5876826f3f68a6b225684a9af06ca056196cd0e5fa3df1d09"
+    },
+    {
+      "id": "frame_loopy_ref_1133_13",
+      "file": "ref_1133_13.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1133_13.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 3990,
+      "sha256": "de4c89f80dab9703e2e6d2f2d584f55bab0116c5b74eeaedc620699400ec8e88"
+    },
+    {
+      "id": "frame_loopy_ref_1133_14",
+      "file": "ref_1133_14.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1133_14.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4016,
+      "sha256": "5c5ca7b97b07bf947ba7aa64abdf5f6542626232cc9d23eb87b0cbd0d896980f"
+    },
+    {
+      "id": "frame_loopy_ref_1133_18",
+      "file": "ref_1133_18.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1133_18.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4030,
+      "sha256": "d6a570a140f1ea8a825957a7906011f9026522912d5ab0baa31b29095908b653"
+    },
+    {
+      "id": "frame_loopy_ref_1133_19",
+      "file": "ref_1133_19.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1133_19.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4656,
+      "sha256": "403816033ad72b073185ed3061253a6f76e08cbcaa50387b9974f92c80166683"
+    },
+    {
+      "id": "frame_loopy_ref_1133_2",
+      "file": "ref_1133_2.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1133_2.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5934,
+      "sha256": "01351feaec2334d923207d9e7d9a2278765f9df9a56a9fa3d6976b075dea8112"
+    },
+    {
+      "id": "frame_loopy_ref_1133_3",
+      "file": "ref_1133_3.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1133_3.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5774,
+      "sha256": "c8a6fba916fa4cce42a267718027ee9dfe5e55d7937f9f0f8f8ccab27dd79e7d"
+    },
+    {
+      "id": "frame_loopy_ref_1133_38",
+      "file": "ref_1133_38.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1133_38.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4618,
+      "sha256": "2a8574cb2d4fbd9a4a01599301419bbcf0c64a1ba3f61385ab4aef0a97ee3e48"
+    },
+    {
+      "id": "frame_loopy_ref_1133_39",
+      "file": "ref_1133_39.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1133_39.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4664,
+      "sha256": "4415188ec3c107d7c6f5cce58541493edd03939fcd6cdc7c847f32190a32a1a1"
+    },
+    {
+      "id": "frame_loopy_ref_1133_4",
+      "file": "ref_1133_4.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1133_4.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5450,
+      "sha256": "ff99bc57858774041628092b7e9361005430bee2ae728f0879544fd33837e0fe"
+    },
+    {
+      "id": "frame_loopy_ref_1133_40",
+      "file": "ref_1133_40.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1133_40.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4266,
+      "sha256": "27b1247ba8bdb83352299c25cc631a8f048f9bbab3368a7ed9d960dd951349d9"
+    },
+    {
+      "id": "frame_loopy_ref_1133_41",
+      "file": "ref_1133_41.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1133_41.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4928,
+      "sha256": "4d1560048f876e71acb52bf583c28aacd7e746f8d6a15abc0211e3131e9999a9"
+    },
+    {
+      "id": "frame_loopy_ref_1133_42",
+      "file": "ref_1133_42.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1133_42.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4194,
+      "sha256": "0f59964f72e9e371263389d452c5944ae7e650bb062c78d113fd5a70dd0850a2"
+    },
+    {
+      "id": "frame_loopy_ref_1133_43",
+      "file": "ref_1133_43.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1133_43.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4386,
+      "sha256": "b49786f2c20109f90f2daa5b054c13eb54cdc26292876e48f50435c1982052ad"
+    },
+    {
+      "id": "frame_loopy_ref_1133_44",
+      "file": "ref_1133_44.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1133_44.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4128,
+      "sha256": "37f92003b899849b17893aa8335e7ee96be8e1043c052c9eaf91928d5bbbd493"
+    },
+    {
+      "id": "frame_loopy_ref_1133_45",
+      "file": "ref_1133_45.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1133_45.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4316,
+      "sha256": "7d3345aa9b6b5f89faecb63ac814bac6877325c10e17460f13ca1e36f8ae70fb"
+    },
+    {
+      "id": "frame_loopy_ref_1133_46",
+      "file": "ref_1133_46.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1133_46.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 3640,
+      "sha256": "e9f2bc77dd5bfbabe3de17e694e75595aeec0a489b623e9f8421dfd22b2ff31d"
+    },
+    {
+      "id": "frame_loopy_ref_1133_5",
+      "file": "ref_1133_5.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1133_5.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6166,
+      "sha256": "cad69cc2029081254890e7466a4adeb06103393231123dbe01e1840604081e19"
+    },
+    {
+      "id": "frame_loopy_ref_1133_6",
+      "file": "ref_1133_6.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1133_6.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5748,
+      "sha256": "3097d913ec97d90317b7a9965babb1a84015592f71f1a64c38a80cf6b19f5c05"
+    },
+    {
+      "id": "frame_loopy_ref_1133_7",
+      "file": "ref_1133_7.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1133_7.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6402,
+      "sha256": "26756f8b82eaed5f90174eed289b74b1fd5074ceb94f82ec5d1eb8278c9100e8"
+    },
+    {
+      "id": "frame_loopy_ref_1133_8",
+      "file": "ref_1133_8.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1133_8.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5350,
+      "sha256": "73b4181846a41eeec81fdcad07b53fb9371cf596e9db65fd7d6b3675d600fda1"
+    },
+    {
+      "id": "frame_loopy_ref_1134_1",
+      "file": "ref_1134_1.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1134_1.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6090,
+      "sha256": "eee5cd8b44474c0b2fd94c5baaf435fb6c31b77164a8b800e08980f8e66870c3"
+    },
+    {
+      "id": "frame_loopy_ref_1134_10",
+      "file": "ref_1134_10.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1134_10.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5982,
+      "sha256": "e084fe97a3e5f634289a0437ac7d0ca87d44c3206d3a0691aacc349c54f5af9b"
+    },
+    {
+      "id": "frame_loopy_ref_1134_11",
+      "file": "ref_1134_11.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1134_11.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4106,
+      "sha256": "836bda24099bb943aec12f0a062582b2ace1ce3d634b67ad35fea825808d88fc"
+    },
+    {
+      "id": "frame_loopy_ref_1134_12",
+      "file": "ref_1134_12.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1134_12.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4240,
+      "sha256": "9ba525e3dd76502c7e6c10e74be57bd937a7369498a7567854e69c176ad8c5fe"
+    },
+    {
+      "id": "frame_loopy_ref_1134_13",
+      "file": "ref_1134_13.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1134_13.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 3976,
+      "sha256": "b9cc7b8bd25d9c2b41466cb8191fca7baf34817812c5b29d64e26bb744eec85d"
+    },
+    {
+      "id": "frame_loopy_ref_1134_14",
+      "file": "ref_1134_14.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1134_14.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4042,
+      "sha256": "1735eeaa00e6f000c3bcab3e419aa6a5c29c469a4fb7ee4cdda259b08cd6f84e"
+    },
+    {
+      "id": "frame_loopy_ref_1134_18",
+      "file": "ref_1134_18.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1134_18.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4356,
+      "sha256": "29a12b0e9b2dd98cc4734e44224b6eb0758ac9cc3f66c9c4b3e4b13f6d9cf2bf"
+    },
+    {
+      "id": "frame_loopy_ref_1134_19",
+      "file": "ref_1134_19.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1134_19.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4878,
+      "sha256": "3b3256f2d970db303fb6d8e27c69158587f50e9fe3364490e9b380d9e3a4b84c"
+    },
+    {
+      "id": "frame_loopy_ref_1134_2",
+      "file": "ref_1134_2.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1134_2.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6214,
+      "sha256": "44d7ac7210926a32fb433d5639dba32adfda63f565c323e123591369e6fd71e3"
+    },
+    {
+      "id": "frame_loopy_ref_1134_3",
+      "file": "ref_1134_3.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1134_3.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6250,
+      "sha256": "b75aedc4bcca6fc1ec93dff5d05cbd1eac7df10d7d1827be477802e6af6c66f7"
+    },
+    {
+      "id": "frame_loopy_ref_1134_38",
+      "file": "ref_1134_38.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1134_38.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4834,
+      "sha256": "b87db5b8b275ef263ce6abf92a22615b20fa01507384e413024818a93f5ea7c0"
+    },
+    {
+      "id": "frame_loopy_ref_1134_39",
+      "file": "ref_1134_39.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1134_39.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5008,
+      "sha256": "fad0193497d4bf283cc54103b8f154fbf7306f7b01cad340b5f3009a0dcb0e04"
+    },
+    {
+      "id": "frame_loopy_ref_1134_4",
+      "file": "ref_1134_4.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1134_4.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5236,
+      "sha256": "397c074f44d5e9f2ad9cfaf79c5f3dbf70b571c022a4532fca9ec669a7c025ed"
+    },
+    {
+      "id": "frame_loopy_ref_1134_40",
+      "file": "ref_1134_40.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1134_40.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4726,
+      "sha256": "0b06d35bf00b8d7f5f396e445cb3e50d4f506aa53871682d8e1ba4c143f9328e"
+    },
+    {
+      "id": "frame_loopy_ref_1134_41",
+      "file": "ref_1134_41.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1134_41.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5062,
+      "sha256": "fe47de923116226fe583aa265ca988edf1e03796edfc1a568ee16b4c10a3ec1d"
+    },
+    {
+      "id": "frame_loopy_ref_1134_42",
+      "file": "ref_1134_42.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1134_42.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4574,
+      "sha256": "9eabb07bd9c413fa9e9e2a8a57e785842bf528bc4212358b038cd7c8730cbce9"
+    },
+    {
+      "id": "frame_loopy_ref_1134_43",
+      "file": "ref_1134_43.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1134_43.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4696,
+      "sha256": "6bb5e38c663692c262a7ea6a25259d95bfae6855b3d95f15728db0848f000013"
+    },
+    {
+      "id": "frame_loopy_ref_1134_44",
+      "file": "ref_1134_44.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1134_44.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4824,
+      "sha256": "c8f8affec81aaaeb23e84e239a3217f37d46390d5cbb891b853a5d610d61bb73"
+    },
+    {
+      "id": "frame_loopy_ref_1134_45",
+      "file": "ref_1134_45.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1134_45.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4784,
+      "sha256": "69c6646d40163c25f9e011099cf3c23009bb02a5cb404dc43dcecd2cf47fa855"
+    },
+    {
+      "id": "frame_loopy_ref_1134_46",
+      "file": "ref_1134_46.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1134_46.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 3968,
+      "sha256": "83990d6657a53e4d18bb85baaed8ac014097009f318112600f38ada4afcfba0a"
+    },
+    {
+      "id": "frame_loopy_ref_1134_5",
+      "file": "ref_1134_5.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1134_5.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5366,
+      "sha256": "6bda63f787ad7e54c5226e14eef391cbad370e3e09bc7c2bb97f98e301e34369"
+    },
+    {
+      "id": "frame_loopy_ref_1134_6",
+      "file": "ref_1134_6.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1134_6.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6126,
+      "sha256": "6d3ea151467d3e855f39732a81e133f0f8942be1e3d50c78e5af3e5e73465db5"
+    },
+    {
+      "id": "frame_loopy_ref_1134_7",
+      "file": "ref_1134_7.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1134_7.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5390,
+      "sha256": "89f698c80380798159831ddaf2eeacce342c94aede15d0ebf82e3a21a75424e5"
+    },
+    {
+      "id": "frame_loopy_ref_1134_8",
+      "file": "ref_1134_8.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1134_8.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5588,
+      "sha256": "7dc93cc8f59af262311839cfaf2b36aee8db4a925acd3a746d1cd25e02f0fd4e"
+    },
+    {
+      "id": "frame_loopy_ref_1135_1",
+      "file": "ref_1135_1.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1135_1.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5056,
+      "sha256": "bb40a4721228bed6258002dd784f353e0925e733e30072937deeb1ce37f466f2"
+    },
+    {
+      "id": "frame_loopy_ref_1135_10",
+      "file": "ref_1135_10.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1135_10.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5168,
+      "sha256": "057b528a00fd3a0d3418a1c46b0976094ecb4179137831db23e120e2fc08511f"
+    },
+    {
+      "id": "frame_loopy_ref_1135_11",
+      "file": "ref_1135_11.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1135_11.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 3888,
+      "sha256": "7b9cdffb4f0920c8b2688c0201a3d74878f91b7b1f1884163e20affe60847b5e"
+    },
+    {
+      "id": "frame_loopy_ref_1135_12",
+      "file": "ref_1135_12.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1135_12.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4382,
+      "sha256": "d4b3707753d6579e303911b35b02054a6bb39946fb9715cedd57b2c8ac0154b7"
+    },
+    {
+      "id": "frame_loopy_ref_1135_13",
+      "file": "ref_1135_13.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1135_13.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4412,
+      "sha256": "e3088e196e0d45f65c2f29da0018133803f288d830f0ce797825015d2de72882"
+    },
+    {
+      "id": "frame_loopy_ref_1135_14",
+      "file": "ref_1135_14.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1135_14.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4280,
+      "sha256": "c54211a3771623a9a305b6b38e4f18f796e696a279c4335b81c5f7a4edf25d90"
+    },
+    {
+      "id": "frame_loopy_ref_1135_18",
+      "file": "ref_1135_18.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1135_18.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4484,
+      "sha256": "2cf5698bee27f6d29a2ff18b97ea2340ba188ca3f498202f07adba54c4e1d428"
+    },
+    {
+      "id": "frame_loopy_ref_1135_19",
+      "file": "ref_1135_19.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1135_19.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4592,
+      "sha256": "c81b41006c1ad37069459ed4bdd7ea8c542b561f1ee8167b09746246ca180118"
+    },
+    {
+      "id": "frame_loopy_ref_1135_2",
+      "file": "ref_1135_2.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1135_2.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5094,
+      "sha256": "e47b54606cc88c9119d15916ad0901b6dfbe0cc7c81eca3989e10f1b50ad9bbc"
+    },
+    {
+      "id": "frame_loopy_ref_1135_3",
+      "file": "ref_1135_3.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1135_3.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5030,
+      "sha256": "13305fc06ce69b140ac693f46e21032992a9a6cf6ac7a26706311cee9ea2ac40"
+    },
+    {
+      "id": "frame_loopy_ref_1135_38",
+      "file": "ref_1135_38.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1135_38.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4460,
+      "sha256": "e348462966bf28b7870b9e09d16b9246f682a855caf6dc044d49232c40aec1d9"
+    },
+    {
+      "id": "frame_loopy_ref_1135_39",
+      "file": "ref_1135_39.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1135_39.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4420,
+      "sha256": "419d329bfab331cd397739ed4a8d5a97f1007b14210333958e61ca20cc9229ea"
+    },
+    {
+      "id": "frame_loopy_ref_1135_4",
+      "file": "ref_1135_4.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1135_4.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5172,
+      "sha256": "1569cac188f20ab58446d3293231f4e96c8df82d6f4559c3e991f3dc40d13240"
+    },
+    {
+      "id": "frame_loopy_ref_1135_40",
+      "file": "ref_1135_40.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1135_40.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4114,
+      "sha256": "95cf516a6e44fc8d33da0b1bca4ae4f919d42be3cb3d783095b53a9656b993fb"
+    },
+    {
+      "id": "frame_loopy_ref_1135_41",
+      "file": "ref_1135_41.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1135_41.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4538,
+      "sha256": "4920d03948db15bba042f779ffbfd79b3b2f516e79cb362e63a97f8c036a91de"
+    },
+    {
+      "id": "frame_loopy_ref_1135_42",
+      "file": "ref_1135_42.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1135_42.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4246,
+      "sha256": "ddf3b1e75f1f62680cc04b1e765c1e742ffb8e8f82d5f2a3f7f74563fca7725b"
+    },
+    {
+      "id": "frame_loopy_ref_1135_43",
+      "file": "ref_1135_43.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1135_43.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4368,
+      "sha256": "0822e3f2d244a812f3a7af39726a36ea1e36a946d6a5ce356440f0de995ff1f8"
+    },
+    {
+      "id": "frame_loopy_ref_1135_44",
+      "file": "ref_1135_44.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1135_44.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4176,
+      "sha256": "a127e8af87a2739a79254eb1a9f7ad6fb5d0a7831125ee87e0c8da829631c21b"
+    },
+    {
+      "id": "frame_loopy_ref_1135_45",
+      "file": "ref_1135_45.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1135_45.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4412,
+      "sha256": "56edca6358fb91fd4297c2057eab53426739e0dc068251ee7ad5f254bf02f256"
+    },
+    {
+      "id": "frame_loopy_ref_1135_46",
+      "file": "ref_1135_46.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1135_46.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 3960,
+      "sha256": "6cf0066b04a61eb01b09efa882c4165b4b8e0a7305a45ba5ce6e36a8a3078272"
+    },
+    {
+      "id": "frame_loopy_ref_1135_5",
+      "file": "ref_1135_5.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1135_5.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5602,
+      "sha256": "75c5ca4e91d4bea788fbb987b71e50139fd7897fbb3d464fd24b46e8e82f4e9b"
+    },
+    {
+      "id": "frame_loopy_ref_1135_6",
+      "file": "ref_1135_6.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1135_6.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5482,
+      "sha256": "29fc0d2bfea8224549800c623bc0bb0b91ceb234515fb4da6d63247d7450880f"
+    },
+    {
+      "id": "frame_loopy_ref_1135_7",
+      "file": "ref_1135_7.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1135_7.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5450,
+      "sha256": "36c599aff476fdc84d4f8eccc0bb8f6f8598b05562e1971045b9ee482b4adbdb"
+    },
+    {
+      "id": "frame_loopy_ref_1135_8",
+      "file": "ref_1135_8.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1135_8.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5616,
+      "sha256": "247134017ecaa070ec13898d3228613337e59e5d836a477b4fea04824f45cb17"
+    },
+    {
+      "id": "frame_loopy_ref_1136_1",
+      "file": "ref_1136_1.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1136_1.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6226,
+      "sha256": "c2ce992f031ed32555582c1bc1a9b857222249408afb4b34ea0791abc9bdcf08"
+    },
+    {
+      "id": "frame_loopy_ref_1136_10",
+      "file": "ref_1136_10.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1136_10.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5848,
+      "sha256": "872643c578226fa714ab6b571142a92ebac6aa20ba07af733dec101ff0b0d46f"
+    },
+    {
+      "id": "frame_loopy_ref_1136_11",
+      "file": "ref_1136_11.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1136_11.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4050,
+      "sha256": "e24f7b050e430b4f8eab264489bb99f42bba5b1440c97a5976c53e2cb49eb683"
+    },
+    {
+      "id": "frame_loopy_ref_1136_12",
+      "file": "ref_1136_12.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1136_12.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4676,
+      "sha256": "55bcc2fe2fd60b87e6e1832416d68e4a49d724f474d247e88b3c4d76963b8a18"
+    },
+    {
+      "id": "frame_loopy_ref_1136_13",
+      "file": "ref_1136_13.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1136_13.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4680,
+      "sha256": "48ac1004396c26427cfa83fd4d67eb00340a8d3b3d3e7086e2a748beade2f638"
+    },
+    {
+      "id": "frame_loopy_ref_1136_14",
+      "file": "ref_1136_14.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1136_14.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4738,
+      "sha256": "0484699e5c9fd6d33bdb755ec8c44771961f852a999699e9935d7a17bbc1c8d9"
+    },
+    {
+      "id": "frame_loopy_ref_1136_18",
+      "file": "ref_1136_18.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1136_18.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4556,
+      "sha256": "412b043d9c0bfad60310c21411ec571fba0c87ae1c0118deb01d37d0d1114606"
+    },
+    {
+      "id": "frame_loopy_ref_1136_19",
+      "file": "ref_1136_19.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1136_19.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5176,
+      "sha256": "296640d5f7cc70f87149ac67df3d17650af7a55e77dc072c9c7438d43b6efcc4"
+    },
+    {
+      "id": "frame_loopy_ref_1136_2",
+      "file": "ref_1136_2.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1136_2.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6542,
+      "sha256": "c4642adff85f98550f179944b3a2f710066a2be161dabe77cda499254153a1ca"
+    },
+    {
+      "id": "frame_loopy_ref_1136_3",
+      "file": "ref_1136_3.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1136_3.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6276,
+      "sha256": "9bd1aac4a389a5038b1d03f43c3bde9958a5aa7d838040e2666873d40a4f4a77"
+    },
+    {
+      "id": "frame_loopy_ref_1136_38",
+      "file": "ref_1136_38.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1136_38.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5316,
+      "sha256": "82131964c19bc23640a511c26f3971ca0a293923200fa3c6cd64b149f8053240"
+    },
+    {
+      "id": "frame_loopy_ref_1136_39",
+      "file": "ref_1136_39.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1136_39.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4636,
+      "sha256": "bdba044367adf9b7df2e1fc6b56c016de7e28efd599a57dec7688c1c37904dc3"
+    },
+    {
+      "id": "frame_loopy_ref_1136_4",
+      "file": "ref_1136_4.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1136_4.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5246,
+      "sha256": "1344d6c482a55f62641e44e1db51dc0bf6c318255a22c29e15e105057b809108"
+    },
+    {
+      "id": "frame_loopy_ref_1136_40",
+      "file": "ref_1136_40.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1136_40.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6130,
+      "sha256": "414d57687bdbd05b0977b944aa4010d7dd144665407c281f313780184b9465fc"
+    },
+    {
+      "id": "frame_loopy_ref_1136_41",
+      "file": "ref_1136_41.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1136_41.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5460,
+      "sha256": "0514952ed1923eb1c21344b8261328fe7051f1821716f99c15281a5fd32dadcc"
+    },
+    {
+      "id": "frame_loopy_ref_1136_42",
+      "file": "ref_1136_42.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1136_42.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4466,
+      "sha256": "b59da31e9dd4d3f39a25b95ee2ecf3cc04fde79ef2a63d063cb967d41bbb3edd"
+    },
+    {
+      "id": "frame_loopy_ref_1136_43",
+      "file": "ref_1136_43.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1136_43.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4496,
+      "sha256": "35dd792015eca7c65f5ae16e2e3fb64285777a4cb2509e1dd11a4d262410416f"
+    },
+    {
+      "id": "frame_loopy_ref_1136_44",
+      "file": "ref_1136_44.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1136_44.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4506,
+      "sha256": "56b6ec6d4736eba8940220abb48b303dc92b064bf7a1df0dd528dc6f980d8ac8"
+    },
+    {
+      "id": "frame_loopy_ref_1136_45",
+      "file": "ref_1136_45.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1136_45.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4004,
+      "sha256": "d1e3b4b175638b1777d356dcfacfd5aac9f8edafe3d6a9821e9e0f15c4e8d13f"
+    },
+    {
+      "id": "frame_loopy_ref_1136_46",
+      "file": "ref_1136_46.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1136_46.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 178,
+      "sha256": "f7239aa23643ce2304610033ef58d72829acc5f44ebd3a2d8de57524959d0143"
+    },
+    {
+      "id": "frame_loopy_ref_1136_5",
+      "file": "ref_1136_5.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1136_5.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5316,
+      "sha256": "0678017ba77e6cff3d2b9278b4b40afa82e994b9109307ccbda156d209f5b947"
+    },
+    {
+      "id": "frame_loopy_ref_1136_6",
+      "file": "ref_1136_6.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1136_6.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5240,
+      "sha256": "a5b9d22753c26097a515bffc0c72d0bcdc204ac55c357ab260061012552d5bbe"
+    },
+    {
+      "id": "frame_loopy_ref_1136_7",
+      "file": "ref_1136_7.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1136_7.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5296,
+      "sha256": "acae7a335865630f9440c3331f7acb90b8543fc657672d7b9820d6cae2d3e3d4"
+    },
+    {
+      "id": "frame_loopy_ref_1136_8",
+      "file": "ref_1136_8.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1136_8.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5242,
+      "sha256": "3654448075577a31a298be1f443f174907a49317d073848f7fb3c7f3cd17d8de"
+    },
+    {
+      "id": "frame_loopy_ref_1137_1",
+      "file": "ref_1137_1.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1137_1.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5268,
+      "sha256": "43c4dae00cadc1c8ab30f52fd6e8ab08c9884e88a57429f947c31a3b47c4d98f"
+    },
+    {
+      "id": "frame_loopy_ref_1137_10",
+      "file": "ref_1137_10.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1137_10.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5004,
+      "sha256": "aac009a0aa1bb05a3a7dcae193e7cd8ae8f2ef62ea57cf66a3108cc1f4841f08"
+    },
+    {
+      "id": "frame_loopy_ref_1137_11",
+      "file": "ref_1137_11.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1137_11.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4564,
+      "sha256": "d548b607440c28c30f0fc4cd744ac2870178f6c361fdd45f3cbdc30e5978d630"
+    },
+    {
+      "id": "frame_loopy_ref_1137_12",
+      "file": "ref_1137_12.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1137_12.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5086,
+      "sha256": "ccb6e6a71a71aa790d7f8d0614ede47eba45fb5d2974b74803c6fb0ecb5d2117"
+    },
+    {
+      "id": "frame_loopy_ref_1137_13",
+      "file": "ref_1137_13.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1137_13.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4666,
+      "sha256": "15ae28877170dc73fe365be36e33e8da92611aab7c731b6f085e5cd6d3415edb"
+    },
+    {
+      "id": "frame_loopy_ref_1137_14",
+      "file": "ref_1137_14.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1137_14.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4820,
+      "sha256": "63e0844e0ebe9cbbda84474045fc0a2b9cb8db81ab6ac2b4b10692db6240a3e3"
+    },
+    {
+      "id": "frame_loopy_ref_1137_18",
+      "file": "ref_1137_18.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1137_18.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4116,
+      "sha256": "93b9c1ec5d93c5b7423b7937a5adf342083ac7f85a79ebdbbbe5daa4d47a7371"
+    },
+    {
+      "id": "frame_loopy_ref_1137_19",
+      "file": "ref_1137_19.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1137_19.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4820,
+      "sha256": "a2902835bba3a0a217189dbd9d2358ef0da76fcc5314ff5abaaf2464d2888416"
+    },
+    {
+      "id": "frame_loopy_ref_1137_2",
+      "file": "ref_1137_2.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1137_2.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5364,
+      "sha256": "3ab26703b8b666e5ce4722706bc99e00d866062256cc1b74530e58e7b75b288c"
+    },
+    {
+      "id": "frame_loopy_ref_1137_3",
+      "file": "ref_1137_3.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1137_3.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5262,
+      "sha256": "f9c947cc0a93e62409eec489b1ee162150f30acb1bc28f2401850d3617a8de33"
+    },
+    {
+      "id": "frame_loopy_ref_1137_38",
+      "file": "ref_1137_38.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1137_38.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4482,
+      "sha256": "d4c18dbb788441914c79e8be9ee6c4b15d2dfb16bda1c7a7921bb25e60889abc"
+    },
+    {
+      "id": "frame_loopy_ref_1137_39",
+      "file": "ref_1137_39.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1137_39.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4562,
+      "sha256": "0b84db2eff00044496185bf81de51f312a5c657bfa734f3f031838a489427c80"
+    },
+    {
+      "id": "frame_loopy_ref_1137_4",
+      "file": "ref_1137_4.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1137_4.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5198,
+      "sha256": "ed942f94ad05069d96bbf4604ce31531021a196d26f8728f5c5c26789203456d"
+    },
+    {
+      "id": "frame_loopy_ref_1137_40",
+      "file": "ref_1137_40.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1137_40.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4524,
+      "sha256": "899853be503362ab64d937745336237d7ba2da7efca82361f8175082cfb050ce"
+    },
+    {
+      "id": "frame_loopy_ref_1137_41",
+      "file": "ref_1137_41.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1137_41.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4578,
+      "sha256": "eebd7926367da1fe61f187b6b73a2fddd693b2e12050a5e884200cc4c71fff52"
+    },
+    {
+      "id": "frame_loopy_ref_1137_42",
+      "file": "ref_1137_42.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1137_42.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4318,
+      "sha256": "7c1d0a6191fa83a57ab46f31135bc6ab6cb682f1e7985e703feb49a57699c167"
+    },
+    {
+      "id": "frame_loopy_ref_1137_43",
+      "file": "ref_1137_43.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1137_43.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4806,
+      "sha256": "e9f4b34b9b05f163fc976373588523a4bdf528c7e4c8072ae652dd9ffe7fe66b"
+    },
+    {
+      "id": "frame_loopy_ref_1137_44",
+      "file": "ref_1137_44.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1137_44.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4590,
+      "sha256": "107cbbf3b7304f88aa8bd5c72cebee6dc1b2312aca4a33422e714fa2d96025fc"
+    },
+    {
+      "id": "frame_loopy_ref_1137_45",
+      "file": "ref_1137_45.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1137_45.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4534,
+      "sha256": "6032a24cceb6b5968c8cd8c148d384b177a7c4525bc19d97a489553ce3606ae8"
+    },
+    {
+      "id": "frame_loopy_ref_1137_46",
+      "file": "ref_1137_46.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1137_46.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4344,
+      "sha256": "b11da55ad219fb5d9e65a895f67134dd8b3ce32d13fcacf3dc3b42365394383c"
+    },
+    {
+      "id": "frame_loopy_ref_1137_5",
+      "file": "ref_1137_5.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1137_5.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4988,
+      "sha256": "6a244d0cf2525fcfc56e402590b6d846f9171f06590864170c85830a32209d14"
+    },
+    {
+      "id": "frame_loopy_ref_1137_6",
+      "file": "ref_1137_6.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1137_6.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5148,
+      "sha256": "2d28f28aa34cd6945c9dad869f17efe0e3e8c3a2acfc28a42807dde8b2f41ebf"
+    },
+    {
+      "id": "frame_loopy_ref_1137_7",
+      "file": "ref_1137_7.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1137_7.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5534,
+      "sha256": "5b26536bb8a0bce78b74b10a2262ded95c2b70393d3c94fd3b7e388cb1df4d1a"
+    },
+    {
+      "id": "frame_loopy_ref_1137_8",
+      "file": "ref_1137_8.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1137_8.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5588,
+      "sha256": "b254672632b5740dd32b8bf826ca1e0ebd4c4628b88f18f34d06f909330e6461"
+    },
+    {
+      "id": "frame_loopy_ref_1138_1",
+      "file": "ref_1138_1.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1138_1.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5418,
+      "sha256": "2558a31b1926799939241cd34d4c6b71bd058e4d3a17ca054db566921afef386"
+    },
+    {
+      "id": "frame_loopy_ref_1138_10",
+      "file": "ref_1138_10.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1138_10.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5490,
+      "sha256": "cd4c07dbea961ff078cece7cfee17524253d127675e72e46ec20d0fbb173aef4"
+    },
+    {
+      "id": "frame_loopy_ref_1138_11",
+      "file": "ref_1138_11.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1138_11.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 3492,
+      "sha256": "af75e9a9287c2f6c3e7b94d82678f43dfbd274ee41c6001ba63b71028bec1281"
+    },
+    {
+      "id": "frame_loopy_ref_1138_12",
+      "file": "ref_1138_12.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1138_12.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4768,
+      "sha256": "699fde297443ae5299df9ba002f2bc817435dee67f1a52ba5eb115740b9a5438"
+    },
+    {
+      "id": "frame_loopy_ref_1138_13",
+      "file": "ref_1138_13.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1138_13.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4760,
+      "sha256": "b4136a55de824ca733afc8a3971a14756b73f60db4c717ecf1268759d8216792"
+    },
+    {
+      "id": "frame_loopy_ref_1138_14",
+      "file": "ref_1138_14.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1138_14.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4720,
+      "sha256": "1a065040fd2c914fc76f3f4531d6b1af955bef89bf098d443b139cfdba84a0b0"
+    },
+    {
+      "id": "frame_loopy_ref_1138_18",
+      "file": "ref_1138_18.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1138_18.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 3840,
+      "sha256": "925aac9dec84de63de335544b3850a06f2cd40317825c05eb80ad53e64b89035"
+    },
+    {
+      "id": "frame_loopy_ref_1138_19",
+      "file": "ref_1138_19.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1138_19.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4330,
+      "sha256": "fe1d730d621e6adfb1f247a2e68a368c3941ff0b2f778ed65d5f13455f3d23b7"
+    },
+    {
+      "id": "frame_loopy_ref_1138_2",
+      "file": "ref_1138_2.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1138_2.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5462,
+      "sha256": "b034fff0101f3ccafd9c9eee1db0f2fd1127a3edfe3da26e468bd911a2ca38b0"
+    },
+    {
+      "id": "frame_loopy_ref_1138_3",
+      "file": "ref_1138_3.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1138_3.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5592,
+      "sha256": "433e8f8329128f8ab915611b27ae3b50867b6d5cdee4b91c7e18b30cbc77fcfa"
+    },
+    {
+      "id": "frame_loopy_ref_1138_38",
+      "file": "ref_1138_38.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1138_38.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4710,
+      "sha256": "55088cb72f93acab7563a2bc962903af0052f43fd1538c823c8ddae73d07ab71"
+    },
+    {
+      "id": "frame_loopy_ref_1138_39",
+      "file": "ref_1138_39.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1138_39.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4316,
+      "sha256": "8744e7521f7d413829b9aabab4f42e4720538883505c74ea9d956dceef701c4b"
+    },
+    {
+      "id": "frame_loopy_ref_1138_4",
+      "file": "ref_1138_4.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1138_4.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5328,
+      "sha256": "2c47d56fb08ca299dc142b1b907dc71498c00140a1adeca6c4f0d84f4d89100b"
+    },
+    {
+      "id": "frame_loopy_ref_1138_40",
+      "file": "ref_1138_40.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1138_40.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4472,
+      "sha256": "bc45b54f618b6a89718ce5016ac5c825e979ff5d9938bbaefa16ba8c828915be"
+    },
+    {
+      "id": "frame_loopy_ref_1138_41",
+      "file": "ref_1138_41.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1138_41.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4782,
+      "sha256": "ea974d53af8108dc041b8fd7ef6367ada18f61a3c5638d95e7bce9e4f5537b50"
+    },
+    {
+      "id": "frame_loopy_ref_1138_42",
+      "file": "ref_1138_42.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1138_42.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4372,
+      "sha256": "26336356f7dee8bd0b6437c194debcbc183062750a377e06a0d53f1991cd5d11"
+    },
+    {
+      "id": "frame_loopy_ref_1138_43",
+      "file": "ref_1138_43.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1138_43.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4670,
+      "sha256": "b53e6983ac3f3d89a02e0a24c24949a3ad583b697738ffe52641bf4c39b0b3ee"
+    },
+    {
+      "id": "frame_loopy_ref_1138_44",
+      "file": "ref_1138_44.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1138_44.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4898,
+      "sha256": "f1528ced9a762927bdfab35c12fb7d454cbd9f28dba362da01d9cee664c59d4b"
+    },
+    {
+      "id": "frame_loopy_ref_1138_45",
+      "file": "ref_1138_45.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1138_45.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4572,
+      "sha256": "6dcb547038974dca46dfd89cc52262af56ee2eeba4a13deaaa727ffc4ded9a0d"
+    },
+    {
+      "id": "frame_loopy_ref_1138_46",
+      "file": "ref_1138_46.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1138_46.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 3846,
+      "sha256": "5f48f3412a4afe3eb40fa94d3491197d07f732565811c65e5db4b103fd21ad97"
+    },
+    {
+      "id": "frame_loopy_ref_1138_5",
+      "file": "ref_1138_5.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1138_5.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5310,
+      "sha256": "c2df6afa3a136083b782e9791061e1b62f1829f395dd1259d0444c31ede5c0cb"
+    },
+    {
+      "id": "frame_loopy_ref_1138_6",
+      "file": "ref_1138_6.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1138_6.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5312,
+      "sha256": "39fd9f170418527536a33936d087b2a88f9d588f06253c9d8b62ed24e353248a"
+    },
+    {
+      "id": "frame_loopy_ref_1138_7",
+      "file": "ref_1138_7.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1138_7.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5308,
+      "sha256": "39fc962736c4d07a886bb885b2cfd5e04b7d2482ad40fdba0262e44251b6f865"
+    },
+    {
+      "id": "frame_loopy_ref_1138_8",
+      "file": "ref_1138_8.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1138_8.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5100,
+      "sha256": "25dc2fe3444b7b715f7af24a92c16d52cc177da7b7596b3984af892da93c6e44"
+    },
+    {
+      "id": "frame_loopy_ref_1139_1",
+      "file": "ref_1139_1.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1139_1.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5254,
+      "sha256": "0018167453ba566a9dbccc92be9bc6db74a041cee0fa379d0f0a1fa50e6d0462"
+    },
+    {
+      "id": "frame_loopy_ref_1139_10",
+      "file": "ref_1139_10.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1139_10.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5080,
+      "sha256": "aa7a3dea36f198bbeaca6f34416dbd6a6c2521ec66592d7ba5280d521727c4d6"
+    },
+    {
+      "id": "frame_loopy_ref_1139_11",
+      "file": "ref_1139_11.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1139_11.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4240,
+      "sha256": "61e4fd360cb9db147839d7ff70db829f3ddb1c11decc4d71e29fcbeb3c729214"
+    },
+    {
+      "id": "frame_loopy_ref_1139_12",
+      "file": "ref_1139_12.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1139_12.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4434,
+      "sha256": "e6e5e7c1b0b88d8ee45c65d2d88bf5cfb9a0e6564e42957a4c2abae58a69ad9c"
+    },
+    {
+      "id": "frame_loopy_ref_1139_13",
+      "file": "ref_1139_13.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1139_13.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4188,
+      "sha256": "fa65bbc1a246907dcecae817c87c2afd7bb8a302601e647f7fad7da9b0518551"
+    },
+    {
+      "id": "frame_loopy_ref_1139_14",
+      "file": "ref_1139_14.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1139_14.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4398,
+      "sha256": "70c47c9d45d1b8d1786607f22acf0cb9d49718276b0e45648b5eaefe73cac1bc"
+    },
+    {
+      "id": "frame_loopy_ref_1139_18",
+      "file": "ref_1139_18.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1139_18.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4214,
+      "sha256": "6785800fe95bfcba7f96649acff4f6175b03b055e4d5ba661b045c513a2f5f16"
+    },
+    {
+      "id": "frame_loopy_ref_1139_19",
+      "file": "ref_1139_19.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1139_19.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4582,
+      "sha256": "34512d48fd225a9ba31050515a2e8dda731ae921a05ec2c5407d58455b822694"
+    },
+    {
+      "id": "frame_loopy_ref_1139_2",
+      "file": "ref_1139_2.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1139_2.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5254,
+      "sha256": "97e4d68c5971d8eba891d1119ac265f723b2e143c322533ba21f725caec2d819"
+    },
+    {
+      "id": "frame_loopy_ref_1139_3",
+      "file": "ref_1139_3.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1139_3.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5184,
+      "sha256": "dbfd9bfd6e660eddaf94e13636b11655b3d29e99498049f5cddb8cd71ea3e886"
+    },
+    {
+      "id": "frame_loopy_ref_1139_38",
+      "file": "ref_1139_38.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1139_38.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4302,
+      "sha256": "d077193d2f47c4d76d244233cecded93bd47f9dd519a03e3532b0811e16423c9"
+    },
+    {
+      "id": "frame_loopy_ref_1139_39",
+      "file": "ref_1139_39.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1139_39.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4198,
+      "sha256": "1d4c3441b6b881bfb37186d1af6f4670c3a14f0abd9a00c1f64bce901f52e324"
+    },
+    {
+      "id": "frame_loopy_ref_1139_4",
+      "file": "ref_1139_4.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1139_4.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4854,
+      "sha256": "98955d3858966cc20d8dc50bc5af04c0bd98ac860da556c5efdea505f5829deb"
+    },
+    {
+      "id": "frame_loopy_ref_1139_40",
+      "file": "ref_1139_40.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1139_40.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 3998,
+      "sha256": "81dae8861e52d7ad32d0d9c91f9ec574557d3812825b95919ffb0c7e1fa1224d"
+    },
+    {
+      "id": "frame_loopy_ref_1139_41",
+      "file": "ref_1139_41.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1139_41.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4396,
+      "sha256": "43f30ce02e9c674da35cef971d473ea8a4e330426b10df78976cfeda805447c6"
+    },
+    {
+      "id": "frame_loopy_ref_1139_42",
+      "file": "ref_1139_42.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1139_42.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4208,
+      "sha256": "bcbe9ba75f8e282184e8cf00d4390e7a8892f24c0550ae922622fd5a7314e592"
+    },
+    {
+      "id": "frame_loopy_ref_1139_43",
+      "file": "ref_1139_43.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1139_43.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4354,
+      "sha256": "25bb61db9a7713cbcdacf646899ac3421e626680537c6217abb03325d21989b0"
+    },
+    {
+      "id": "frame_loopy_ref_1139_44",
+      "file": "ref_1139_44.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1139_44.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4146,
+      "sha256": "97dbb08fef49c8860aedb998cfd95b7bc7e3a7c7717e6f96a08e91daa6de7239"
+    },
+    {
+      "id": "frame_loopy_ref_1139_45",
+      "file": "ref_1139_45.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1139_45.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4254,
+      "sha256": "ad3c8a74c41ee47dd8005abba39c019c27b7c07bd351b781186c71ec69e79c20"
+    },
+    {
+      "id": "frame_loopy_ref_1139_46",
+      "file": "ref_1139_46.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1139_46.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 3868,
+      "sha256": "5bd6fd246584fa243ec76ac8ea60d7c72c537ed8c45a5cdb09b80978818245fb"
+    },
+    {
+      "id": "frame_loopy_ref_1139_5",
+      "file": "ref_1139_5.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1139_5.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5274,
+      "sha256": "8ad2960cd6969e5d0b55af0cd7fcecebee9019f249933a6eb7dacd91e9681284"
+    },
+    {
+      "id": "frame_loopy_ref_1139_6",
+      "file": "ref_1139_6.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1139_6.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5088,
+      "sha256": "568c3379122927f802b015a226227daa2db627a3da0aae6b290afaf280120631"
+    },
+    {
+      "id": "frame_loopy_ref_1139_7",
+      "file": "ref_1139_7.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1139_7.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5218,
+      "sha256": "648f61540a5a151fe37e79de6f75e91b9b4818982f482451c07e12c1f4f7bdc7"
+    },
+    {
+      "id": "frame_loopy_ref_1139_8",
+      "file": "ref_1139_8.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1139_8.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4962,
+      "sha256": "cc790210935b7fc93597ba9264fc20f0bc849aff32595bb613c4748bee7f1c90"
+    },
+    {
+      "id": "frame_loopy_ref_1140_1",
+      "file": "ref_1140_1.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1140_1.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5900,
+      "sha256": "790fa23a50eb57dfb6012dfd9fb2128224ca1fbacb3400d987423566e916a689"
+    },
+    {
+      "id": "frame_loopy_ref_1140_10",
+      "file": "ref_1140_10.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1140_10.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5774,
+      "sha256": "2ee3d71da05d420f92286e1ebe685808ddad979d1dfba4799ec620585f73f238"
+    },
+    {
+      "id": "frame_loopy_ref_1140_11",
+      "file": "ref_1140_11.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1140_11.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 3706,
+      "sha256": "945efb90c7e39af4d5b5c7046175e76f009cfb7bdec333fba30b6085a38b72b9"
+    },
+    {
+      "id": "frame_loopy_ref_1140_12",
+      "file": "ref_1140_12.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1140_12.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4584,
+      "sha256": "a32cb9dd31235ff08db7b6129e84847acdfe191890623922864370554a9a4442"
+    },
+    {
+      "id": "frame_loopy_ref_1140_13",
+      "file": "ref_1140_13.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1140_13.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4500,
+      "sha256": "16b98f9dc7e4164e0931bab3ea007a55fe1e44b34c20548890aecbb1b170afe6"
+    },
+    {
+      "id": "frame_loopy_ref_1140_14",
+      "file": "ref_1140_14.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1140_14.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4404,
+      "sha256": "f875a40ae05e832769a5fcb2a64067b547c58fe879972592f648c4316d0d0904"
+    },
+    {
+      "id": "frame_loopy_ref_1140_18",
+      "file": "ref_1140_18.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1140_18.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4538,
+      "sha256": "dd9337895fffd7109b0da533512cfd6da8877191113d1fd21e5c902c6f506bae"
+    },
+    {
+      "id": "frame_loopy_ref_1140_19",
+      "file": "ref_1140_19.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1140_19.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4812,
+      "sha256": "7273b7c5038e8fbd5805639af981a2d658a8da88961602249623a5e747251f1b"
+    },
+    {
+      "id": "frame_loopy_ref_1140_2",
+      "file": "ref_1140_2.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1140_2.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6290,
+      "sha256": "02b3a66de0f9416f88b07ff3f2eeae998ceb2cad520205b69a576d400846569e"
+    },
+    {
+      "id": "frame_loopy_ref_1140_3",
+      "file": "ref_1140_3.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1140_3.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6030,
+      "sha256": "987866659a2239f981b49c56aa3205a4bfb063030997cf7cb4865665e590264b"
+    },
+    {
+      "id": "frame_loopy_ref_1140_38",
+      "file": "ref_1140_38.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1140_38.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4492,
+      "sha256": "3d4fa9971b1567797e95fe5febd40ecfd1e136da9d646d869468791a02f1efbb"
+    },
+    {
+      "id": "frame_loopy_ref_1140_39",
+      "file": "ref_1140_39.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1140_39.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 3954,
+      "sha256": "66ee3c4c80f8265791a2e9d549ce2c2f13cb28008be0ec8453ce01d92077abd8"
+    },
+    {
+      "id": "frame_loopy_ref_1140_4",
+      "file": "ref_1140_4.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1140_4.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4908,
+      "sha256": "f9353307676ef2d70404fab77d3bb19d8024f157716d563e5abb11bf862fa0d5"
+    },
+    {
+      "id": "frame_loopy_ref_1140_40",
+      "file": "ref_1140_40.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1140_40.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 3780,
+      "sha256": "4468c38a9b2185488387364ce9d1328354997524f8c26316e5036249802b62f4"
+    },
+    {
+      "id": "frame_loopy_ref_1140_41",
+      "file": "ref_1140_41.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1140_41.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4538,
+      "sha256": "37296828261d3dc85f46776392dd3526ad89f6ede53c633d20f20913c344a138"
+    },
+    {
+      "id": "frame_loopy_ref_1140_42",
+      "file": "ref_1140_42.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1140_42.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 3750,
+      "sha256": "cce5f3e1e9956fcb21e05c658a7be0fa93688dfa542ea08c791d1d82ae6edc8a"
+    },
+    {
+      "id": "frame_loopy_ref_1140_43",
+      "file": "ref_1140_43.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1140_43.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4102,
+      "sha256": "ce3e24744db2c64b713a1f3d724043f1a2294ba742e8e64a9cf308bce66d0f4e"
+    },
+    {
+      "id": "frame_loopy_ref_1140_44",
+      "file": "ref_1140_44.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1140_44.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 3568,
+      "sha256": "dadff8399d27da4910667a424fa5e0cdedea5eec516b9dd38ad3097ec2445da2"
+    },
+    {
+      "id": "frame_loopy_ref_1140_45",
+      "file": "ref_1140_45.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1140_45.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 3976,
+      "sha256": "6b4cc462ff3c6060879460cd8c08350a7637fe694e42e57032e2bf3f316a70a9"
+    },
+    {
+      "id": "frame_loopy_ref_1140_46",
+      "file": "ref_1140_46.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1140_46.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 3482,
+      "sha256": "2535ca5cd0f582c179b41f5826815e625e047a7219ffc796822acbf2ac165a55"
+    },
+    {
+      "id": "frame_loopy_ref_1140_5",
+      "file": "ref_1140_5.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1140_5.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4808,
+      "sha256": "ff6a73771dee25e198d93d80744b728a3a07699f95176c3b1219ecebcdfa17dc"
+    },
+    {
+      "id": "frame_loopy_ref_1140_6",
+      "file": "ref_1140_6.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1140_6.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5456,
+      "sha256": "76278a0556e3ead271ec905551c7d3f9d48b13d1e2ba52d4a2b61db7534f3375"
+    },
+    {
+      "id": "frame_loopy_ref_1140_7",
+      "file": "ref_1140_7.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1140_7.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4504,
+      "sha256": "ad8dafbc454689504ba60a073417953f345a5c507a2ce599e52973d9cf5e42a6"
+    },
+    {
+      "id": "frame_loopy_ref_1140_8",
+      "file": "ref_1140_8.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1140_8.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5478,
+      "sha256": "20e3c68e4830f86a1a13805b35fc7a50b016c3cb1b32047266c5ca1a3fbdd2a0"
+    },
+    {
+      "id": "frame_loopy_ref_1141_1",
+      "file": "ref_1141_1.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1141_1.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5998,
+      "sha256": "996e2b26c5d5d44d3e418cec9d7b50d18ee216e1dba3011900a475503360a526"
+    },
+    {
+      "id": "frame_loopy_ref_1141_10",
+      "file": "ref_1141_10.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1141_10.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5658,
+      "sha256": "eb58c61a85dc05c1bf1b89adbe624c73883c8a0de20c39810bfc265dad913b42"
+    },
+    {
+      "id": "frame_loopy_ref_1141_11",
+      "file": "ref_1141_11.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1141_11.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4630,
+      "sha256": "2d822f5ec54106bc3db5b4e43cef48c8e780b6c22b4d503be91fc4856679926f"
+    },
+    {
+      "id": "frame_loopy_ref_1141_12",
+      "file": "ref_1141_12.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1141_12.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4464,
+      "sha256": "5ef674f983461cd44a96c955cb072697f508348b9f407d1a697433559c430748"
+    },
+    {
+      "id": "frame_loopy_ref_1141_13",
+      "file": "ref_1141_13.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1141_13.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4388,
+      "sha256": "63fd0b66e9fb9c6ea2a6e8aa887146bcafd78dbe4274d66be17eae30755a56d4"
+    },
+    {
+      "id": "frame_loopy_ref_1141_14",
+      "file": "ref_1141_14.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1141_14.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4710,
+      "sha256": "92de543dd6b37c648a8cf7d707f03c83074ae12e96c6250cf81222799f4f31fe"
+    },
+    {
+      "id": "frame_loopy_ref_1141_18",
+      "file": "ref_1141_18.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1141_18.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5582,
+      "sha256": "da88702a378b27d3c56d594121ca99356a5fd6823d48ed58d1730ab84e18376f"
+    },
+    {
+      "id": "frame_loopy_ref_1141_19",
+      "file": "ref_1141_19.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1141_19.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5708,
+      "sha256": "9af52a368894cf5fa048af0137f2f96281b81cb360cc8354e2752144abdd2a1a"
+    },
+    {
+      "id": "frame_loopy_ref_1141_2",
+      "file": "ref_1141_2.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1141_2.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6120,
+      "sha256": "096671db3a68f116c4e90d0d285bfb8b6a19f7eeeb6a2ee954964b48051499ce"
+    },
+    {
+      "id": "frame_loopy_ref_1141_3",
+      "file": "ref_1141_3.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1141_3.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6172,
+      "sha256": "32bd13a541530b5c92b01b863a36cc9ca610eeb2a0402c7101a077aac9e18767"
+    },
+    {
+      "id": "frame_loopy_ref_1141_38",
+      "file": "ref_1141_38.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1141_38.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5350,
+      "sha256": "5b7fc9fe12668e61ec70cce3a4227d369f222eb79915bfc9a9995d25f4a1d2d8"
+    },
+    {
+      "id": "frame_loopy_ref_1141_39",
+      "file": "ref_1141_39.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1141_39.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5270,
+      "sha256": "66ea636b9716935c757c258b616a5867b442a6bc308cddc031103f9acdfa9596"
+    },
+    {
+      "id": "frame_loopy_ref_1141_4",
+      "file": "ref_1141_4.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1141_4.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6432,
+      "sha256": "5f8a501728fce1e84c1c5b821a965855a36f4ff0cc8112c6a98d172214110102"
+    },
+    {
+      "id": "frame_loopy_ref_1141_40",
+      "file": "ref_1141_40.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1141_40.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5056,
+      "sha256": "5d4f5989926fd5a17f3c30df6180f9d126569c59de41d15e9dea5c010cf5a0c6"
+    },
+    {
+      "id": "frame_loopy_ref_1141_41",
+      "file": "ref_1141_41.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1141_41.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5264,
+      "sha256": "eec7ad24c1a11d51ca063c5b835cab3fdc3838059e01232c4878c7bd79850ceb"
+    },
+    {
+      "id": "frame_loopy_ref_1141_42",
+      "file": "ref_1141_42.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1141_42.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5326,
+      "sha256": "b2586eac58f4cb24f2fed72fa1c89e7d2e5f17bece074304088e09ca48bab0bd"
+    },
+    {
+      "id": "frame_loopy_ref_1141_43",
+      "file": "ref_1141_43.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1141_43.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5284,
+      "sha256": "1b1edc1d49fe08cf7d599f2b3a3f5f3113f5c37f0358c7945c9fe88224a803e5"
+    },
+    {
+      "id": "frame_loopy_ref_1141_44",
+      "file": "ref_1141_44.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1141_44.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5322,
+      "sha256": "840eb7083bb4dfbd2402cc63c6574f0b751c8f89643dc7b6b6962b033a7bcb13"
+    },
+    {
+      "id": "frame_loopy_ref_1141_45",
+      "file": "ref_1141_45.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1141_45.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5210,
+      "sha256": "8e1985fdbde78954ed63c1804690e6f2b070c0a2a67dc3e8153684710de2d804"
+    },
+    {
+      "id": "frame_loopy_ref_1141_46",
+      "file": "ref_1141_46.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1141_46.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4902,
+      "sha256": "be3cfefad928809ae1542e2927f6255200e8bf83c84199af013128aac8ca5280"
+    },
+    {
+      "id": "frame_loopy_ref_1141_5",
+      "file": "ref_1141_5.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1141_5.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6568,
+      "sha256": "f7b3d6fc927e2fa860550de21bfbefb23858c2fe3f53422e2231c4d11e359ad0"
+    },
+    {
+      "id": "frame_loopy_ref_1141_6",
+      "file": "ref_1141_6.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1141_6.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6098,
+      "sha256": "dda243b91bd3216becfa68224d9627aec1c1397c6b66d619ee685dfea892c0de"
+    },
+    {
+      "id": "frame_loopy_ref_1141_7",
+      "file": "ref_1141_7.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1141_7.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6388,
+      "sha256": "835614eac1408786621f60e402bf5e93236a1028a9460cc900c2752f1d0936ba"
+    },
+    {
+      "id": "frame_loopy_ref_1141_8",
+      "file": "ref_1141_8.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1141_8.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6038,
+      "sha256": "6f20e6998e0b14ebad28220b6ce526e2359cb6219cd8ee76b30ee568f657daaa"
+    },
+    {
+      "id": "frame_loopy_ref_1142_1",
+      "file": "ref_1142_1.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1142_1.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6066,
+      "sha256": "3d160e2853f10c830b4f840972bd61309dd653c0635b1acb088826af654df68b"
+    },
+    {
+      "id": "frame_loopy_ref_1142_10",
+      "file": "ref_1142_10.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1142_10.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6252,
+      "sha256": "51b3c7a272c85e0eb1bde219a9115c9811fedaf73b7dccad13b1a71ead7c08b3"
+    },
+    {
+      "id": "frame_loopy_ref_1142_11",
+      "file": "ref_1142_11.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1142_11.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4722,
+      "sha256": "5ca1fcfe45ca371e9ae4f5d66e5986d7b09b11658e72f3879eee3f47cbfee221"
+    },
+    {
+      "id": "frame_loopy_ref_1142_12",
+      "file": "ref_1142_12.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1142_12.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4610,
+      "sha256": "d6695d3dd73d3cb115502d542b33e58902886d92db913bde1c2eb7ccc399d960"
+    },
+    {
+      "id": "frame_loopy_ref_1142_13",
+      "file": "ref_1142_13.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1142_13.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4410,
+      "sha256": "835a39abbb8d74ea297516409dd3f071f48b30fb386a6ff95935e38b2355be67"
+    },
+    {
+      "id": "frame_loopy_ref_1142_14",
+      "file": "ref_1142_14.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1142_14.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5170,
+      "sha256": "39ca87a652551403bff8a96b9b5edf484e0c70330522636a0197fc12d66a8583"
+    },
+    {
+      "id": "frame_loopy_ref_1142_18",
+      "file": "ref_1142_18.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1142_18.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4240,
+      "sha256": "a32fbc13e68a5f31bc0aee61f0a7fbd336a70065f116022fd75e8ca9e1b9e0d7"
+    },
+    {
+      "id": "frame_loopy_ref_1142_19",
+      "file": "ref_1142_19.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1142_19.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4812,
+      "sha256": "683c09782e0c2f924effd4a9383a0af61a7ee2371b0bed8602ac5e1eaa5f0e23"
+    },
+    {
+      "id": "frame_loopy_ref_1142_2",
+      "file": "ref_1142_2.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1142_2.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6316,
+      "sha256": "be5ac83610e92b0894e6e4c4a9352ec986a8af54d0664cfcc555424fc3f2a359"
+    },
+    {
+      "id": "frame_loopy_ref_1142_3",
+      "file": "ref_1142_3.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1142_3.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6092,
+      "sha256": "f9fab2d80b00c883c2d74996012a902bdca2a5c23da411fd2b5ecde26b47b641"
+    },
+    {
+      "id": "frame_loopy_ref_1142_38",
+      "file": "ref_1142_38.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1142_38.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5264,
+      "sha256": "290da6f76dc44cef016eca893f473cc223dd7de433a8d21bc254b31f737e3a74"
+    },
+    {
+      "id": "frame_loopy_ref_1142_39",
+      "file": "ref_1142_39.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1142_39.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5384,
+      "sha256": "d161004506e854ef1d0ef25ccb018601011f74f6493eaf0bd48f00c5391e1ce8"
+    },
+    {
+      "id": "frame_loopy_ref_1142_4",
+      "file": "ref_1142_4.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1142_4.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5130,
+      "sha256": "1ae3e66da2292700061e3e2180d700d7d5853c5e89234396db9dbf2205fcf31e"
+    },
+    {
+      "id": "frame_loopy_ref_1142_40",
+      "file": "ref_1142_40.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1142_40.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4842,
+      "sha256": "89e80a4295fc27c4dd9d598075ce0c1c6bb3b2ea45d9586402ea64ebe43a35da"
+    },
+    {
+      "id": "frame_loopy_ref_1142_41",
+      "file": "ref_1142_41.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1142_41.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4656,
+      "sha256": "f11c1165b6e648e37de67f5569afaf69b5dd5766f68df862d72d4c15623bd35a"
+    },
+    {
+      "id": "frame_loopy_ref_1142_42",
+      "file": "ref_1142_42.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1142_42.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5152,
+      "sha256": "c9f96eaed215678bb40ed5afd37fad62fa3b917e20cb04124d792119aa4b14f4"
+    },
+    {
+      "id": "frame_loopy_ref_1142_43",
+      "file": "ref_1142_43.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1142_43.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5602,
+      "sha256": "766cf852de7b5148344be877daa11d456e5a20ce9e61ab9ce101f229dff16eee"
+    },
+    {
+      "id": "frame_loopy_ref_1142_44",
+      "file": "ref_1142_44.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1142_44.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5676,
+      "sha256": "bfd296ccc5003a53aa9197b907f5aa4cf53e6ba3405613efb6e8b2b69164eb7d"
+    },
+    {
+      "id": "frame_loopy_ref_1142_45",
+      "file": "ref_1142_45.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1142_45.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5218,
+      "sha256": "fc8a5fe7416df5c454b887f7517dcf3776786c30ca676f6cb533a712572ab146"
+    },
+    {
+      "id": "frame_loopy_ref_1142_46",
+      "file": "ref_1142_46.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1142_46.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5226,
+      "sha256": "a4c7b79bbf4eaeeaec68d265c9bc9bb01a2ac1457f6169a7b97cdd29afa94a61"
+    },
+    {
+      "id": "frame_loopy_ref_1142_5",
+      "file": "ref_1142_5.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1142_5.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6352,
+      "sha256": "95470144e118bf90594aa7f3d82918ef3d82daddb3ea2819b97e1d5921784436"
+    },
+    {
+      "id": "frame_loopy_ref_1142_6",
+      "file": "ref_1142_6.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1142_6.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5644,
+      "sha256": "b25991c670e87ef552b9ffcb7f4fa0d682268ec32d4972470831fc5e0e204e1b"
+    },
+    {
+      "id": "frame_loopy_ref_1142_7",
+      "file": "ref_1142_7.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1142_7.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5522,
+      "sha256": "55cf1b2e81ba5fdcca106aa705b61ac347be8bd18c2d7ead48cb1d93e516cfbb"
+    },
+    {
+      "id": "frame_loopy_ref_1142_8",
+      "file": "ref_1142_8.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1142_8.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5526,
+      "sha256": "bb17deec0c77bbb06533536cb4547f285cd1c349c38db30efc83046da68b22ea"
+    },
+    {
+      "id": "frame_loopy_ref_1143_1",
+      "file": "ref_1143_1.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1143_1.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5710,
+      "sha256": "57c846147623210f1ec275125672fdf8b79955b666f958fc7738e328e47273b2"
+    },
+    {
+      "id": "frame_loopy_ref_1143_10",
+      "file": "ref_1143_10.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1143_10.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5926,
+      "sha256": "05c25defa9723d6c7cdb0212af5ad7474e4a3dfcd0b1bd1ea06e4dd0f3be368e"
+    },
+    {
+      "id": "frame_loopy_ref_1143_11",
+      "file": "ref_1143_11.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1143_11.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5224,
+      "sha256": "e908a1cf48ade5e5c69f1efc68ecafb521478344d11c58183d7e1ed53c7f63f1"
+    },
+    {
+      "id": "frame_loopy_ref_1143_12",
+      "file": "ref_1143_12.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1143_12.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5122,
+      "sha256": "e09d10c4072c6a8e8a182865c24e09ca78920cfdf3e992928974827b1f3e8ef4"
+    },
+    {
+      "id": "frame_loopy_ref_1143_13",
+      "file": "ref_1143_13.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1143_13.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5210,
+      "sha256": "7a168437839b78b7ae66a231f5f91e99d975dcf84ab2132a5fc5401026c88f62"
+    },
+    {
+      "id": "frame_loopy_ref_1143_14",
+      "file": "ref_1143_14.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1143_14.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5018,
+      "sha256": "6220b6d2a098435a929ee7c0fe5933df9fc4ad7a9b6aafb20849cb9bdc5bc7b7"
+    },
+    {
+      "id": "frame_loopy_ref_1143_18",
+      "file": "ref_1143_18.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1143_18.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4528,
+      "sha256": "cfe5156bc3125f3d71c10959e624be4a8361a27811ae5124fc3b4011caeba126"
+    },
+    {
+      "id": "frame_loopy_ref_1143_19",
+      "file": "ref_1143_19.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1143_19.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4722,
+      "sha256": "948b76089f8cc89e80bcabc684bc9cf2fa19b5383102ce27bc42398687e0a82e"
+    },
+    {
+      "id": "frame_loopy_ref_1143_2",
+      "file": "ref_1143_2.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1143_2.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5980,
+      "sha256": "f0370f9d4b1c1f59462869e23543d1755331dd280880c29d8550b715f2cbd4ba"
+    },
+    {
+      "id": "frame_loopy_ref_1143_3",
+      "file": "ref_1143_3.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1143_3.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5924,
+      "sha256": "9a988c9f4731692d1b59fae0941707413f935a56eb7e9e497723a558fefb77ec"
+    },
+    {
+      "id": "frame_loopy_ref_1143_38",
+      "file": "ref_1143_38.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1143_38.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5408,
+      "sha256": "d3830a6a73695f157cd9ade57d2d5bb8b9f45c6de67042ea3ee7d26fdf6761e3"
+    },
+    {
+      "id": "frame_loopy_ref_1143_39",
+      "file": "ref_1143_39.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1143_39.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5436,
+      "sha256": "cfcc0b0481aa2e841dbae20a0f2387e8da41b7ad02933e945b95c0cd63693dbd"
+    },
+    {
+      "id": "frame_loopy_ref_1143_4",
+      "file": "ref_1143_4.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1143_4.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5050,
+      "sha256": "d0619299b95a1110f60317305d82dcb91176debfa27a86cc954ec4177c895e9e"
+    },
+    {
+      "id": "frame_loopy_ref_1143_40",
+      "file": "ref_1143_40.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1143_40.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4680,
+      "sha256": "01d1b80ab7c54c56c7af8a3698cbe9cbe8cc3885a5d4ff9e62725fd29e65ce16"
+    },
+    {
+      "id": "frame_loopy_ref_1143_41",
+      "file": "ref_1143_41.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1143_41.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4506,
+      "sha256": "2ebd1507c5567575a3d172cf8d4ea46884f9fdbdc33c644dfe3306ea7aa7bff0"
+    },
+    {
+      "id": "frame_loopy_ref_1143_42",
+      "file": "ref_1143_42.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1143_42.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5024,
+      "sha256": "0de2331889accb7e0a26a4bb53595f18654cb2b5452cd7837fb6b91bc19d2fbd"
+    },
+    {
+      "id": "frame_loopy_ref_1143_43",
+      "file": "ref_1143_43.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1143_43.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5234,
+      "sha256": "27e32e466a787ec86f72f50e56cf2ab84de8a2fc0fa80b3a31e8fc7a6e53860e"
+    },
+    {
+      "id": "frame_loopy_ref_1143_44",
+      "file": "ref_1143_44.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1143_44.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5558,
+      "sha256": "56781205a6831ee10749a06941abb395d0a40171f8d1e575a59b49e78f867596"
+    },
+    {
+      "id": "frame_loopy_ref_1143_45",
+      "file": "ref_1143_45.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1143_45.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5418,
+      "sha256": "0390bb8495bafa82c3a264c3a928a2a1917b87b6064a2d16a3bf59bfceb29908"
+    },
+    {
+      "id": "frame_loopy_ref_1143_46",
+      "file": "ref_1143_46.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1143_46.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5416,
+      "sha256": "adafd3b9928ba1d4084b4549f68991e01b24f7181fe1f553df45d14ce964bbae"
+    },
+    {
+      "id": "frame_loopy_ref_1143_5",
+      "file": "ref_1143_5.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1143_5.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5540,
+      "sha256": "9939f80ce06b989c6a8b73645653f91536578cc1d58d58dcf0f3379664394a34"
+    },
+    {
+      "id": "frame_loopy_ref_1143_6",
+      "file": "ref_1143_6.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1143_6.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5448,
+      "sha256": "37b02a5c0fcbacca8ad4a1e9cc34bbe27f4f05cb0e452bfb4dcd0aab01068e6f"
+    },
+    {
+      "id": "frame_loopy_ref_1143_7",
+      "file": "ref_1143_7.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1143_7.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5398,
+      "sha256": "7f44ea05719eed116f4d279f96499c1c1433ff26a38539c2fb8eb0a0bff6b004"
+    },
+    {
+      "id": "frame_loopy_ref_1143_8",
+      "file": "ref_1143_8.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/loopy/ref_1143_8.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5444,
+      "sha256": "3233518194ae669249dfb24f68d824be6ef9fbe955825f0e233ee6f3db007324"
+    }
+  ]
+}

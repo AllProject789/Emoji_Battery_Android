@@ -5,6 +5,326 @@
   "title": "Christmas",
   "items": [
     {
+      "id": "emoji_christmas_35",
+      "file": "e_35.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/christmas/e_35.webp",
+      "width": 512,
+      "height": 512,
+      "animated": false,
+      "bytes": 12760,
+      "sha256": "c2531b20313bf3ece6f59fabe789f7ea8b373031a0eb7ca7bdce9dce8c4b2324"
+    },
+    {
+      "id": "emoji_christmas_43",
+      "file": "e_43.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/christmas/e_43.webp",
+      "width": 512,
+      "height": 512,
+      "animated": false,
+      "bytes": 12138,
+      "sha256": "a999eedece33d19b29959fb84ce75de72e01e72e04ce08f6f47c11f68698bb88"
+    },
+    {
+      "id": "emoji_christmas_38",
+      "file": "e_38.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/christmas/e_38.webp",
+      "width": 512,
+      "height": 512,
+      "animated": false,
+      "bytes": 26688,
+      "sha256": "7cf80ffa992423b04fafadd86ae65ac8906e7059272af1655e6a577cbc42be93"
+    },
+    {
+      "id": "emoji_christmas_19",
+      "file": "e_19.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/christmas/e_19.webp",
+      "width": 512,
+      "height": 512,
+      "animated": false,
+      "bytes": 32006,
+      "sha256": "58bd5533c7c84fdc36bf1acac552f59d5fa461c82be83a8cd2129da77d630540"
+    },
+    {
+      "id": "emoji_christmas_13",
+      "file": "e_13.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/christmas/e_13.webp",
+      "width": 512,
+      "height": 512,
+      "animated": false,
+      "bytes": 17340,
+      "sha256": "ba1be0065fdb631bd06bc6d0f6c2effe9feec875998ddea91ddbadfd9ba2af85"
+    },
+    {
+      "id": "emoji_christmas_16",
+      "file": "e_16.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/christmas/e_16.webp",
+      "width": 512,
+      "height": 512,
+      "animated": false,
+      "bytes": 21856,
+      "sha256": "4dd4164d58ceeeb94a09d8c6b5f23affee8360706dd83bb3d61c1df61a6bf3d5"
+    },
+    {
+      "id": "emoji_christmas_42",
+      "file": "e_42.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/christmas/e_42.webp",
+      "width": 512,
+      "height": 512,
+      "animated": false,
+      "bytes": 14352,
+      "sha256": "ada12b279b356dd805c43097901ab04f9a4729ac280c08286262a5d41a66047c"
+    },
+    {
+      "id": "emoji_christmas_28",
+      "file": "e_28.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/christmas/e_28.webp",
+      "width": 512,
+      "height": 512,
+      "animated": false,
+      "bytes": 19698,
+      "sha256": "44d316fa948116ecb3cc56ef0ae9369d73adfb7cf4005d18e3a634b193f18fad"
+    },
+    {
+      "id": "emoji_christmas_23",
+      "file": "e_23.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/christmas/e_23.webp",
+      "width": 512,
+      "height": 512,
+      "animated": false,
+      "bytes": 18524,
+      "sha256": "a30f9d25133baa619d36f51efd9e77c2d5c44476db6e8bf67d4c1c5b5c32e07b"
+    },
+    {
+      "id": "emoji_christmas_20",
+      "file": "e_20.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/christmas/e_20.webp",
+      "width": 512,
+      "height": 512,
+      "animated": false,
+      "bytes": 17866,
+      "sha256": "2cfa217f6a235264c707f94926a3560786b602f74275706184846e02c006c393"
+    },
+    {
+      "id": "emoji_christmas_25",
+      "file": "e_25.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/christmas/e_25.webp",
+      "width": 512,
+      "height": 512,
+      "animated": false,
+      "bytes": 34916,
+      "sha256": "d3250a993d01eee793ab8a95afa6f7e07e552d0054716d8bf0ccd7d5e1c501e4"
+    },
+    {
+      "id": "emoji_christmas_32",
+      "file": "e_32.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/christmas/e_32.webp",
+      "width": 512,
+      "height": 512,
+      "animated": false,
+      "bytes": 15228,
+      "sha256": "b8009ff03eec99a3f1fc3094577883561a180d363e6754b4d6ccab9817a2e128"
+    },
+    {
+      "id": "emoji_christmas_39",
+      "file": "e_39.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/christmas/e_39.webp",
+      "width": 512,
+      "height": 512,
+      "animated": false,
+      "bytes": 11050,
+      "sha256": "2db59fb4c356276394e4efca205d6debef70e4ea4e140fbf6135d221df73ee3a"
+    },
+    {
+      "id": "emoji_christmas_33",
+      "file": "e_33.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/christmas/e_33.webp",
+      "width": 512,
+      "height": 512,
+      "animated": false,
+      "bytes": 14046,
+      "sha256": "dfbda4fe961d0abbf073641a2b6065700e44bba6997bd36b74cdae6af5a13be0"
+    },
+    {
+      "id": "emoji_christmas_29",
+      "file": "e_29.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/christmas/e_29.webp",
+      "width": 512,
+      "height": 512,
+      "animated": false,
+      "bytes": 17374,
+      "sha256": "d825810cf3651dd10b5e60204adbe92c341a46a7e1350ff7fef5e0f5bbc1547f"
+    },
+    {
+      "id": "emoji_christmas_31",
+      "file": "e_31.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/christmas/e_31.webp",
+      "width": 512,
+      "height": 512,
+      "animated": false,
+      "bytes": 15074,
+      "sha256": "e9b263b6a6eb1f74a2d179ae05bb901aad2996a109fb240fc3fd48096441dc59"
+    },
+    {
+      "id": "emoji_christmas_34",
+      "file": "e_34.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/christmas/e_34.webp",
+      "width": 512,
+      "height": 512,
+      "animated": false,
+      "bytes": 11090,
+      "sha256": "de9a311b0f3dd5c625d4015d0323a4515d6c6879962d303c516153a222d3607e"
+    },
+    {
+      "id": "emoji_christmas_27",
+      "file": "e_27.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/christmas/e_27.webp",
+      "width": 512,
+      "height": 512,
+      "animated": false,
+      "bytes": 17148,
+      "sha256": "4978030208eff6663411106981a30d158799a58de4abc65104ca1dd3392b9166"
+    },
+    {
+      "id": "emoji_christmas_26",
+      "file": "e_26.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/christmas/e_26.webp",
+      "width": 512,
+      "height": 512,
+      "animated": false,
+      "bytes": 18292,
+      "sha256": "5352c5876dacfcf75f7fd194d180f4349457d0e8fed1179437d91cb7821c74d2"
+    },
+    {
+      "id": "emoji_christmas_36",
+      "file": "e_36.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/christmas/e_36.webp",
+      "width": 512,
+      "height": 512,
+      "animated": false,
+      "bytes": 13868,
+      "sha256": "9976dc542f175cddd3d869a73c0502658e1c7f969b2c1bb387e58a9e34162edb"
+    },
+    {
+      "id": "emoji_christmas_37",
+      "file": "e_37.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/christmas/e_37.webp",
+      "width": 512,
+      "height": 512,
+      "animated": false,
+      "bytes": 15946,
+      "sha256": "7389256a4d860318870ba05ecba9c6f86b77178ca44a0c7671253fe7a7ca1f7e"
+    },
+    {
+      "id": "emoji_christmas_17",
+      "file": "e_17.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/christmas/e_17.webp",
+      "width": 512,
+      "height": 512,
+      "animated": false,
+      "bytes": 30288,
+      "sha256": "969a47854c7ac43792ac22240f39fb10136719824c41b0132fd40fae6d3552b2"
+    },
+    {
+      "id": "emoji_christmas_24",
+      "file": "e_24.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/christmas/e_24.webp",
+      "width": 512,
+      "height": 512,
+      "animated": false,
+      "bytes": 25088,
+      "sha256": "2a727596cfc3c896355590d751669503a641af400d7a9a266ed4bf8ee320e274"
+    },
+    {
+      "id": "emoji_christmas_30",
+      "file": "e_30.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/christmas/e_30.webp",
+      "width": 512,
+      "height": 512,
+      "animated": false,
+      "bytes": 19106,
+      "sha256": "7b25174cd83c1b116a6390cac88a67dacdf8e97a97ba16073eb0b835230bc5cf"
+    },
+    {
+      "id": "emoji_christmas_15",
+      "file": "e_15.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/christmas/e_15.webp",
+      "width": 512,
+      "height": 512,
+      "animated": false,
+      "bytes": 18924,
+      "sha256": "390e1a7e4759782858fe182433c950860c613066ea508268464946c0b48943a7"
+    },
+    {
+      "id": "emoji_christmas_40",
+      "file": "e_40.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/christmas/e_40.webp",
+      "width": 512,
+      "height": 512,
+      "animated": false,
+      "bytes": 10548,
+      "sha256": "85a10dfd633a7305211424d71d2a4578a497b038098e1228b651f86c87cda161"
+    },
+    {
+      "id": "emoji_christmas_44",
+      "file": "e_44.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/christmas/e_44.webp",
+      "width": 512,
+      "height": 512,
+      "animated": false,
+      "bytes": 16804,
+      "sha256": "db74a87f80bc79b7df9289b85333578eda8b04e5fe655f981ac869914620ff2e"
+    },
+    {
+      "id": "emoji_christmas_22",
+      "file": "e_22.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/christmas/e_22.webp",
+      "width": 512,
+      "height": 512,
+      "animated": false,
+      "bytes": 19144,
+      "sha256": "323a3e1ba831aca1a23b0e8eabac0c488c7f203c91f4f2815032aa9bf09c29c0"
+    },
+    {
+      "id": "emoji_christmas_18",
+      "file": "e_18.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/christmas/e_18.webp",
+      "width": 512,
+      "height": 512,
+      "animated": false,
+      "bytes": 19960,
+      "sha256": "f632cad7086a5b0e65e06fd28f24d3545eb6983623a1aaaacafce4d3c392fa21"
+    },
+    {
+      "id": "emoji_christmas_41",
+      "file": "e_41.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/christmas/e_41.webp",
+      "width": 512,
+      "height": 512,
+      "animated": false,
+      "bytes": 15096,
+      "sha256": "6aae93e9106b84e5be42f936106f39d448373c0ed1ad967c9bcc32f33d0553c6"
+    },
+    {
+      "id": "emoji_christmas_14",
+      "file": "e_14.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/christmas/e_14.webp",
+      "width": 512,
+      "height": 512,
+      "animated": false,
+      "bytes": 18732,
+      "sha256": "939fb16f47db6250c1448a4179c93ce1f92421a21d5d21f3b6f42ffe0d1c716a"
+    },
+    {
+      "id": "emoji_christmas_21",
+      "file": "e_21.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/christmas/e_21.webp",
+      "width": 512,
+      "height": 512,
+      "animated": false,
+      "bytes": 19870,
+      "sha256": "c508131debe7e1141da2efff7bac7cb17fdfb572beefc9c6beb64c6401fef20e"
+    },
+    {
       "id": "emoji_christmas_01",
       "file": "e_01.webp",
       "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/christmas/e_01.webp",

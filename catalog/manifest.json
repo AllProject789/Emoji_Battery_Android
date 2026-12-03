@@ -1,23 +1,23 @@
 {
   "schema_version": 2,
-  "catalog_version": "2026.12.03-122911",
-  "generated_at": "2026-12-03T12:29:11Z",
+  "catalog_version": "2026.12.03-134730",
+  "generated_at": "2026-12-03T13:47:30Z",
   "raw_base_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/",
   "totals": {
-    "batteries": 216,
-    "stickers": 49,
+    "batteries": 518,
+    "stickers": 130,
     "notch": 8,
-    "emojis": 216,
+    "emojis": 399,
     "backgrounds": 50,
     "troll": 12,
     "animations": 6,
-    "pets": 50,
-    "pet_frames": 600
+    "pets": 132,
+    "pet_frames": 2568
   },
   "sections": [
     {
       "kind": "batteries",
-      "total": 216,
+      "total": 518,
       "categories": [
         {
           "id": "trending",
@@ -28,7 +28,7 @@
         {
           "id": "christmas",
           "title": "Christmas",
-          "count": 12,
+          "count": 44,
           "file": "catalog/batteries/christmas.json"
         },
         {
@@ -46,13 +46,13 @@
         {
           "id": "cute",
           "title": "Cute",
-          "count": 12,
+          "count": 35,
           "file": "catalog/batteries/cute.json"
         },
         {
           "id": "animal",
           "title": "Animal",
-          "count": 12,
+          "count": 22,
           "file": "catalog/batteries/animal.json"
         },
         {
@@ -64,13 +64,13 @@
         {
           "id": "love",
           "title": "Love",
-          "count": 12,
+          "count": 22,
           "file": "catalog/batteries/love.json"
         },
         {
           "id": "nature",
           "title": "Nature",
-          "count": 12,
+          "count": 23,
           "file": "catalog/batteries/nature.json"
         },
         {
@@ -106,7 +106,7 @@
         {
           "id": "halloween",
           "title": "Halloween",
-          "count": 12,
+          "count": 29,
           "file": "catalog/batteries/halloween.json"
         },
         {
@@ -118,20 +118,110 @@
         {
           "id": "kpop",
           "title": "K-Pop",
-          "count": 12,
+          "count": 27,
           "file": "catalog/batteries/kpop.json"
         },
         {
           "id": "food",
           "title": "Food",
-          "count": 12,
+          "count": 27,
           "file": "catalog/batteries/food.json"
+        },
+        {
+          "id": "oggy",
+          "title": "Oggy",
+          "count": 10,
+          "file": "catalog/batteries/oggy.json"
+        },
+        {
+          "id": "tom_and_jerry",
+          "title": "Tom & Jerry",
+          "count": 15,
+          "file": "catalog/batteries/tom_and_jerry.json"
+        },
+        {
+          "id": "premier_league",
+          "title": "Premier League",
+          "count": 15,
+          "file": "catalog/batteries/premier_league.json"
+        },
+        {
+          "id": "mr_bean",
+          "title": "Mr Bean",
+          "count": 10,
+          "file": "catalog/batteries/mr_bean.json"
+        },
+        {
+          "id": "flower",
+          "title": "Flower",
+          "count": 10,
+          "file": "catalog/batteries/flower.json"
+        },
+        {
+          "id": "mickey",
+          "title": "Mickey",
+          "count": 10,
+          "file": "catalog/batteries/mickey.json"
+        },
+        {
+          "id": "cartoon",
+          "title": "Cartoon",
+          "count": 13,
+          "file": "catalog/batteries/cartoon.json"
+        },
+        {
+          "id": "heart",
+          "title": "Heart",
+          "count": 18,
+          "file": "catalog/batteries/heart.json"
+        },
+        {
+          "id": "loopy",
+          "title": "Loopy",
+          "count": 10,
+          "file": "catalog/batteries/loopy.json"
+        },
+        {
+          "id": "brainrot",
+          "title": "Brainrot",
+          "count": 15,
+          "file": "catalog/batteries/brainrot.json"
+        },
+        {
+          "id": "avatar",
+          "title": "Avatar",
+          "count": 9,
+          "file": "catalog/batteries/avatar.json"
+        },
+        {
+          "id": "shin_chan",
+          "title": "Shin-chan",
+          "count": 4,
+          "file": "catalog/batteries/shin_chan.json"
+        },
+        {
+          "id": "marvel",
+          "title": "Marvel",
+          "count": 10,
+          "file": "catalog/batteries/marvel.json"
+        },
+        {
+          "id": "nba",
+          "title": "NBA",
+          "count": 10,
+          "file": "catalog/batteries/nba.json"
+        },
+        {
+          "id": "leopard_print",
+          "title": "Leopard Print",
+          "count": 10,
+          "file": "catalog/batteries/leopard_print.json"
         }
       ]
     },
     {
       "kind": "stickers",
-      "total": 49,
+      "total": 130,
       "categories": [
         {
           "id": "chibi",
@@ -163,6 +253,36 @@
           "count": 1,
           "file": "catalog/stickers/love.json",
           "retired": true
+        },
+        {
+          "id": "christmas",
+          "title": "Christmas",
+          "count": 24,
+          "file": "catalog/stickers/christmas.json"
+        },
+        {
+          "id": "marvel",
+          "title": "Marvel",
+          "count": 10,
+          "file": "catalog/stickers/marvel.json"
+        },
+        {
+          "id": "pokemon",
+          "title": "Pokemon",
+          "count": 10,
+          "file": "catalog/stickers/pokemon.json"
+        },
+        {
+          "id": "heart",
+          "title": "Heart",
+          "count": 8,
+          "file": "catalog/stickers/heart.json"
+        },
+        {
+          "id": "halloween",
+          "title": "Halloween",
+          "count": 29,
+          "file": "catalog/stickers/halloween.json"
         }
       ]
     },
@@ -174,18 +294,18 @@
     },
     {
       "kind": "emojis",
-      "total": 216,
+      "total": 399,
       "categories": [
         {
           "id": "trending",
           "title": "Trending",
-          "count": 12,
+          "count": 43,
           "file": "catalog/emojis/trending.json"
         },
         {
           "id": "christmas",
           "title": "Christmas",
-          "count": 12,
+          "count": 44,
           "file": "catalog/emojis/christmas.json"
         },
         {
@@ -275,7 +395,7 @@
         {
           "id": "kpop",
           "title": "K-Pop",
-          "count": 12,
+          "count": 27,
           "file": "catalog/emojis/kpop.json"
         },
         {
@@ -283,6 +403,54 @@
           "title": "Food",
           "count": 12,
           "file": "catalog/emojis/food.json"
+        },
+        {
+          "id": "marvel",
+          "title": "Marvel",
+          "count": 10,
+          "file": "catalog/emojis/marvel.json"
+        },
+        {
+          "id": "mr_bean",
+          "title": "Mr Bean",
+          "count": 10,
+          "file": "catalog/emojis/mr_bean.json"
+        },
+        {
+          "id": "actor",
+          "title": "Actor",
+          "count": 10,
+          "file": "catalog/emojis/actor.json"
+        },
+        {
+          "id": "labubu",
+          "title": "Labubu",
+          "count": 10,
+          "file": "catalog/emojis/labubu.json"
+        },
+        {
+          "id": "mickey",
+          "title": "Mickey",
+          "count": 10,
+          "file": "catalog/emojis/mickey.json"
+        },
+        {
+          "id": "heart",
+          "title": "Heart",
+          "count": 18,
+          "file": "catalog/emojis/heart.json"
+        },
+        {
+          "id": "oggy",
+          "title": "Oggy",
+          "count": 10,
+          "file": "catalog/emojis/oggy.json"
+        },
+        {
+          "id": "anime",
+          "title": "Anime",
+          "count": 27,
+          "file": "catalog/emojis/anime.json"
         }
       ]
     },
@@ -306,12 +474,12 @@
     },
     {
       "kind": "pets",
-      "total": 50,
+      "total": 132,
       "categories": [
         {
           "id": "christmas",
           "title": "Christmas",
-          "count": 18,
+          "count": 33,
           "file": "catalog/pets/christmas.json"
         },
         {
@@ -332,17 +500,53 @@
           "count": 1,
           "file": "catalog/pets/cute.json",
           "retired": true
+        },
+        {
+          "id": "naruto",
+          "title": "Naruto",
+          "count": 15,
+          "file": "catalog/pets/naruto.json"
+        },
+        {
+          "id": "stitch",
+          "title": "Stitch",
+          "count": 3,
+          "file": "catalog/pets/stitch.json"
+        },
+        {
+          "id": "loopy",
+          "title": "Loopy",
+          "count": 11,
+          "file": "catalog/pets/loopy.json"
+        },
+        {
+          "id": "tom_and_jerry",
+          "title": "Tom & Jerry",
+          "count": 15,
+          "file": "catalog/pets/tom_and_jerry.json"
+        },
+        {
+          "id": "zootopia",
+          "title": "Zootopia",
+          "count": 15,
+          "file": "catalog/pets/zootopia.json"
+        },
+        {
+          "id": "f1",
+          "title": "F1",
+          "count": 8,
+          "file": "catalog/pets/f1.json"
         }
       ]
     },
     {
       "kind": "pet_frames",
-      "total": 600,
+      "total": 2568,
       "categories": [
         {
           "id": "christmas",
           "title": "Christmas",
-          "count": 216,
+          "count": 576,
           "file": "catalog/pet_frames/christmas.json"
         },
         {
@@ -363,6 +567,42 @@
           "count": 12,
           "file": "catalog/pet_frames/cute.json",
           "retired": true
+        },
+        {
+          "id": "naruto",
+          "title": "Naruto",
+          "count": 360,
+          "file": "catalog/pet_frames/naruto.json"
+        },
+        {
+          "id": "stitch",
+          "title": "Stitch",
+          "count": 72,
+          "file": "catalog/pet_frames/stitch.json"
+        },
+        {
+          "id": "loopy",
+          "title": "Loopy",
+          "count": 264,
+          "file": "catalog/pet_frames/loopy.json"
+        },
+        {
+          "id": "tom_and_jerry",
+          "title": "Tom & Jerry",
+          "count": 360,
+          "file": "catalog/pet_frames/tom_and_jerry.json"
+        },
+        {
+          "id": "zootopia",
+          "title": "Zootopia",
+          "count": 360,
+          "file": "catalog/pet_frames/zootopia.json"
+        },
+        {
+          "id": "f1",
+          "title": "F1",
+          "count": 192,
+          "file": "catalog/pet_frames/f1.json"
         }
       ]
     }

@@ -1,0 +1,108 @@
+{
+  "schema_version": 1,
+  "kind": "emojis",
+  "id": "actor",
+  "title": "Actor",
+  "items": [
+    {
+      "id": "emoji_actor_01",
+      "file": "e_01.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/actor/e_01.webp",
+      "width": 512,
+      "height": 512,
+      "animated": false,
+      "bytes": 17252,
+      "sha256": "44ba8a738ab08bc879906175427f705f785140afe679448222a5bd3781f7c003"
+    },
+    {
+      "id": "emoji_actor_02",
+      "file": "e_02.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/actor/e_02.webp",
+      "width": 512,
+      "height": 512,
+      "animated": false,
+      "bytes": 21046,
+      "sha256": "40dc3802adcaa33cd75fdc66bf8f07d3138d38a21dfd4f3d73af54b5306c8305"
+    },
+    {
+      "id": "emoji_actor_03",
+      "file": "e_03.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/actor/e_03.webp",
+      "width": 512,
+      "height": 512,
+      "animated": false,
+      "bytes": 17316,
+      "sha256": "42385480f4c08f99201cc32527958328d8a7ef60eda5739386afa5ed1892700c"
+    },
+    {
+      "id": "emoji_actor_04",
+      "file": "e_04.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/actor/e_04.webp",
+      "width": 512,
+      "height": 512,
+      "animated": false,
+      "bytes": 19746,
+      "sha256": "fc98a5f1dc472bfbca457dc0ebb601974e9aa894f97e2555ce0f0222c4783967"
+    },
+    {
+      "id": "emoji_actor_05",
+      "file": "e_05.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/actor/e_05.webp",
+      "width": 512,
+      "height": 512,
+      "animated": false,
+      "bytes": 21542,
+      "sha256": "d8acfde9a75a538fc4711dd4b79fce40cdf57487ed6fde3f541330c80f38f8f4"
+    },
+    {
+      "id": "emoji_actor_06",
+      "file": "e_06.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/actor/e_06.webp",
+      "width": 512,
+      "height": 512,
+      "animated": false,
+      "bytes": 22000,
+      "sha256": "8fb662492949e8178d935512634d6b311e9ea2dd5d4f01956daeb7366d5bfae0"
+    },
+    {
+      "id": "emoji_actor_07",
+      "file": "e_07.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/actor/e_07.webp",
+      "width": 512,
+      "height": 512,
+      "animated": false,
+      "bytes": 25228,
+      "sha256": "c51edf0f0ddc0bf764cf439c5c7cf6e2f254ec29dfcb8a36accc824c3b7675a1"
+    },
+    {
+      "id": "emoji_actor_08",
+      "file": "e_08.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/actor/e_08.webp",
+      "width": 512,
+      "height": 512,
+      "animated": false,
+      "bytes": 22750,
+      "sha256": "36bd980950b799fc3172d977851a94f7cda52ed3a5b5b48d599448a8111f5000"
+    },
+    {
+      "id": "emoji_actor_09",
+      "file": "e_09.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/actor/e_09.webp",
+      "width": 512,
+      "height": 512,
+      "animated": false,
+      "bytes": 23886,
+      "sha256": "68fe873535beac2c636e3f54ec8e0a5fa5f81917e9e08e1eaa7ed7bc8c4290a9"
+    },
+    {
+      "id": "emoji_actor_10",
+      "file": "e_10.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/actor/e_10.webp",
+      "width": 512,
+      "height": 512,
+      "animated": false,
+      "bytes": 17352,
+      "sha256": "f543b5195ef55a2207eed5214bb70aa8d5121fd734f7f53d39fa27d6d5e5c027"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "kind": "batteries",
+  "id": "shin_chan",
+  "title": "Shin-chan",
+  "items": [
+    {
+      "id": "battery_shin_chan_01",
+      "file": "b_01.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/shin_chan/b_01.webp",
+      "width": 512,
+      "height": 512,
+      "animated": false,
+      "bytes": 5234,
+      "sha256": "bdd6ff5fba1e4bc6bfbedcb11a930ac00eaade759e6a1c191bebe13e1fb1735a"
+    },
+    {
+      "id": "battery_shin_chan_02",
+      "file": "b_02.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/shin_chan/b_02.webp",
+      "width": 512,
+      "height": 512,
+      "animated": false,
+      "bytes": 4560,
+      "sha256": "12931cfb70f95ca05027b39a634765b8b94fc7b3fdcc51fd223286448b78aa74"
+    },
+    {
+      "id": "battery_shin_chan_03",
+      "file": "b_03.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/shin_chan/b_03.webp",
+      "width": 512,
+      "height": 512,
+      "animated": false,
+      "bytes": 5836,
+      "sha256": "72a59858cc2d94660dac6b15d9badf0e65a41a764eaf28ddce98de07e00aed44"
+    },
+    {
+      "id": "battery_shin_chan_04",
+      "file": "b_04.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/shin_chan/b_04.webp",
+      "width": 512,
+      "height": 512,
+      "animated": false,
+      "bytes": 7288,
+      "sha256": "9502b45ab3de61b49ab5c570fbe24bb7a6f2e17f176b170ef79ffc0a648f10aa"
+    }
+  ]
+}

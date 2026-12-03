@@ -1,0 +1,108 @@
+{
+  "schema_version": 1,
+  "kind": "batteries",
+  "id": "marvel",
+  "title": "Marvel",
+  "items": [
+    {
+      "id": "battery_marvel_01",
+      "file": "b_01.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/marvel/b_01.webp",
+      "width": 512,
+      "height": 512,
+      "animated": false,
+      "bytes": 11780,
+      "sha256": "024a20970a56e826f07cd60481df6a6535eb8e5e29c2131c3cb9df0995452192"
+    },
+    {
+      "id": "battery_marvel_02",
+      "file": "b_02.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/marvel/b_02.webp",
+      "width": 512,
+      "height": 512,
+      "animated": false,
+      "bytes": 4814,
+      "sha256": "3a366262de69f640b5c2afcb6b191c28f6c2bc0a4495757dba955ca7dbabb8a8"
+    },
+    {
+      "id": "battery_marvel_03",
+      "file": "b_03.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/marvel/b_03.webp",
+      "width": 512,
+      "height": 512,
+      "animated": false,
+      "bytes": 5334,
+      "sha256": "c42eef5bf861666cbc69e4abf7ba64f9d4a8762a0c932bd3af3c81807477ad0a"
+    },
+    {
+      "id": "battery_marvel_04",
+      "file": "b_04.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/marvel/b_04.webp",
+      "width": 512,
+      "height": 512,
+      "animated": false,
+      "bytes": 2958,
+      "sha256": "571d226cc86e48f5f544bff82af6b3b5ee71e910ae9a9a7eb78e3d3b42f8d6a3"
+    },
+    {
+      "id": "battery_marvel_05",
+      "file": "b_05.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/marvel/b_05.webp",
+      "width": 512,
+      "height": 512,
+      "animated": false,
+      "bytes": 5304,
+      "sha256": "3a2f476c41975a5e6aaa80415d82fbbe6252fd455a301f16deeccedae0549404"
+    },
+    {
+      "id": "battery_marvel_06",
+      "file": "b_06.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/marvel/b_06.webp",
+      "width": 512,
+      "height": 512,
+      "animated": false,
+      "bytes": 5990,
+      "sha256": "4f97b5c12018e70ab81f061c05ac3ced66628e3a78c0e041e418611d20bf9576"
+    },
+    {
+      "id": "battery_marvel_07",
+      "file": "b_07.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/marvel/b_07.webp",
+      "width": 512,
+      "height": 512,
+      "animated": false,
+      "bytes": 3548,
+      "sha256": "03426b326a735a787ee2c0f29556885b419a955c6702de261f8e3d08beaf8c19"
+    },
+    {
+      "id": "battery_marvel_08",
+      "file": "b_08.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/marvel/b_08.webp",
+      "width": 512,
+      "height": 512,
+      "animated": false,
+      "bytes": 3550,
+      "sha256": "73caf7d2921d2cc6a854a11b622bd9e8aed8a6122c8163d23e90d2758c0bd5c6"
+    },
+    {
+      "id": "battery_marvel_09",
+      "file": "b_09.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/marvel/b_09.webp",
+      "width": 512,
+      "height": 512,
+      "animated": false,
+      "bytes": 7642,
+      "sha256": "aadf78663b7cad8525d86081f55dfcdf1f627f7a57a24d963460ee13b2b341f0"
+    },
+    {
+      "id": "battery_marvel_10",
+      "file": "b_10.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/marvel/b_10.webp",
+      "width": 512,
+      "height": 512,
+      "animated": false,
+      "bytes": 4774,
+      "sha256": "2d48eba695678b8b0c8aea15fee8a1e142e988ce3c8b5a21415bad03b26327e8"
+    }
+  ]
+}

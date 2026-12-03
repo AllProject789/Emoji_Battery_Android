@@ -29,6 +29,8 @@ RAW_BASE = f"https://raw.githubusercontent.com/{OWNER}/{REPO}/{BRANCH}/"
 CATALOG = ROOT / "catalog"
 MAX_BYTES = 300 * 1024
 IGNORED = {".DS_Store", ".gitkeep"}
+ORDER_PATH = ROOT / 'scripts' / 'item_order.json'
+ITEM_ORDER = json.loads(ORDER_PATH.read_text()) if ORDER_PATH.exists() else {}
 
 
 def webp_info(data: bytes) -> tuple[int, int, bool] | None:
@@ -50,7 +52,15 @@ def webp_info(data: bytes) -> tuple[int, int, bool] | None:
 
 def scan(folder: Path, id_base: str, problems: list[str], full_stem: bool = False) -> list[dict]:
     items = []
-    for img in sorted(folder.glob("*.webp")):
+    category_path = folder.relative_to(ROOT / 'images').as_posix()
+    ordered = ITEM_ORDER.get(category_path, [])
+    ranks = {name: i for i, name in enumerate(ordered)}
+    if len(ranks) != len(ordered):
+        problems.append(f'duplicate order entries: {category_path}')
+    for name in ordered:
+        if not (folder / name).is_file():
+            problems.append(f'missing ordered file: {category_path}/{name}')
+    for img in sorted(folder.glob("*.webp"), key=lambda p: (ranks.get(p.name, len(ranks)), p.name)):
         data = img.read_bytes()
         info = webp_info(data)
         rel = img.relative_to(ROOT).as_posix()
@@ -162,7 +172,13 @@ def main() -> int:
         if "categories" in sec
     }
     (CATALOG / "app_index.json").write_text(
-        json.dumps({"catalog_version": manifest["catalog_version"], "categories": titles, "files": index}) + "\n"
+        json.dumps({
+            "catalog_version": manifest["catalog_version"], "categories": titles, "files": index,
+            "item_order": {
+                f'assets/images/{category}/': [f'assets/images/{category}/{name}' for name in names]
+                for category, names in ITEM_ORDER.items()
+            },
+        }) + "\n"
     )
     print("wrote catalog/manifest.json + app_index.json +", len(files), "files")
     return 0

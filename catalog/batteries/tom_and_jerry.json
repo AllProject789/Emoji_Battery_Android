@@ -1,0 +1,158 @@
+{
+  "schema_version": 1,
+  "kind": "batteries",
+  "id": "tom_and_jerry",
+  "title": "Tom & Jerry",
+  "items": [
+    {
+      "id": "battery_tom_and_jerry_01",
+      "file": "b_01.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/tom_and_jerry/b_01.webp",
+      "width": 512,
+      "height": 512,
+      "animated": false,
+      "bytes": 27106,
+      "sha256": "9390643d5a33d2f32c3cb24e919e954ec9632bcf9c05182dab113315d52c69c1"
+    },
+    {
+      "id": "battery_tom_and_jerry_02",
+      "file": "b_02.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/tom_and_jerry/b_02.webp",
+      "width": 512,
+      "height": 512,
+      "animated": false,
+      "bytes": 2366,
+      "sha256": "c78499bd05990ab2ab40527157e4a254aa498c952a9eb66461173682e1aa1d32"
+    },
+    {
+      "id": "battery_tom_and_jerry_03",
+      "file": "b_03.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/tom_and_jerry/b_03.webp",
+      "width": 512,
+      "height": 512,
+      "animated": false,
+      "bytes": 12712,
+      "sha256": "e76a0dd9c0d0d98d0a9d057277ee38b6c0135e70a9010640062bf5abc8fe9bfa"
+    },
+    {
+      "id": "battery_tom_and_jerry_04",
+      "file": "b_04.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/tom_and_jerry/b_04.webp",
+      "width": 512,
+      "height": 512,
+      "animated": false,
+      "bytes": 2824,
+      "sha256": "fac1a6c312dde1fbc23624a7576709f9a5580c2b4cad06eba7fa37fabc1fc92a"
+    },
+    {
+      "id": "battery_tom_and_jerry_05",
+      "file": "b_05.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/tom_and_jerry/b_05.webp",
+      "width": 512,
+      "height": 512,
+      "animated": false,
+      "bytes": 3238,
+      "sha256": "ba6ffc0b2c6028a5faee1dc267c8f7572f4f5cdd1c2afd7f4e69208f6e9a5441"
+    },
+    {
+      "id": "battery_tom_and_jerry_06",
+      "file": "b_06.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/tom_and_jerry/b_06.webp",
+      "width": 512,
+      "height": 512,
+      "animated": false,
+      "bytes": 4416,
+      "sha256": "28b99267cd5068966d8215617b8a012d622ded31eb3b84c33e6efb679349fb44"
+    },
+    {
+      "id": "battery_tom_and_jerry_07",
+      "file": "b_07.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/tom_and_jerry/b_07.webp",
+      "width": 512,
+      "height": 512,
+      "animated": false,
+      "bytes": 3310,
+      "sha256": "954e89e187d3fdb51f02f3eebeb26ca019f20b22cde600129ebc6b6f1b47d638"
+    },
+    {
+      "id": "battery_tom_and_jerry_08",
+      "file": "b_08.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/tom_and_jerry/b_08.webp",
+      "width": 512,
+      "height": 512,
+      "animated": false,
+      "bytes": 3150,
+      "sha256": "c4d9ce366f609a1f04071fbce42dc84c3acea523cc1704642c609db7ea073c81"
+    },
+    {
+      "id": "battery_tom_and_jerry_09",
+      "file": "b_09.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/tom_and_jerry/b_09.webp",
+      "width": 512,
+      "height": 512,
+      "animated": false,
+      "bytes": 2352,
+      "sha256": "7a7a0f71f63eeabcbc57285d30b233b637cf0210871ce6d6f58ae180dabdee29"
+    },
+    {
+      "id": "battery_tom_and_jerry_10",
+      "file": "b_10.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/tom_and_jerry/b_10.webp",
+      "width": 512,
+      "height": 512,
+      "animated": false,
+      "bytes": 17418,
+      "sha256": "6a7dfdafd51d75de4f3de6d66b531e3dd580878d60cab228522d2dd3080d2d0a"
+    },
+    {
+      "id": "battery_tom_and_jerry_11",
+      "file": "b_11.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/tom_and_jerry/b_11.webp",
+      "width": 512,
+      "height": 512,
+      "animated": false,
+      "bytes": 2118,
+      "sha256": "e273365d3095badd4a3b4e24db5ef2f874946a92855bde2391e9c173b581eb8a"
+    },
+    {
+      "id": "battery_tom_and_jerry_12",
+      "file": "b_12.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/tom_and_jerry/b_12.webp",
+      "width": 512,
+      "height": 512,
+      "animated": false,
+      "bytes": 5338,
+      "sha256": "32a3337a14029692e9063340be5a90480305941a80bcefa3909d3bd8b4bdc383"
+    },
+    {
+      "id": "battery_tom_and_jerry_13",
+      "file": "b_13.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/tom_and_jerry/b_13.webp",
+      "width": 512,
+      "height": 512,
+      "animated": false,
+      "bytes": 12048,
+      "sha256": "7d402a34748745522cefbe50748c21e8938e68cb5b64baf0bd455932f6175ea9"
+    },
+    {
+      "id": "battery_tom_and_jerry_14",
+      "file": "b_14.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/tom_and_jerry/b_14.webp",
+      "width": 512,
+      "height": 512,
+      "animated": false,
+      "bytes": 2792,
+      "sha256": "c2d6dbd23eb96c5a7c1063f7e83cbd5956d61eb1844220f8a9d9f8038c6f3bb8"
+    },
+    {
+      "id": "battery_tom_and_jerry_15",
+      "file": "b_15.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/tom_and_jerry/b_15.webp",
+      "width": 512,
+      "height": 512,
+      "animated": false,
+      "bytes": 4814,
+      "sha256": "89c73e3c18b494395579986a4eb1bba5a05fcafc739fe005ffa637ed903d4fe2"
+    }
+  ]
+}

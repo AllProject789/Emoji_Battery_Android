@@ -1,0 +1,88 @@
+{
+  "schema_version": 1,
+  "kind": "stickers",
+  "id": "heart",
+  "title": "Heart",
+  "items": [
+    {
+      "id": "sticker_heart_01",
+      "file": "s_01.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/stickers/heart/s_01.webp",
+      "width": 256,
+      "height": 256,
+      "animated": true,
+      "bytes": 292462,
+      "sha256": "a965a3498c9a51adb1be3c69c4061035cde7af03b2db2fbff00f470c52ddf4db"
+    },
+    {
+      "id": "sticker_heart_02",
+      "file": "s_02.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/stickers/heart/s_02.webp",
+      "width": 160,
+      "height": 160,
+      "animated": true,
+      "bytes": 253118,
+      "sha256": "a1d8250f0fe74cf518c28903fcb0d8ba93e95bab64f8ca851ff8e5e112360108"
+    },
+    {
+      "id": "sticker_heart_03",
+      "file": "s_03.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/stickers/heart/s_03.webp",
+      "width": 256,
+      "height": 256,
+      "animated": true,
+      "bytes": 168480,
+      "sha256": "5732c6d5f4f4b4e81dc1d0f86ee7fad0ac1fc0b33a4d3ba983aa307af0c5897d"
+    },
+    {
+      "id": "sticker_heart_04",
+      "file": "s_04.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/stickers/heart/s_04.webp",
+      "width": 192,
+      "height": 192,
+      "animated": true,
+      "bytes": 297276,
+      "sha256": "0ecdf6a7da77c5770ff34c16c3ec3223620440e482499700523649bc80380acb"
+    },
+    {
+      "id": "sticker_heart_05",
+      "file": "s_05.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/stickers/heart/s_05.webp",
+      "width": 256,
+      "height": 256,
+      "animated": true,
+      "bytes": 301280,
+      "sha256": "c53ae28f96754886d0b11cd61702298543536854e77968fe2706a5ae4a7e3c5c"
+    },
+    {
+      "id": "sticker_heart_06",
+      "file": "s_06.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/stickers/heart/s_06.webp",
+      "width": 256,
+      "height": 256,
+      "animated": true,
+      "bytes": 299148,
+      "sha256": "fbebeae7f2ec09045008bce06ab1d760f0002155ecf32c592cce2f8b0da04de8"
+    },
+    {
+      "id": "sticker_heart_07",
+      "file": "s_07.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/stickers/heart/s_07.webp",
+      "width": 256,
+      "height": 256,
+      "animated": true,
+      "bytes": 14758,
+      "sha256": "54da77763c4dfe1b36bb7c8959f8d0056467315dd268fddf4d21df60e2f04c9c"
+    },
+    {
+      "id": "sticker_heart_08",
+      "file": "s_08.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/stickers/heart/s_08.webp",
+      "width": 160,
+      "height": 160,
+      "animated": true,
+      "bytes": 298972,
+      "sha256": "882dcb5a09d680061fd9beaeddfa4489dbcb2eab92f5c774aaec94baec08865f"
+    }
+  ]
+}

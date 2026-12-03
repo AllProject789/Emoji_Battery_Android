@@ -123,6 +123,106 @@
       "animated": false,
       "bytes": 13906,
       "sha256": "6daf7257f6d4c14ecd1092caa50184a06d1281c7ca0f7419b7fd59f1d60b9aa4"
+    },
+    {
+      "id": "battery_animal_13",
+      "file": "b_13.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/animal/b_13.webp",
+      "width": 512,
+      "height": 512,
+      "animated": false,
+      "bytes": 21062,
+      "sha256": "57c2ce944d0c7dedfb447d21b115483cd53d17ea781a0188027e1e7f95912703"
+    },
+    {
+      "id": "battery_animal_14",
+      "file": "b_14.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/animal/b_14.webp",
+      "width": 512,
+      "height": 512,
+      "animated": false,
+      "bytes": 22006,
+      "sha256": "2d04b8c3671a379a1defc2fbc0e5feaa922b60b17f8e89b6350d8c06ac67c52b"
+    },
+    {
+      "id": "battery_animal_15",
+      "file": "b_15.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/animal/b_15.webp",
+      "width": 512,
+      "height": 512,
+      "animated": false,
+      "bytes": 23772,
+      "sha256": "38a4c6d8056a0efbd9d6f3e82dcad566fe46b387eb5085ccece318e2f758d9d3"
+    },
+    {
+      "id": "battery_animal_16",
+      "file": "b_16.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/animal/b_16.webp",
+      "width": 512,
+      "height": 512,
+      "animated": false,
+      "bytes": 22754,
+      "sha256": "e2ebb975f8f4bfeb2efe2d9fb193e9c1b28c103bd97dcc63a479ad8df308ae0f"
+    },
+    {
+      "id": "battery_animal_17",
+      "file": "b_17.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/animal/b_17.webp",
+      "width": 512,
+      "height": 512,
+      "animated": false,
+      "bytes": 4066,
+      "sha256": "d5af7eac7cad061fa789451262fa9111756ff38b558ebe0f9e835f67715a5806"
+    },
+    {
+      "id": "battery_animal_18",
+      "file": "b_18.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/animal/b_18.webp",
+      "width": 512,
+      "height": 512,
+      "animated": false,
+      "bytes": 4318,
+      "sha256": "1cc9aae32fe38f8c8a5a599994889f987f1fb973d83e41366b9728ad4cc34c41"
+    },
+    {
+      "id": "battery_animal_19",
+      "file": "b_19.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/animal/b_19.webp",
+      "width": 512,
+      "height": 512,
+      "animated": false,
+      "bytes": 6852,
+      "sha256": "a4b0d524f8d29bf2f838ec681090634af114a1632a0469169b930323292f3312"
+    },
+    {
+      "id": "battery_animal_20",
+      "file": "b_20.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/animal/b_20.webp",
+      "width": 512,
+      "height": 512,
+      "animated": false,
+      "bytes": 5470,
+      "sha256": "01b9d2845703e9c2c142893315f750623895ffcd71ab38f66377eedd92ae06c7"
+    },
+    {
+      "id": "battery_animal_21",
+      "file": "b_21.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/animal/b_21.webp",
+      "width": 512,
+      "height": 512,
+      "animated": false,
+      "bytes": 5916,
+      "sha256": "e254bc037012c29f499df07b47f31c49beaa3dcf055b9b219ab16f611d6574d6"
+    },
+    {
+      "id": "battery_animal_22",
+      "file": "b_22.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/animal/b_22.webp",
+      "width": 512,
+      "height": 512,
+      "animated": false,
+      "bytes": 6828,
+      "sha256": "076705e7f2057f5806726eb830e0199c7bb7a5744c7bd21993b4e41b6e7b02f0"
     }
   ]
 }

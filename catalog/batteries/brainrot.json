@@ -1,0 +1,158 @@
+{
+  "schema_version": 1,
+  "kind": "batteries",
+  "id": "brainrot",
+  "title": "Brainrot",
+  "items": [
+    {
+      "id": "battery_brainrot_01",
+      "file": "b_01.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/brainrot/b_01.webp",
+      "width": 512,
+      "height": 512,
+      "animated": false,
+      "bytes": 12962,
+      "sha256": "1f52d9a5a39bc9f9f77dd99fe2133f9b134b738da62674decabc9241c3ce312a"
+    },
+    {
+      "id": "battery_brainrot_02",
+      "file": "b_02.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/brainrot/b_02.webp",
+      "width": 512,
+      "height": 512,
+      "animated": false,
+      "bytes": 10200,
+      "sha256": "cebd3b2b8ab29dd62cc28d7a07116949bee9229aea2f0766dd0ef90e54fdbf09"
+    },
+    {
+      "id": "battery_brainrot_03",
+      "file": "b_03.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/brainrot/b_03.webp",
+      "width": 512,
+      "height": 512,
+      "animated": false,
+      "bytes": 10652,
+      "sha256": "75baec00188b78a3fc70fb3fffeadd22122f9c6a2f550bf76e68337b8b337d6e"
+    },
+    {
+      "id": "battery_brainrot_04",
+      "file": "b_04.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/brainrot/b_04.webp",
+      "width": 512,
+      "height": 512,
+      "animated": false,
+      "bytes": 8772,
+      "sha256": "c1e826babd8091841f68bece4d40811597e95168452393b4b9ce7c731233e387"
+    },
+    {
+      "id": "battery_brainrot_05",
+      "file": "b_05.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/brainrot/b_05.webp",
+      "width": 512,
+      "height": 512,
+      "animated": false,
+      "bytes": 14286,
+      "sha256": "760990354616b42e4440d6675748e990d3f570c3d37bfa66fa112eb253297e0f"
+    },
+    {
+      "id": "battery_brainrot_06",
+      "file": "b_06.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/brainrot/b_06.webp",
+      "width": 512,
+      "height": 512,
+      "animated": false,
+      "bytes": 13920,
+      "sha256": "7f506c952aef472033eb0ce1892ad8057956262ed9bf13b1f96f42a6f2eb0893"
+    },
+    {
+      "id": "battery_brainrot_07",
+      "file": "b_07.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/brainrot/b_07.webp",
+      "width": 512,
+      "height": 512,
+      "animated": false,
+      "bytes": 16456,
+      "sha256": "8e976b22edfbd88c8247cc88af5a760e28ab602176db3345742da4994e8f1e48"
+    },
+    {
+      "id": "battery_brainrot_08",
+      "file": "b_08.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/brainrot/b_08.webp",
+      "width": 512,
+      "height": 512,
+      "animated": false,
+      "bytes": 15866,
+      "sha256": "306829cf7f418829dc25facfbcfa1912ec39fc565217977508cd917362ad92ec"
+    },
+    {
+      "id": "battery_brainrot_09",
+      "file": "b_09.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/brainrot/b_09.webp",
+      "width": 512,
+      "height": 512,
+      "animated": false,
+      "bytes": 22470,
+      "sha256": "3f0e46350ad668f9f7a60b81139d5173a02583a5ac2afed7c8f7ae5f6ee5e0e5"
+    },
+    {
+      "id": "battery_brainrot_10",
+      "file": "b_10.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/brainrot/b_10.webp",
+      "width": 512,
+      "height": 512,
+      "animated": false,
+      "bytes": 22218,
+      "sha256": "e5f5df02d75e733981a0f4ba0e971ff4f8520971930e80ac5564d6ab5e03e040"
+    },
+    {
+      "id": "battery_brainrot_11",
+      "file": "b_11.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/brainrot/b_11.webp",
+      "width": 512,
+      "height": 512,
+      "animated": false,
+      "bytes": 20068,
+      "sha256": "b3185af226c8a57e50b0c0dc67870167918eafd422ed6a0fb948a3740281949f"
+    },
+    {
+      "id": "battery_brainrot_12",
+      "file": "b_12.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/brainrot/b_12.webp",
+      "width": 512,
+      "height": 512,
+      "animated": false,
+      "bytes": 24310,
+      "sha256": "4863676696ba442096aa60381128ccdff3ba8d3b8e339494963114d273851ff5"
+    },
+    {
+      "id": "battery_brainrot_13",
+      "file": "b_13.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/brainrot/b_13.webp",
+      "width": 512,
+      "height": 512,
+      "animated": false,
+      "bytes": 15680,
+      "sha256": "80e8d47c30f811168ec20006960813789f133e3b9a1f182b46d3c99f89fa39bc"
+    },
+    {
+      "id": "battery_brainrot_14",
+      "file": "b_14.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/brainrot/b_14.webp",
+      "width": 512,
+      "height": 512,
+      "animated": false,
+      "bytes": 16870,
+      "sha256": "7503e053fcaa1ef3ce47e2cf580ff9c6dc4b71b8c0c19553820e8adb272be24b"
+    },
+    {
+      "id": "battery_brainrot_15",
+      "file": "b_15.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/brainrot/b_15.webp",
+      "width": 512,
+      "height": 512,
+      "animated": false,
+      "bytes": 16786,
+      "sha256": "11c6c14783ce8af63ed22f74d5cd20dfee7fa930128b0bf81ce971c728b877f4"
+    }
+  ]
+}

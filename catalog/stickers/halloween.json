@@ -1,0 +1,298 @@
+{
+  "schema_version": 1,
+  "kind": "stickers",
+  "id": "halloween",
+  "title": "Halloween",
+  "items": [
+    {
+      "id": "sticker_halloween_01",
+      "file": "s_01.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/stickers/halloween/s_01.webp",
+      "width": 125,
+      "height": 134,
+      "animated": true,
+      "bytes": 39356,
+      "sha256": "7fcdf4c52a41e2942c9a6d4c071ecb87fd5506424a600e6db6fd6fee2a7b54b4"
+    },
+    {
+      "id": "sticker_halloween_02",
+      "file": "s_02.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/stickers/halloween/s_02.webp",
+      "width": 125,
+      "height": 125,
+      "animated": true,
+      "bytes": 33480,
+      "sha256": "f17442a7d504cfc865c8aee979b0ae7247138e2bda63ed37cc4e2d4ebcf9eaa3"
+    },
+    {
+      "id": "sticker_halloween_03",
+      "file": "s_03.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/stickers/halloween/s_03.webp",
+      "width": 125,
+      "height": 125,
+      "animated": true,
+      "bytes": 90908,
+      "sha256": "89efa997906dc036c27d9e751bc6c375aca2076e8407696f68407cb95705d08b"
+    },
+    {
+      "id": "sticker_halloween_04",
+      "file": "s_04.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/stickers/halloween/s_04.webp",
+      "width": 125,
+      "height": 125,
+      "animated": true,
+      "bytes": 91220,
+      "sha256": "f52013d2aabfecc3ff4495687a5d445e55991b5c0310cf79b0da8129112852e5"
+    },
+    {
+      "id": "sticker_halloween_05",
+      "file": "s_05.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/stickers/halloween/s_05.webp",
+      "width": 125,
+      "height": 125,
+      "animated": true,
+      "bytes": 86050,
+      "sha256": "899efa97a42e9683be4d3db586d393ca1f385011b2de431b995691cc65a56346"
+    },
+    {
+      "id": "sticker_halloween_06",
+      "file": "s_06.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/stickers/halloween/s_06.webp",
+      "width": 125,
+      "height": 125,
+      "animated": true,
+      "bytes": 85830,
+      "sha256": "1c9b95c557e39904af85e53062f11a5307b889ee26c8712e59c1e49fc8c202ee"
+    },
+    {
+      "id": "sticker_halloween_07",
+      "file": "s_07.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/stickers/halloween/s_07.webp",
+      "width": 153,
+      "height": 102,
+      "animated": true,
+      "bytes": 60676,
+      "sha256": "2316c7cb25f9f7f479572b9c9813266e1600cf47da67a1eb29750768aa222c15"
+    },
+    {
+      "id": "sticker_halloween_08",
+      "file": "s_08.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/stickers/halloween/s_08.webp",
+      "width": 125,
+      "height": 125,
+      "animated": true,
+      "bytes": 93200,
+      "sha256": "b25effbb570ce53e3df32c951b28222b90833574fbd440f8181973314710085b"
+    },
+    {
+      "id": "sticker_halloween_09",
+      "file": "s_09.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/stickers/halloween/s_09.webp",
+      "width": 125,
+      "height": 125,
+      "animated": true,
+      "bytes": 75312,
+      "sha256": "44d5ace357e4d8f604d223126c9c7e3ce192e333bf565014c5be37c0dc0e90fc"
+    },
+    {
+      "id": "sticker_halloween_10",
+      "file": "s_10.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/stickers/halloween/s_10.webp",
+      "width": 125,
+      "height": 125,
+      "animated": true,
+      "bytes": 46948,
+      "sha256": "0081355409d8a7b8c8859f9a862bf93a36c3be6d8a05f1aae11f9c0e2cd26bfe"
+    },
+    {
+      "id": "sticker_halloween_11",
+      "file": "s_11.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/stickers/halloween/s_11.webp",
+      "width": 256,
+      "height": 256,
+      "animated": true,
+      "bytes": 75634,
+      "sha256": "ca810cc2b741ba35949ef4285541e5671277e0d47edf27968a5f2408967780fb"
+    },
+    {
+      "id": "sticker_halloween_12",
+      "file": "s_12.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/stickers/halloween/s_12.webp",
+      "width": 256,
+      "height": 256,
+      "animated": true,
+      "bytes": 150428,
+      "sha256": "312903a59dcc2411afce66adce725fc66047aa168662e260c9fa2e820d9d6f5a"
+    },
+    {
+      "id": "sticker_halloween_13",
+      "file": "s_13.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/stickers/halloween/s_13.webp",
+      "width": 256,
+      "height": 256,
+      "animated": true,
+      "bytes": 19512,
+      "sha256": "e4adfc39fa1d314dee2849ea7bb9565aac2b9a21bf972d079599d22307b8009e"
+    },
+    {
+      "id": "sticker_halloween_14",
+      "file": "s_14.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/stickers/halloween/s_14.webp",
+      "width": 256,
+      "height": 256,
+      "animated": true,
+      "bytes": 20226,
+      "sha256": "bd692a9c47ba1f5b1e6912a93ee966b39f8237941646fdb0992ef8393ee1355a"
+    },
+    {
+      "id": "sticker_halloween_15",
+      "file": "s_15.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/stickers/halloween/s_15.webp",
+      "width": 256,
+      "height": 256,
+      "animated": true,
+      "bytes": 150942,
+      "sha256": "23e5e70a214e807bc847b301716dab92e3db53794ba58c5522f77c834421cc96"
+    },
+    {
+      "id": "sticker_halloween_16",
+      "file": "s_16.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/stickers/halloween/s_16.webp",
+      "width": 256,
+      "height": 256,
+      "animated": true,
+      "bytes": 99656,
+      "sha256": "ba83c9a0fdf1779556c083d5f14c6248e365737c384a4b33478f938ad611211f"
+    },
+    {
+      "id": "sticker_halloween_17",
+      "file": "s_17.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/stickers/halloween/s_17.webp",
+      "width": 256,
+      "height": 256,
+      "animated": true,
+      "bytes": 18926,
+      "sha256": "c77c458794b960562bb76313f616e84d9b0170693475552be0cfa2c5cda94721"
+    },
+    {
+      "id": "sticker_halloween_18",
+      "file": "s_18.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/stickers/halloween/s_18.webp",
+      "width": 256,
+      "height": 256,
+      "animated": true,
+      "bytes": 181342,
+      "sha256": "4cd8cd6df907a99a6afe447ef342a7147131df25a15645d7aca91ae7d756247a"
+    },
+    {
+      "id": "sticker_halloween_19",
+      "file": "s_19.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/stickers/halloween/s_19.webp",
+      "width": 256,
+      "height": 256,
+      "animated": true,
+      "bytes": 109664,
+      "sha256": "12fc38ea2338034eedf4dccacda8d43ac3701edac6a625ec9a3cdfc3baaa5b43"
+    },
+    {
+      "id": "sticker_halloween_20",
+      "file": "s_20.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/stickers/halloween/s_20.webp",
+      "width": 256,
+      "height": 256,
+      "animated": true,
+      "bytes": 157140,
+      "sha256": "cebcb77148bb7db8c13c386f1cfbd19fa41995a235f975ea0d164d7f00e3b1e8"
+    },
+    {
+      "id": "sticker_halloween_21",
+      "file": "s_21.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/stickers/halloween/s_21.webp",
+      "width": 256,
+      "height": 256,
+      "animated": true,
+      "bytes": 39122,
+      "sha256": "e405428d10ea7b4880f481ea08cce1a353544e0d7654d85efc05d0eef55c24ff"
+    },
+    {
+      "id": "sticker_halloween_22",
+      "file": "s_22.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/stickers/halloween/s_22.webp",
+      "width": 256,
+      "height": 256,
+      "animated": true,
+      "bytes": 59316,
+      "sha256": "182a589031fd869b7ca7dae5cbd868403318d7dbec9c784720b0136d0f1e5fca"
+    },
+    {
+      "id": "sticker_halloween_23",
+      "file": "s_23.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/stickers/halloween/s_23.webp",
+      "width": 256,
+      "height": 256,
+      "animated": true,
+      "bytes": 70936,
+      "sha256": "60a7b7cf287fc0a62116068a0f4ad9a6a9165e4cdfccc67755392d13135544e5"
+    },
+    {
+      "id": "sticker_halloween_24",
+      "file": "s_24.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/stickers/halloween/s_24.webp",
+      "width": 256,
+      "height": 256,
+      "animated": true,
+      "bytes": 122144,
+      "sha256": "cc52332f54d2d5659f168b2b28f32d35fcc44d79ddc9c080b91e139a3e08d487"
+    },
+    {
+      "id": "sticker_halloween_25",
+      "file": "s_25.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/stickers/halloween/s_25.webp",
+      "width": 256,
+      "height": 256,
+      "animated": true,
+      "bytes": 176682,
+      "sha256": "a0a29e3ff53e44526a6a94917c02c423a3a393d28329e63579fced2cbad480ad"
+    },
+    {
+      "id": "sticker_halloween_26",
+      "file": "s_26.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/stickers/halloween/s_26.webp",
+      "width": 256,
+      "height": 256,
+      "animated": true,
+      "bytes": 17480,
+      "sha256": "32925f374a4c40533ace19a23f2d5902df9c1e73fc0e4d840e5e841291c6c1c7"
+    },
+    {
+      "id": "sticker_halloween_27",
+      "file": "s_27.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/stickers/halloween/s_27.webp",
+      "width": 256,
+      "height": 256,
+      "animated": true,
+      "bytes": 124476,
+      "sha256": "0c5a372eed3379547b0c33ad27e2c7d335d2898fa64ce39934f34f323ef209cc"
+    },
+    {
+      "id": "sticker_halloween_28",
+      "file": "s_28.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/stickers/halloween/s_28.webp",
+      "width": 256,
+      "height": 256,
+      "animated": true,
+      "bytes": 177780,
+      "sha256": "d08381f637ae9ac46bbf1f9b601ce8e0b064f348668f95d33457d08e45323bb2"
+    },
+    {
+      "id": "sticker_halloween_29",
+      "file": "s_29.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/stickers/halloween/s_29.webp",
+      "width": 256,
+      "height": 256,
+      "animated": true,
+      "bytes": 161696,
+      "sha256": "901b6e7a47085eba092e78cd361262f378912f3c879c6a4fd8533dc66d383108"
+    }
+  ]
+}

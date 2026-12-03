@@ -123,6 +123,176 @@
       "animated": false,
       "bytes": 15922,
       "sha256": "eedcbdf9bde2ab10f7659a14e92ea8501f1cd38d2b16e162e56c22319f9af948"
+    },
+    {
+      "id": "battery_halloween_13",
+      "file": "b_13.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/halloween/b_13.webp",
+      "width": 512,
+      "height": 512,
+      "animated": false,
+      "bytes": 5172,
+      "sha256": "7c00aad4b505169cdc5ad095f95190fad241834dbf70bb121adce01f5c5b3b6b"
+    },
+    {
+      "id": "battery_halloween_14",
+      "file": "b_14.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/halloween/b_14.webp",
+      "width": 512,
+      "height": 512,
+      "animated": false,
+      "bytes": 10978,
+      "sha256": "79ea30105834f0753911fe9dd4aa5f558784bda6222d1b5c71a1aeb6ee8dc6da"
+    },
+    {
+      "id": "battery_halloween_15",
+      "file": "b_15.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/halloween/b_15.webp",
+      "width": 512,
+      "height": 512,
+      "animated": false,
+      "bytes": 8622,
+      "sha256": "81d895d23aee399a75a79f5e607f118ca870ffb027bded538cdd59a5b59ef150"
+    },
+    {
+      "id": "battery_halloween_16",
+      "file": "b_16.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/halloween/b_16.webp",
+      "width": 512,
+      "height": 512,
+      "animated": false,
+      "bytes": 18204,
+      "sha256": "7b597dd5c9dc8fb1c373aa74b696745fb5193373fd4bb6277acec58cfc6aed6d"
+    },
+    {
+      "id": "battery_halloween_17",
+      "file": "b_17.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/halloween/b_17.webp",
+      "width": 512,
+      "height": 512,
+      "animated": false,
+      "bytes": 13350,
+      "sha256": "5d8eb4a135cbf5cc59969d44c22a7bc2a8808b2b53d1c96edcfbc663b1f11091"
+    },
+    {
+      "id": "battery_halloween_18",
+      "file": "b_18.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/halloween/b_18.webp",
+      "width": 512,
+      "height": 512,
+      "animated": false,
+      "bytes": 10956,
+      "sha256": "dfa97277f2a69bb42569d83e60542b6be2fa5cfe91fe6ab5a05da984b98628b9"
+    },
+    {
+      "id": "battery_halloween_19",
+      "file": "b_19.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/halloween/b_19.webp",
+      "width": 512,
+      "height": 512,
+      "animated": false,
+      "bytes": 14802,
+      "sha256": "7e53df1714a31dfc95dc5945363d8aaa3cb3cad4eefd9a6db6f8d671890a7d7e"
+    },
+    {
+      "id": "battery_halloween_20",
+      "file": "b_20.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/halloween/b_20.webp",
+      "width": 512,
+      "height": 512,
+      "animated": false,
+      "bytes": 19596,
+      "sha256": "23004066410676d78013f33834cf6cc80b3f888465575623cc9eacccc950dfa6"
+    },
+    {
+      "id": "battery_halloween_21",
+      "file": "b_21.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/halloween/b_21.webp",
+      "width": 512,
+      "height": 512,
+      "animated": false,
+      "bytes": 11740,
+      "sha256": "2bb2e26ac077be2618becffb3582d7387704dc5180519f137e7006d8e7800620"
+    },
+    {
+      "id": "battery_halloween_22",
+      "file": "b_22.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/halloween/b_22.webp",
+      "width": 512,
+      "height": 512,
+      "animated": false,
+      "bytes": 11190,
+      "sha256": "2a5a276ad0edf037b9f2f8d49f874b886b552ef2f96a8752520ee8f5a37bcc01"
+    },
+    {
+      "id": "battery_halloween_23",
+      "file": "b_23.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/halloween/b_23.webp",
+      "width": 512,
+      "height": 512,
+      "animated": false,
+      "bytes": 15882,
+      "sha256": "66ed09a9fcc9b41b2b281bf4c4f03f189978e0e0987a3855b5da2099456c8b4d"
+    },
+    {
+      "id": "battery_halloween_24",
+      "file": "b_24.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/halloween/b_24.webp",
+      "width": 512,
+      "height": 512,
+      "animated": false,
+      "bytes": 14800,
+      "sha256": "6c2664086a07c21e308c0f260ed2283720bbcb4979cf9c7d019962a8d15fdaac"
+    },
+    {
+      "id": "battery_halloween_25",
+      "file": "b_25.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/halloween/b_25.webp",
+      "width": 512,
+      "height": 512,
+      "animated": false,
+      "bytes": 14820,
+      "sha256": "f32fc6b270adc86df764c2f732826b394c10c3c23c979a3ea520b4c2028dc826"
+    },
+    {
+      "id": "battery_halloween_26",
+      "file": "b_26.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/halloween/b_26.webp",
+      "width": 512,
+      "height": 512,
+      "animated": false,
+      "bytes": 14444,
+      "sha256": "4cfde0156f8ef5b0b7207e921c7b7a45be037b6474afef42584b6cf984e19993"
+    },
+    {
+      "id": "battery_halloween_27",
+      "file": "b_27.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/halloween/b_27.webp",
+      "width": 512,
+      "height": 512,
+      "animated": false,
+      "bytes": 20720,
+      "sha256": "bfe96600adc4f2d47f126c507104f9ab3d97f80c7b91843112107b839a78cba7"
+    },
+    {
+      "id": "battery_halloween_28",
+      "file": "b_28.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/halloween/b_28.webp",
+      "width": 512,
+      "height": 512,
+      "animated": false,
+      "bytes": 10052,
+      "sha256": "b29b4b6ffc88aefcc0b5536da5d0cc2e4d54ab8db1c670db71727efc50538c51"
+    },
+    {
+      "id": "battery_halloween_29",
+      "file": "b_29.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/halloween/b_29.webp",
+      "width": 512,
+      "height": 512,
+      "animated": false,
+      "bytes": 10872,
+      "sha256": "072da0b39b9f1538d707adc101c0debfeee303ab807513c430001b12ae9047b7"
     }
   ]
 }

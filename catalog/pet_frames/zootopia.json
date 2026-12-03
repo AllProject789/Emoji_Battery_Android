@@ -1,0 +1,3608 @@
+{
+  "schema_version": 1,
+  "kind": "pet_frames",
+  "id": "zootopia",
+  "title": "Zootopia",
+  "items": [
+    {
+      "id": "frame_zootopia_ref_1748_1",
+      "file": "ref_1748_1.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1748_1.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 7846,
+      "sha256": "48232eda28d24e61e53047eb43a07d6a77cdd5ca01f00e4bcaa0793253616b3d"
+    },
+    {
+      "id": "frame_zootopia_ref_1748_10",
+      "file": "ref_1748_10.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1748_10.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 7756,
+      "sha256": "133a8a7b6f0163782bf15bccdc79d7e7e02e14e9f2faff57e6675c1676d11113"
+    },
+    {
+      "id": "frame_zootopia_ref_1748_11",
+      "file": "ref_1748_11.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1748_11.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 7522,
+      "sha256": "143d0365adc5e39ca83b81993cdf710c7f8d8c4e4fd630ef2867763b598aa617"
+    },
+    {
+      "id": "frame_zootopia_ref_1748_12",
+      "file": "ref_1748_12.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1748_12.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 7214,
+      "sha256": "dd9a8adcadee6b516a174df42bd8bbaa7350701d501fddfb35f9fac83188fd91"
+    },
+    {
+      "id": "frame_zootopia_ref_1748_13",
+      "file": "ref_1748_13.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1748_13.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 7448,
+      "sha256": "f9ad2dede2cb662ac0c449eb658b00059c014712aa1d5f844d805f496538f521"
+    },
+    {
+      "id": "frame_zootopia_ref_1748_14",
+      "file": "ref_1748_14.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1748_14.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 7208,
+      "sha256": "b8b90e46857605fc5901faa6009701dc752a27800153190a9afc303584b3a227"
+    },
+    {
+      "id": "frame_zootopia_ref_1748_18",
+      "file": "ref_1748_18.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1748_18.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6438,
+      "sha256": "88ab74447160909a4fd4125ce9c67b702bfdc682ae083c3dc0cec1f7bc64d880"
+    },
+    {
+      "id": "frame_zootopia_ref_1748_19",
+      "file": "ref_1748_19.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1748_19.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 8874,
+      "sha256": "ea06aa717411a01168621bf6807fd88dc2c8f76a8722bdb81676ff436a62ee91"
+    },
+    {
+      "id": "frame_zootopia_ref_1748_2",
+      "file": "ref_1748_2.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1748_2.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 8696,
+      "sha256": "699ae69a26d801ba19363b6ddac62140f7fac8298f279fde7b13db77a4af3968"
+    },
+    {
+      "id": "frame_zootopia_ref_1748_3",
+      "file": "ref_1748_3.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1748_3.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 7360,
+      "sha256": "45d1828a15c1113fffa111589861c320a05381ab01130505b4144f1aa7d86e8c"
+    },
+    {
+      "id": "frame_zootopia_ref_1748_38",
+      "file": "ref_1748_38.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1748_38.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 8266,
+      "sha256": "bdd00f299e6d30fbe0b7620c386ac8524e1c184ea6b61f6dea389eddf6448b11"
+    },
+    {
+      "id": "frame_zootopia_ref_1748_39",
+      "file": "ref_1748_39.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1748_39.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 7954,
+      "sha256": "f702c580aad4bbec78a9d247517ca5c4b72e2a622ca3dd05dc2191da9cec472d"
+    },
+    {
+      "id": "frame_zootopia_ref_1748_4",
+      "file": "ref_1748_4.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1748_4.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 7986,
+      "sha256": "73254078272b2a89b6c573427ca28b8ce55069a47ad2da29044445968d231ccf"
+    },
+    {
+      "id": "frame_zootopia_ref_1748_40",
+      "file": "ref_1748_40.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1748_40.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 8052,
+      "sha256": "73761a375d1db48bb6ac3dccdf16efaa94025e388c36a9cf44b7dc5eff99dd0f"
+    },
+    {
+      "id": "frame_zootopia_ref_1748_41",
+      "file": "ref_1748_41.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1748_41.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 8808,
+      "sha256": "9c1d2f9583258bb7e9c483c6405ff2c40597abfabb1be729a29c07283e3909a7"
+    },
+    {
+      "id": "frame_zootopia_ref_1748_42",
+      "file": "ref_1748_42.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1748_42.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 7916,
+      "sha256": "5f8c0c93db56106f96141cbe2bb7445e6d08272d95a856f1107e71d56a3a3779"
+    },
+    {
+      "id": "frame_zootopia_ref_1748_43",
+      "file": "ref_1748_43.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1748_43.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 8564,
+      "sha256": "d92afff6023bdb92fbc5a710204a4ded30e9eae97e71464a25050d20f24fd260"
+    },
+    {
+      "id": "frame_zootopia_ref_1748_44",
+      "file": "ref_1748_44.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1748_44.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6788,
+      "sha256": "fc833851b6d8a5dd021f0a356e7518bdecdb4d5c456c130cb5c4d11aadf8f278"
+    },
+    {
+      "id": "frame_zootopia_ref_1748_45",
+      "file": "ref_1748_45.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1748_45.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 8394,
+      "sha256": "35018008be1bb56d9981d6ed7ce620d025ac6540e9bcf7f11a9843a64a6cb6fc"
+    },
+    {
+      "id": "frame_zootopia_ref_1748_46",
+      "file": "ref_1748_46.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1748_46.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 8386,
+      "sha256": "6ec46233ec43e33cf0e5247e12d5634579f8354fbccaf3326a7c94bbf89ba9f2"
+    },
+    {
+      "id": "frame_zootopia_ref_1748_5",
+      "file": "ref_1748_5.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1748_5.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 7800,
+      "sha256": "db49fabe14b1a075408cddb9e665b71056f9e45f4f90536ca8f4b3fa7c861701"
+    },
+    {
+      "id": "frame_zootopia_ref_1748_6",
+      "file": "ref_1748_6.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1748_6.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 7668,
+      "sha256": "de8b8c7ee74910e8794d36183afcd72094ad87a1a5c1b37491135b9492dc7bec"
+    },
+    {
+      "id": "frame_zootopia_ref_1748_7",
+      "file": "ref_1748_7.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1748_7.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 7688,
+      "sha256": "ab4d63b24eca380103885a4466133bbe23ebd4e0615ca52d1166946b559613b9"
+    },
+    {
+      "id": "frame_zootopia_ref_1748_8",
+      "file": "ref_1748_8.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1748_8.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 7778,
+      "sha256": "57737f017cadf3b14e39fe0e210c02e116875145b1391256109ea08532aa48a6"
+    },
+    {
+      "id": "frame_zootopia_ref_1749_1",
+      "file": "ref_1749_1.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1749_1.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 7434,
+      "sha256": "ff47523223572ab441e89b4d732eeaa1538e09d9568cbfdf4f2addd1abe67501"
+    },
+    {
+      "id": "frame_zootopia_ref_1749_10",
+      "file": "ref_1749_10.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1749_10.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 7282,
+      "sha256": "a860cb964dbf966af9b94d86c95686bea2be03c86cc45dd45330f8d6aa454fed"
+    },
+    {
+      "id": "frame_zootopia_ref_1749_11",
+      "file": "ref_1749_11.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1749_11.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5128,
+      "sha256": "0a1b0d8429c16659e23c2d654d20e89b9dd1cb63bb5a7783d253477d36557450"
+    },
+    {
+      "id": "frame_zootopia_ref_1749_12",
+      "file": "ref_1749_12.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1749_12.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5568,
+      "sha256": "3805bf7d8492b3a4b316e4a506e1a854a5ec65c50b57ba42f1ae9d0083644925"
+    },
+    {
+      "id": "frame_zootopia_ref_1749_13",
+      "file": "ref_1749_13.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1749_13.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5616,
+      "sha256": "8573705397aca178ed32f8565a777c7dcd00aec395f11e57c6e6b872b24a6ab2"
+    },
+    {
+      "id": "frame_zootopia_ref_1749_14",
+      "file": "ref_1749_14.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1749_14.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6684,
+      "sha256": "783b50f5e9cb5d478869ee0eda61f48a82ec02c71bfab8a047d773130ab7206a"
+    },
+    {
+      "id": "frame_zootopia_ref_1749_18",
+      "file": "ref_1749_18.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1749_18.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5902,
+      "sha256": "4613d01a8958876673acaa13374f01c65c6ade568a701620a2443592a85027fb"
+    },
+    {
+      "id": "frame_zootopia_ref_1749_19",
+      "file": "ref_1749_19.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1749_19.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6660,
+      "sha256": "8747a7a93526adcb6d566febd85890204a14584dd9fd3e6a2da742ef5c3d80c2"
+    },
+    {
+      "id": "frame_zootopia_ref_1749_2",
+      "file": "ref_1749_2.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1749_2.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 7836,
+      "sha256": "626c023602301acbbc7ddc8c91af37f39cb56725aa1e53611bfc6fdc9c5d8b24"
+    },
+    {
+      "id": "frame_zootopia_ref_1749_3",
+      "file": "ref_1749_3.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1749_3.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6864,
+      "sha256": "3ae858ff9fbf7a4268545409d66697bfc23aff4a1164dfa6c94bb9d2d399eee5"
+    },
+    {
+      "id": "frame_zootopia_ref_1749_38",
+      "file": "ref_1749_38.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1749_38.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6678,
+      "sha256": "74c9da615873c4b62f253d93379ed4934fe96abf51769b33eae6600a18c8f0cd"
+    },
+    {
+      "id": "frame_zootopia_ref_1749_39",
+      "file": "ref_1749_39.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1749_39.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 7194,
+      "sha256": "1b714ec1015fa92e314c950f3bacbd8709b029afa9d2f6f6d8c3041d50fdb52b"
+    },
+    {
+      "id": "frame_zootopia_ref_1749_4",
+      "file": "ref_1749_4.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1749_4.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 7930,
+      "sha256": "e8c5419a8dbccb517c4facde623b5f515a126d2f1ece10fadeee06f893c281dd"
+    },
+    {
+      "id": "frame_zootopia_ref_1749_40",
+      "file": "ref_1749_40.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1749_40.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6504,
+      "sha256": "c36c87cc8dfc95db814423e2055e79ff495653c950a5901097543464a4486db0"
+    },
+    {
+      "id": "frame_zootopia_ref_1749_41",
+      "file": "ref_1749_41.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1749_41.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 7222,
+      "sha256": "d15716e9f99f3e126f9c55b9559c0622021a14ff3a669204089a525e83b3d0b6"
+    },
+    {
+      "id": "frame_zootopia_ref_1749_42",
+      "file": "ref_1749_42.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1749_42.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6756,
+      "sha256": "ee54fe1772119dbb242a40a4f7a5963479c85c72161d844308068f33d9274f38"
+    },
+    {
+      "id": "frame_zootopia_ref_1749_43",
+      "file": "ref_1749_43.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1749_43.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6406,
+      "sha256": "1edee6fbe7a9d899e67b9acf4d76c668fc796c39f81064adf0e65d108b925a30"
+    },
+    {
+      "id": "frame_zootopia_ref_1749_44",
+      "file": "ref_1749_44.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1749_44.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5724,
+      "sha256": "fc6686d3bc1c9995de3cfacdbc1a48ed7773b6c194b33374a0296b4497d8a260"
+    },
+    {
+      "id": "frame_zootopia_ref_1749_45",
+      "file": "ref_1749_45.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1749_45.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5718,
+      "sha256": "6b0a879e432b1d0d281f84b943243a264d460210dd9cb92e33ab6c25e13af7c1"
+    },
+    {
+      "id": "frame_zootopia_ref_1749_46",
+      "file": "ref_1749_46.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1749_46.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 7136,
+      "sha256": "dea24bc0b837077fd86c5a187ee2726c926d6938906b33e1d82b5052b1e7bf31"
+    },
+    {
+      "id": "frame_zootopia_ref_1749_5",
+      "file": "ref_1749_5.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1749_5.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 7742,
+      "sha256": "4046c0fe7de4f7e29daaef8cdcadab94d47389f2e291fbeb2cf5e803955fd53c"
+    },
+    {
+      "id": "frame_zootopia_ref_1749_6",
+      "file": "ref_1749_6.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1749_6.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 7580,
+      "sha256": "00509a407ff7d9a456672e83a3983e47682d76039729d6e13cef8938ce68a9ed"
+    },
+    {
+      "id": "frame_zootopia_ref_1749_7",
+      "file": "ref_1749_7.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1749_7.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 7550,
+      "sha256": "c5fc85850bd032d648e06e14d8abe4df30af2806efd5e15e51c924875ff4b270"
+    },
+    {
+      "id": "frame_zootopia_ref_1749_8",
+      "file": "ref_1749_8.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1749_8.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 7426,
+      "sha256": "262d280b18342e5d0217d7c70095eec9ff9a6deb68c2763d46acff85ab044966"
+    },
+    {
+      "id": "frame_zootopia_ref_1750_1",
+      "file": "ref_1750_1.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1750_1.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6118,
+      "sha256": "8dab8a3aa8f7859d4dbe8dba3f93b74468d480b830bd4001ee0b7b644d5c591e"
+    },
+    {
+      "id": "frame_zootopia_ref_1750_10",
+      "file": "ref_1750_10.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1750_10.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6040,
+      "sha256": "98359a920cef61bc388fa1e7bca4511ac8c0da8ed2924f0e1aabb97023cb8cb0"
+    },
+    {
+      "id": "frame_zootopia_ref_1750_11",
+      "file": "ref_1750_11.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1750_11.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5212,
+      "sha256": "56ab49b8e8dbb12bf936a0ef956d4f9748742b6372e839e5fb6e22dc475d1ee9"
+    },
+    {
+      "id": "frame_zootopia_ref_1750_12",
+      "file": "ref_1750_12.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1750_12.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6188,
+      "sha256": "76a2bbe5d3cd496865a37f2c75a3022bccd28b95771924c66b5858751c7d2de0"
+    },
+    {
+      "id": "frame_zootopia_ref_1750_13",
+      "file": "ref_1750_13.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1750_13.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5860,
+      "sha256": "c3be547b79cb28b83099bdbb54c5f3a778830956efa550631465e3af1e87a7ba"
+    },
+    {
+      "id": "frame_zootopia_ref_1750_14",
+      "file": "ref_1750_14.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1750_14.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6250,
+      "sha256": "7b7484ed44d9ef87b300bb1b98b66412592eb9e2d87f7ee264f570fc6f51d542"
+    },
+    {
+      "id": "frame_zootopia_ref_1750_18",
+      "file": "ref_1750_18.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1750_18.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5544,
+      "sha256": "b3c35d63d8faa05a4dfaa1a25895220d5cbc4125a9c7e2d01e159dee69ffc90e"
+    },
+    {
+      "id": "frame_zootopia_ref_1750_19",
+      "file": "ref_1750_19.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1750_19.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6372,
+      "sha256": "275bd86f3972beb18562ce558705454e6ff2fc9708709a74944d2c4c5b1537bc"
+    },
+    {
+      "id": "frame_zootopia_ref_1750_2",
+      "file": "ref_1750_2.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1750_2.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6370,
+      "sha256": "53693a1c9fa656e08dc56014bd94755c6f999c91403950f825819e62f8af3afb"
+    },
+    {
+      "id": "frame_zootopia_ref_1750_3",
+      "file": "ref_1750_3.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1750_3.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5764,
+      "sha256": "e70dc51ae1ee19e8bedf9fd33fa58e6d9c4f7a2b25803e063f037ae9db28d31c"
+    },
+    {
+      "id": "frame_zootopia_ref_1750_38",
+      "file": "ref_1750_38.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1750_38.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6682,
+      "sha256": "dbd5af95c6c1abe7b20943706cb109f7668337a4d182f1f2eaa9b43b740e1089"
+    },
+    {
+      "id": "frame_zootopia_ref_1750_39",
+      "file": "ref_1750_39.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1750_39.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6708,
+      "sha256": "005fc3c8057a36e09c866f215c0a1f3a874d683d5367ba4d7647a8acb1dac8ff"
+    },
+    {
+      "id": "frame_zootopia_ref_1750_4",
+      "file": "ref_1750_4.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1750_4.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 8018,
+      "sha256": "918e8ba2f80f6da5af9be726e0ee344048378b94eaf49b2643303e4c02fd4b47"
+    },
+    {
+      "id": "frame_zootopia_ref_1750_40",
+      "file": "ref_1750_40.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1750_40.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6412,
+      "sha256": "886b6d96ab5053087207ddbf756e92c58a8b22c8018b0d73110549c75d7b1bfa"
+    },
+    {
+      "id": "frame_zootopia_ref_1750_41",
+      "file": "ref_1750_41.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1750_41.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6640,
+      "sha256": "9026d7c0ada5be2f7007491822cd7801be01e60a230fc3825d916b9afe6b4ef7"
+    },
+    {
+      "id": "frame_zootopia_ref_1750_42",
+      "file": "ref_1750_42.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1750_42.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6618,
+      "sha256": "66dce91626bff01bc61ed9fa12f74afd174f44ef341b15f3c4c6d1dfe9f354c2"
+    },
+    {
+      "id": "frame_zootopia_ref_1750_43",
+      "file": "ref_1750_43.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1750_43.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 7386,
+      "sha256": "d4b87a84d3a13387b0e2ad2d19e6761d0705f56d07de81ec2945018fe0242b5a"
+    },
+    {
+      "id": "frame_zootopia_ref_1750_44",
+      "file": "ref_1750_44.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1750_44.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 8422,
+      "sha256": "3ba8af6d45afac3250a61a6353e6ff118d570cd26982da6357963e8b07f998ce"
+    },
+    {
+      "id": "frame_zootopia_ref_1750_45",
+      "file": "ref_1750_45.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1750_45.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5644,
+      "sha256": "d6a952604b11b388c0579c28f609d3d8253942e8a0794582459ab7e8fb975903"
+    },
+    {
+      "id": "frame_zootopia_ref_1750_46",
+      "file": "ref_1750_46.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1750_46.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6888,
+      "sha256": "cc461e6e0cc711fe40126351b2ad7e72ce6c3800308564c594d7bd907c5245b2"
+    },
+    {
+      "id": "frame_zootopia_ref_1750_5",
+      "file": "ref_1750_5.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1750_5.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6880,
+      "sha256": "e8c8edae40a376bbc2923afbea66b9c585ba3b485cf6304b2c1dd473c09dabfe"
+    },
+    {
+      "id": "frame_zootopia_ref_1750_6",
+      "file": "ref_1750_6.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1750_6.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6938,
+      "sha256": "23062480c52d6764abba32a23e33dc21147308bd63f8c45ec4844ab59147791a"
+    },
+    {
+      "id": "frame_zootopia_ref_1750_7",
+      "file": "ref_1750_7.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1750_7.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6820,
+      "sha256": "7a9ccf0c81f0a6dca0e0738cd2e427056a748005ee0776f4485acd706a24d040"
+    },
+    {
+      "id": "frame_zootopia_ref_1750_8",
+      "file": "ref_1750_8.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1750_8.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6858,
+      "sha256": "c37d9e89c608da59d1d089da1094c29c715cf3fe5b0c985e86da9f523c1bdf27"
+    },
+    {
+      "id": "frame_zootopia_ref_1751_1",
+      "file": "ref_1751_1.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1751_1.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6878,
+      "sha256": "abbb8ccf3d760cc081fb0c199711119d83b195281c34291b9eb02199202e0f9f"
+    },
+    {
+      "id": "frame_zootopia_ref_1751_10",
+      "file": "ref_1751_10.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1751_10.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6350,
+      "sha256": "165d2738e60d753966a98f542a68a7187bc12937e7569e7bf1bf7a6e07a630b8"
+    },
+    {
+      "id": "frame_zootopia_ref_1751_11",
+      "file": "ref_1751_11.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1751_11.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5514,
+      "sha256": "db3d8f65b3c16fb94a351691653b42d22b961db0cc6028c88315c947b6d1b54f"
+    },
+    {
+      "id": "frame_zootopia_ref_1751_12",
+      "file": "ref_1751_12.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1751_12.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6822,
+      "sha256": "7f0fa4f67855759558eb6b695158940829ec82beffae28226ec5aa4f27a42f77"
+    },
+    {
+      "id": "frame_zootopia_ref_1751_13",
+      "file": "ref_1751_13.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1751_13.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6556,
+      "sha256": "e7cf14227a6e9840146fc9e0b516ff477d287bc54e4e1f15b28dbf89cf6c27e6"
+    },
+    {
+      "id": "frame_zootopia_ref_1751_14",
+      "file": "ref_1751_14.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1751_14.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6688,
+      "sha256": "81c559b8c46c2f9c124bfb06a4a6ae31c825509a5aef62ff9cb487187d34b421"
+    },
+    {
+      "id": "frame_zootopia_ref_1751_18",
+      "file": "ref_1751_18.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1751_18.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5628,
+      "sha256": "366e4376e02f921b39ad444f4c47af1f68efaed633700cdfde6787698bbcffde"
+    },
+    {
+      "id": "frame_zootopia_ref_1751_19",
+      "file": "ref_1751_19.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1751_19.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 7432,
+      "sha256": "b02daddddf33d28383823df390b4c5447b687ce4773922bef0608282950db82e"
+    },
+    {
+      "id": "frame_zootopia_ref_1751_2",
+      "file": "ref_1751_2.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1751_2.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 7268,
+      "sha256": "af0289e228b0fa5ceeac8a6c8ddd52e1b43bbcec3fb4f7c507266f12d4bc306a"
+    },
+    {
+      "id": "frame_zootopia_ref_1751_3",
+      "file": "ref_1751_3.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1751_3.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5784,
+      "sha256": "fa85fb960973f9976a879c0a9449e0ba874e7c262658e33d2b16f835d8313022"
+    },
+    {
+      "id": "frame_zootopia_ref_1751_38",
+      "file": "ref_1751_38.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1751_38.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6736,
+      "sha256": "d035dabdbb017543adbaec7d6f3bedb3348dc4d9c21884d67296bbbe608d8eeb"
+    },
+    {
+      "id": "frame_zootopia_ref_1751_39",
+      "file": "ref_1751_39.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1751_39.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 7836,
+      "sha256": "e21b8bd83a125d22c13ad03c702ba38e6bb0aa86f64e9f1e1d200160f0a9f617"
+    },
+    {
+      "id": "frame_zootopia_ref_1751_4",
+      "file": "ref_1751_4.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1751_4.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 7508,
+      "sha256": "2e8c5904f9e3e8b977c5d7aaae9ffe63d82a7d9c856a2492a578de4e15484e7e"
+    },
+    {
+      "id": "frame_zootopia_ref_1751_40",
+      "file": "ref_1751_40.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1751_40.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5922,
+      "sha256": "cae5c846f93ba51dc37848c0b2038677e888e142f12ba7815954e46b6263668c"
+    },
+    {
+      "id": "frame_zootopia_ref_1751_41",
+      "file": "ref_1751_41.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1751_41.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 7508,
+      "sha256": "0862409cefdfafb460a71ceb1bd44c90258aa71624cd6177ac740b9bb00ad223"
+    },
+    {
+      "id": "frame_zootopia_ref_1751_42",
+      "file": "ref_1751_42.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1751_42.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6518,
+      "sha256": "e085fe23c845bec9269a9f520ed2a758cf86312a671209f6f22e158f82668806"
+    },
+    {
+      "id": "frame_zootopia_ref_1751_43",
+      "file": "ref_1751_43.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1751_43.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6122,
+      "sha256": "84080f43b21fc6ad6e3b8207cc3b07402f032979d4bd72c43d43bfe40cb83e15"
+    },
+    {
+      "id": "frame_zootopia_ref_1751_44",
+      "file": "ref_1751_44.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1751_44.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6604,
+      "sha256": "32cadfa62074966bdaa869cc34b3e64d199cb880cc825ab553ba589d551ce01e"
+    },
+    {
+      "id": "frame_zootopia_ref_1751_45",
+      "file": "ref_1751_45.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1751_45.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6822,
+      "sha256": "2c0a8c4cca3fa38370b4968bf0c5c833419b5403e21432178aa8d9ee226921aa"
+    },
+    {
+      "id": "frame_zootopia_ref_1751_46",
+      "file": "ref_1751_46.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1751_46.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6544,
+      "sha256": "b76b7b9c2f37a07735113b566ebf7784f155f52399d49ad4c065ace16581dbc7"
+    },
+    {
+      "id": "frame_zootopia_ref_1751_5",
+      "file": "ref_1751_5.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1751_5.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6846,
+      "sha256": "f582d95b989738ee95a7bc3490464e3c94abf5e71697c68d508d40de901a8c4f"
+    },
+    {
+      "id": "frame_zootopia_ref_1751_6",
+      "file": "ref_1751_6.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1751_6.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6932,
+      "sha256": "5d3618d25559935df49bf161dced7a37a37ac5e350da7eed6ebe75399b4ce30c"
+    },
+    {
+      "id": "frame_zootopia_ref_1751_7",
+      "file": "ref_1751_7.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1751_7.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 7060,
+      "sha256": "6e1ee6a7645ed14cfb41e38b4d4c904f3721733d7e19fdfe64ee781047a2efe9"
+    },
+    {
+      "id": "frame_zootopia_ref_1751_8",
+      "file": "ref_1751_8.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1751_8.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6904,
+      "sha256": "c07ef64756dbabb9c5a9ef95d8948da778efaa06e8f850029abab78e08587a28"
+    },
+    {
+      "id": "frame_zootopia_ref_1752_1",
+      "file": "ref_1752_1.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1752_1.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5894,
+      "sha256": "45f671f8a9a60b94d17b81a772c0f357d1d489ba8e7a90b8f62f7fc49c6e10cb"
+    },
+    {
+      "id": "frame_zootopia_ref_1752_10",
+      "file": "ref_1752_10.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1752_10.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5580,
+      "sha256": "1af91c2fa0910ea32003b485411319cc72e96e949a2638cf3e5f56469f825548"
+    },
+    {
+      "id": "frame_zootopia_ref_1752_11",
+      "file": "ref_1752_11.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1752_11.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5810,
+      "sha256": "59ad411b05b0b3efd878fcbc438bfd1c3e3cb1c7ab821efeebab96264abe82c3"
+    },
+    {
+      "id": "frame_zootopia_ref_1752_12",
+      "file": "ref_1752_12.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1752_12.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5336,
+      "sha256": "fdb683ee88b9391d55bfa59f4096b719ed377eae9a6f09baffe3ecba8c737043"
+    },
+    {
+      "id": "frame_zootopia_ref_1752_13",
+      "file": "ref_1752_13.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1752_13.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4990,
+      "sha256": "adcf5a21c6f6aa167b2479ea655a7d4d64096d98f7f0961cf90a80daa00dddb9"
+    },
+    {
+      "id": "frame_zootopia_ref_1752_14",
+      "file": "ref_1752_14.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1752_14.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5384,
+      "sha256": "028f5067ac6636da0954bfd9b4164d9ccb67c8e417df5471ddc8e2f88022105c"
+    },
+    {
+      "id": "frame_zootopia_ref_1752_18",
+      "file": "ref_1752_18.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1752_18.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5478,
+      "sha256": "e8b7c653c3f2ac6d1718a27e656a37dcab767039b25645141501a1e4f8f048dc"
+    },
+    {
+      "id": "frame_zootopia_ref_1752_19",
+      "file": "ref_1752_19.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1752_19.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5810,
+      "sha256": "e44ca44c9b933bb64ac851fee7f5ffeb475e5b339f6caacbafa9ec23c460e560"
+    },
+    {
+      "id": "frame_zootopia_ref_1752_2",
+      "file": "ref_1752_2.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1752_2.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6488,
+      "sha256": "ecea7278811d3af49c611aa606ce20b95ad310f818a3ac8494bbbd1bb1d7df2a"
+    },
+    {
+      "id": "frame_zootopia_ref_1752_3",
+      "file": "ref_1752_3.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1752_3.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5614,
+      "sha256": "018acde4d36745667d9f322aa87592c31cd50259fb752e573dfb4fa571c00c5c"
+    },
+    {
+      "id": "frame_zootopia_ref_1752_38",
+      "file": "ref_1752_38.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1752_38.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6436,
+      "sha256": "7156d67c1e6449dd781d741f4da41636773eb96f1af102b82dbc9323f0c72b5a"
+    },
+    {
+      "id": "frame_zootopia_ref_1752_39",
+      "file": "ref_1752_39.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1752_39.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5744,
+      "sha256": "f8f497b45ff2f4202944867840cc08d99eb66eba000c1792c418aa6807bfd2a2"
+    },
+    {
+      "id": "frame_zootopia_ref_1752_4",
+      "file": "ref_1752_4.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1752_4.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5446,
+      "sha256": "ede0fcd463ad0c0fd8c551b478e64ffa5a97cf6742e3a735b7db96eab3e55370"
+    },
+    {
+      "id": "frame_zootopia_ref_1752_40",
+      "file": "ref_1752_40.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1752_40.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5224,
+      "sha256": "18a78a31ee580baa6eddeb6ff3603ba481c7799702c757d505077319526304f7"
+    },
+    {
+      "id": "frame_zootopia_ref_1752_41",
+      "file": "ref_1752_41.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1752_41.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6254,
+      "sha256": "c00a5025981c5e1f1d64dc37acfe7f9e4417cf49bbe29f7d40500de2f40fa221"
+    },
+    {
+      "id": "frame_zootopia_ref_1752_42",
+      "file": "ref_1752_42.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1752_42.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6456,
+      "sha256": "2a241a880fa10d1033d309186ed0e78b6cfc5cdc979462a5251739392ed7947d"
+    },
+    {
+      "id": "frame_zootopia_ref_1752_43",
+      "file": "ref_1752_43.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1752_43.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6882,
+      "sha256": "b83ed6aaecb2c490ea7da4dc710147d48c0914dfdf99b31d0ecc28ec7179e19e"
+    },
+    {
+      "id": "frame_zootopia_ref_1752_44",
+      "file": "ref_1752_44.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1752_44.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4734,
+      "sha256": "3654211c3a33349986f4fc89626df19716c8a6e9f39af86385e11f1d33fec436"
+    },
+    {
+      "id": "frame_zootopia_ref_1752_45",
+      "file": "ref_1752_45.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1752_45.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6106,
+      "sha256": "6ab5e0b14ff073ba1d8a4ebe1fb53dcc3f762ce82eedb80bef6a350d6263980f"
+    },
+    {
+      "id": "frame_zootopia_ref_1752_46",
+      "file": "ref_1752_46.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1752_46.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4698,
+      "sha256": "82a806e46a53dad5cba104c56759e89eaa7a0f04eb159e80cb34eaf8a68bf8a0"
+    },
+    {
+      "id": "frame_zootopia_ref_1752_5",
+      "file": "ref_1752_5.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1752_5.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5736,
+      "sha256": "9532393caa42bfa36901dfc253dbad936db95304e195738dbc73bb78ca749b14"
+    },
+    {
+      "id": "frame_zootopia_ref_1752_6",
+      "file": "ref_1752_6.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1752_6.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5896,
+      "sha256": "53de5059ca13d320801be522e6b0748b45d6c85c5b25422b9b129c136b6209c5"
+    },
+    {
+      "id": "frame_zootopia_ref_1752_7",
+      "file": "ref_1752_7.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1752_7.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5636,
+      "sha256": "a9207cb86d42f7e42f9a52199ea2d5c3decfdc173cbf13ebc56aafdc929b90e0"
+    },
+    {
+      "id": "frame_zootopia_ref_1752_8",
+      "file": "ref_1752_8.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1752_8.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5706,
+      "sha256": "3cf1fa3f6a6924283d61e16ed6009f54870fc8e9a56a63b19f667c04a8b7fc10"
+    },
+    {
+      "id": "frame_zootopia_ref_1753_1",
+      "file": "ref_1753_1.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1753_1.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5388,
+      "sha256": "ed7f759ba55d6b08e0497a007a94a0c8d833842b0428cf7619cfe0f1fbea1513"
+    },
+    {
+      "id": "frame_zootopia_ref_1753_10",
+      "file": "ref_1753_10.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1753_10.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5396,
+      "sha256": "4a7c7ee8b7c5b27bd56f8013b3a02da78bd30689fe9365c4f302518b52aa74fe"
+    },
+    {
+      "id": "frame_zootopia_ref_1753_11",
+      "file": "ref_1753_11.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1753_11.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4596,
+      "sha256": "9d3ca0f11adf60d8ca1546eeb13e90c2f325dff70a0b7a970ccf37e7505ecd8d"
+    },
+    {
+      "id": "frame_zootopia_ref_1753_12",
+      "file": "ref_1753_12.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1753_12.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5410,
+      "sha256": "33859fc8084b511da15ca4a88a4f744232c75de61c975e0062fe5cfa86201fc5"
+    },
+    {
+      "id": "frame_zootopia_ref_1753_13",
+      "file": "ref_1753_13.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1753_13.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5138,
+      "sha256": "d2ff1cca302d49f854d801b855d38f28be8d6075cac25151152a6dcdc1884a3a"
+    },
+    {
+      "id": "frame_zootopia_ref_1753_14",
+      "file": "ref_1753_14.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1753_14.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5408,
+      "sha256": "b33b438c9986e2945f5c69534ef67b0a026995ebb96fa7c60a91539198ee6afa"
+    },
+    {
+      "id": "frame_zootopia_ref_1753_18",
+      "file": "ref_1753_18.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1753_18.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4542,
+      "sha256": "4c2143688aae5027e43bbb1f69fad97e38ed775111e2694424e00fab4ae70d2f"
+    },
+    {
+      "id": "frame_zootopia_ref_1753_19",
+      "file": "ref_1753_19.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1753_19.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5202,
+      "sha256": "34c80a16635228fd2ea67a84e197052a7d6a52527c9a053156f02f87efcbe0c5"
+    },
+    {
+      "id": "frame_zootopia_ref_1753_2",
+      "file": "ref_1753_2.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1753_2.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5502,
+      "sha256": "6d022a3ec636425c2378b798223496b8f03b576b54ac70e4dff1a87589359b66"
+    },
+    {
+      "id": "frame_zootopia_ref_1753_3",
+      "file": "ref_1753_3.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1753_3.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5026,
+      "sha256": "797543af33882a37a7353067d319c150a290ae15f87e69f8c29b17010a8230b5"
+    },
+    {
+      "id": "frame_zootopia_ref_1753_38",
+      "file": "ref_1753_38.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1753_38.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6036,
+      "sha256": "bf60cd7704c6182c1932d438bc8a32467ac5ae42d3816394ec062c842d0081a8"
+    },
+    {
+      "id": "frame_zootopia_ref_1753_39",
+      "file": "ref_1753_39.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1753_39.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6392,
+      "sha256": "6f9f2d854e9496772346071accf0a274476452636e703d9f69d22968a1c14f30"
+    },
+    {
+      "id": "frame_zootopia_ref_1753_4",
+      "file": "ref_1753_4.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1753_4.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 7028,
+      "sha256": "30f37de65e2d83679c2b16d64a2fe248dabdfd976e5a4ec6fc4a28b361e94cf7"
+    },
+    {
+      "id": "frame_zootopia_ref_1753_40",
+      "file": "ref_1753_40.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1753_40.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6006,
+      "sha256": "8ca81414cf97655bb3c3c2afdc629c30d73b98f4d037434474c9dd1f475cf131"
+    },
+    {
+      "id": "frame_zootopia_ref_1753_41",
+      "file": "ref_1753_41.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1753_41.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6808,
+      "sha256": "3bf3a27f8008bdf67cfc17b5fdd93d6daa71b27440d2a163f7f1a4f656ef08a5"
+    },
+    {
+      "id": "frame_zootopia_ref_1753_42",
+      "file": "ref_1753_42.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1753_42.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6664,
+      "sha256": "ed0c0d0cd9f967fcb4a3d15ab420ddad4d747479455400a0635138250756eb4c"
+    },
+    {
+      "id": "frame_zootopia_ref_1753_43",
+      "file": "ref_1753_43.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1753_43.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 7126,
+      "sha256": "71e87ee63a9898b839dc4686ec7995d6307c335ad0175a75d6f8f70fa9907561"
+    },
+    {
+      "id": "frame_zootopia_ref_1753_44",
+      "file": "ref_1753_44.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1753_44.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 7782,
+      "sha256": "f15ac84ba8f8da73bda5ced11b68f357caa06283bf8eb5e921ac7e6f1b256ac8"
+    },
+    {
+      "id": "frame_zootopia_ref_1753_45",
+      "file": "ref_1753_45.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1753_45.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5620,
+      "sha256": "6797149f47fa3d0b226521eb2ea7acc92b30c8b183d6c393a4f5942e3beab013"
+    },
+    {
+      "id": "frame_zootopia_ref_1753_46",
+      "file": "ref_1753_46.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1753_46.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 7030,
+      "sha256": "9e1fabf698f8a4f9f8f218980088cad97598fea914712c6ff808821fb587c842"
+    },
+    {
+      "id": "frame_zootopia_ref_1753_5",
+      "file": "ref_1753_5.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1753_5.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 7462,
+      "sha256": "05a475c4dbd79316b907fb3ae59895ba7b991a96ba525cf2b312965fcba48007"
+    },
+    {
+      "id": "frame_zootopia_ref_1753_6",
+      "file": "ref_1753_6.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1753_6.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 7344,
+      "sha256": "fb2da2ade5a5bd250441982af32146a9d67534dc2c4092f4b7e6032202514bcd"
+    },
+    {
+      "id": "frame_zootopia_ref_1753_7",
+      "file": "ref_1753_7.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1753_7.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 7324,
+      "sha256": "7094cb19cb3ba875e84cd3df78870e71dfe271c83552053f595cc718b5b53f6d"
+    },
+    {
+      "id": "frame_zootopia_ref_1753_8",
+      "file": "ref_1753_8.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1753_8.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 7128,
+      "sha256": "677cc249880f1895ae53fc4e8b547e1bd0b3df12bc2b58fb13843e99c7f25c71"
+    },
+    {
+      "id": "frame_zootopia_ref_1754_1",
+      "file": "ref_1754_1.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1754_1.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5682,
+      "sha256": "678708c07fcc09a2228baec51b41c58f1a8f3e03b5cc18c1aa39aa23a4df36ff"
+    },
+    {
+      "id": "frame_zootopia_ref_1754_10",
+      "file": "ref_1754_10.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1754_10.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5722,
+      "sha256": "f5f31c07c5e965fc8b0ace20009519e8ad9ef07fcb5b3764c43ffd580a9551cf"
+    },
+    {
+      "id": "frame_zootopia_ref_1754_11",
+      "file": "ref_1754_11.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1754_11.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 7212,
+      "sha256": "fd6974177b18b186d39986f83e344e24cf60dbd37468f959a56ae3722c11b86b"
+    },
+    {
+      "id": "frame_zootopia_ref_1754_12",
+      "file": "ref_1754_12.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1754_12.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5522,
+      "sha256": "205df4751f3c482214476bde6f370a083d7579b73b9f5ae552de5174434e189b"
+    },
+    {
+      "id": "frame_zootopia_ref_1754_13",
+      "file": "ref_1754_13.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1754_13.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5544,
+      "sha256": "dc053be778ce4985c9b7bff3566793bb2b17c154afb0d6580d81c4627ae8dbf1"
+    },
+    {
+      "id": "frame_zootopia_ref_1754_14",
+      "file": "ref_1754_14.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1754_14.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5558,
+      "sha256": "366d918d2658d38a1fa44acc7abbf3a198e8841cbef89b5958d3f05a93542413"
+    },
+    {
+      "id": "frame_zootopia_ref_1754_18",
+      "file": "ref_1754_18.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1754_18.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4732,
+      "sha256": "4bf572df2684ab3cd85990df93db7de834c1f8de41394fe4ff9109a9eefefbba"
+    },
+    {
+      "id": "frame_zootopia_ref_1754_19",
+      "file": "ref_1754_19.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1754_19.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6888,
+      "sha256": "da4d1ef2d99bbb2cbe0b62af59aacb484c32c65d884da17656cfd5ae0c02bdbf"
+    },
+    {
+      "id": "frame_zootopia_ref_1754_2",
+      "file": "ref_1754_2.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1754_2.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5920,
+      "sha256": "000d1721d3ecf6707d321e49fdcb7f1eec8db353ca2916fbcbfe44a0eec012ab"
+    },
+    {
+      "id": "frame_zootopia_ref_1754_3",
+      "file": "ref_1754_3.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1754_3.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5492,
+      "sha256": "c694ed2efe19bff9895745c145471495fd3cbb1eb31ce2e108ebe677ac812785"
+    },
+    {
+      "id": "frame_zootopia_ref_1754_38",
+      "file": "ref_1754_38.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1754_38.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5902,
+      "sha256": "d412fd34ff1b9bbb9d4542872172cbb3f71e8c5d94e8bcc7446762c077226c75"
+    },
+    {
+      "id": "frame_zootopia_ref_1754_39",
+      "file": "ref_1754_39.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1754_39.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 7756,
+      "sha256": "cec652295bf976232508e0c39659d65174857692d07140b108777e3e1b7871f8"
+    },
+    {
+      "id": "frame_zootopia_ref_1754_4",
+      "file": "ref_1754_4.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1754_4.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6910,
+      "sha256": "72522648360264ce06197ef6bf9d1a3231f76e86d723c3168d8e80dfba93cd97"
+    },
+    {
+      "id": "frame_zootopia_ref_1754_40",
+      "file": "ref_1754_40.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1754_40.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6534,
+      "sha256": "0c03a9ce7ee63bdfc9de92c56feda6032842d8d0397257e935eb6d75cacfbd15"
+    },
+    {
+      "id": "frame_zootopia_ref_1754_41",
+      "file": "ref_1754_41.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1754_41.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 7764,
+      "sha256": "b47d383c1335b8b02f898a33267941db1e5ead299e03221da822175c20222c67"
+    },
+    {
+      "id": "frame_zootopia_ref_1754_42",
+      "file": "ref_1754_42.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1754_42.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 7388,
+      "sha256": "6247910af81d54da292c80f7fdbbdd755965115cff0e4ad9ad3356108fa7ddd8"
+    },
+    {
+      "id": "frame_zootopia_ref_1754_43",
+      "file": "ref_1754_43.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1754_43.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 8156,
+      "sha256": "3733f605b8474763c36de389ef8dea86809cb88de33f8ad7491d7744924e724a"
+    },
+    {
+      "id": "frame_zootopia_ref_1754_44",
+      "file": "ref_1754_44.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1754_44.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 7470,
+      "sha256": "fe9020db4a4761e488d36fcdf98c88d98ca26afe98fba43ae4aa0df4f74afe31"
+    },
+    {
+      "id": "frame_zootopia_ref_1754_45",
+      "file": "ref_1754_45.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1754_45.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 7226,
+      "sha256": "3b808a4dc86a9ffeb44aca57fc7c2cd36ecae1138f4b7ff099745bc25979b1b5"
+    },
+    {
+      "id": "frame_zootopia_ref_1754_46",
+      "file": "ref_1754_46.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1754_46.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6486,
+      "sha256": "072f7ff5230df46e42992888958a547e7f48aec289d9c1ac6e7523951c5e3716"
+    },
+    {
+      "id": "frame_zootopia_ref_1754_5",
+      "file": "ref_1754_5.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1754_5.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6218,
+      "sha256": "96fc6842cf13e4e10afcfa8de5560d52506d4e160e83f42a2cd968b35ae5ce85"
+    },
+    {
+      "id": "frame_zootopia_ref_1754_6",
+      "file": "ref_1754_6.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1754_6.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6578,
+      "sha256": "364f8d6dcc59b7c650d3ab3228548c924eaf47c709ded7cfe3f98e34f7cec465"
+    },
+    {
+      "id": "frame_zootopia_ref_1754_7",
+      "file": "ref_1754_7.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1754_7.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6522,
+      "sha256": "eeb80c136bbb2b63f49fd6da5c338ac3612a832ea31aa9ac8db9b762fc7c0104"
+    },
+    {
+      "id": "frame_zootopia_ref_1754_8",
+      "file": "ref_1754_8.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1754_8.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6416,
+      "sha256": "b0c32b7c5c1a28b8da1ded92a5e197f87c4cc742a24845d973810164898265fb"
+    },
+    {
+      "id": "frame_zootopia_ref_1755_1",
+      "file": "ref_1755_1.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1755_1.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4650,
+      "sha256": "ee2eb98ceb75f8f13cc7f4ee6ad7c214d539f273d996bbdd46ce989e85b6e5be"
+    },
+    {
+      "id": "frame_zootopia_ref_1755_10",
+      "file": "ref_1755_10.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1755_10.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4358,
+      "sha256": "7dfd7b3470bbcdccdb4a7fdf151ce9883c0043dfc9caea03f2500422618c46a0"
+    },
+    {
+      "id": "frame_zootopia_ref_1755_11",
+      "file": "ref_1755_11.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1755_11.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5970,
+      "sha256": "3929c23defe73c75e0216f13c8757127a05cc275b813eba9a2c5cdb6a85bc9ce"
+    },
+    {
+      "id": "frame_zootopia_ref_1755_12",
+      "file": "ref_1755_12.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1755_12.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5066,
+      "sha256": "c0e4685e896045d115f88304e3a8551c04078dfd143864a6bc06069260cbb904"
+    },
+    {
+      "id": "frame_zootopia_ref_1755_13",
+      "file": "ref_1755_13.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1755_13.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5058,
+      "sha256": "a9f3e5bf2d75e5958530ccecd0bc4f1eb3e5fcbf60f93faf3d710073cd1d3063"
+    },
+    {
+      "id": "frame_zootopia_ref_1755_14",
+      "file": "ref_1755_14.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1755_14.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5148,
+      "sha256": "e9ee428224ffd90d562805b7340cbd67623244d6600e5dc4ca18f0024d66f9ef"
+    },
+    {
+      "id": "frame_zootopia_ref_1755_18",
+      "file": "ref_1755_18.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1755_18.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4808,
+      "sha256": "a3b73d92dd5d7a7264c8e2b8f149a136c253e22fa0b59bf0f2f0b2bee14a9d66"
+    },
+    {
+      "id": "frame_zootopia_ref_1755_19",
+      "file": "ref_1755_19.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1755_19.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6304,
+      "sha256": "980fa2f74e59d290c995e1d0ecff013c3757214ad01530d5a32556fa5520dbf2"
+    },
+    {
+      "id": "frame_zootopia_ref_1755_2",
+      "file": "ref_1755_2.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1755_2.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5024,
+      "sha256": "b27b5f9337c335ad45b3027a7382a15c56c1a381771476edc0df4c6f624ee812"
+    },
+    {
+      "id": "frame_zootopia_ref_1755_3",
+      "file": "ref_1755_3.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1755_3.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4570,
+      "sha256": "20dec5ae6adf378bec359e6a82825452830b92ba922c1e67e293091d0873d340"
+    },
+    {
+      "id": "frame_zootopia_ref_1755_38",
+      "file": "ref_1755_38.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1755_38.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5188,
+      "sha256": "3a116f7296a999bc71611cfb88f6d61770ff2e7c8c2413db0175263a00cc177d"
+    },
+    {
+      "id": "frame_zootopia_ref_1755_39",
+      "file": "ref_1755_39.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1755_39.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5848,
+      "sha256": "6ef82c79cdc9ee2a907288c01d35a40017166b0b4cf3420bcbf099ca3c9bc970"
+    },
+    {
+      "id": "frame_zootopia_ref_1755_4",
+      "file": "ref_1755_4.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1755_4.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6852,
+      "sha256": "9aa1c47c7fba39d1236ff083ce4e5a38fb1405946c4d6b5b3201728aec0892a2"
+    },
+    {
+      "id": "frame_zootopia_ref_1755_40",
+      "file": "ref_1755_40.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1755_40.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5480,
+      "sha256": "3e82d55784694e376a4cdc253a803d53162bd0457e72e8ffa8710dc7dd6e7719"
+    },
+    {
+      "id": "frame_zootopia_ref_1755_41",
+      "file": "ref_1755_41.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1755_41.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4962,
+      "sha256": "219f0d3352a26ffc8cbae50fe2797b02a3395f7709c2ca2f89535207204645c6"
+    },
+    {
+      "id": "frame_zootopia_ref_1755_42",
+      "file": "ref_1755_42.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1755_42.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5508,
+      "sha256": "73113f0c06bf5ed0f446790547ab2a15381d9971e2d6bebda6ca2f1f6e192036"
+    },
+    {
+      "id": "frame_zootopia_ref_1755_43",
+      "file": "ref_1755_43.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1755_43.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6130,
+      "sha256": "ac30b48d204c67bf0d495c960aca0bbebb9b097fd13caf41f905be5cca4821e2"
+    },
+    {
+      "id": "frame_zootopia_ref_1755_44",
+      "file": "ref_1755_44.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1755_44.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6310,
+      "sha256": "c5cb0bc8273172313f9540b1cd0c491343a99c62483cc9c6ebb4ada1c372b185"
+    },
+    {
+      "id": "frame_zootopia_ref_1755_45",
+      "file": "ref_1755_45.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1755_45.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5530,
+      "sha256": "20e42b6e695f31cb08f12c3561d509ebec43de13bed8b4a4f622b810524949cd"
+    },
+    {
+      "id": "frame_zootopia_ref_1755_46",
+      "file": "ref_1755_46.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1755_46.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5550,
+      "sha256": "f676df582bf7d275aab93afd6ff69d66c987d84cbf502c86babdc87fa5e215f3"
+    },
+    {
+      "id": "frame_zootopia_ref_1755_5",
+      "file": "ref_1755_5.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1755_5.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5216,
+      "sha256": "9afbebd8c9958a72611b2b45a33d7832b4fc8ef44555dcd8a0092d14459c1731"
+    },
+    {
+      "id": "frame_zootopia_ref_1755_6",
+      "file": "ref_1755_6.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1755_6.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5440,
+      "sha256": "3f1f99a91073894cbdc07d823f6a1ecd4e05c88591b435d42ce3c63da72f25cc"
+    },
+    {
+      "id": "frame_zootopia_ref_1755_7",
+      "file": "ref_1755_7.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1755_7.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5536,
+      "sha256": "f80f50ddf4a9663bf2378adc7591deb5dbb61b15172543f5b28206076b8066da"
+    },
+    {
+      "id": "frame_zootopia_ref_1755_8",
+      "file": "ref_1755_8.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1755_8.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5382,
+      "sha256": "11c2cb4a2dc91cf6d30d88ca512d32f4a040cdb231f556da4a9d317af8cd21e4"
+    },
+    {
+      "id": "frame_zootopia_ref_1756_1",
+      "file": "ref_1756_1.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1756_1.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4730,
+      "sha256": "3fa131028f4494dc469e36ada6828d0c1daf46d984fb96439171c480353f7222"
+    },
+    {
+      "id": "frame_zootopia_ref_1756_10",
+      "file": "ref_1756_10.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1756_10.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4866,
+      "sha256": "5cb08fe751b6e9a7b53634aa9b76d10b2c65f7050ff7afa15a287e5e37460fc5"
+    },
+    {
+      "id": "frame_zootopia_ref_1756_11",
+      "file": "ref_1756_11.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1756_11.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4850,
+      "sha256": "a5679a878b9e4c7eaff8931becc0324c6f370b995e2f9d032ccfcf7bc99012ce"
+    },
+    {
+      "id": "frame_zootopia_ref_1756_12",
+      "file": "ref_1756_12.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1756_12.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4720,
+      "sha256": "b839b859d82e95820e67eea630eb8413f76e9560fafe56f45a9cd67175977fb4"
+    },
+    {
+      "id": "frame_zootopia_ref_1756_13",
+      "file": "ref_1756_13.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1756_13.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4710,
+      "sha256": "e9af73f62b1547857f632b105630a3f891aa268ef0da0a4dc8219f6121de732b"
+    },
+    {
+      "id": "frame_zootopia_ref_1756_14",
+      "file": "ref_1756_14.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1756_14.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4598,
+      "sha256": "c29e3dc3d597fb1b880ba66c56fc8762e8b86f9eeeb2c1f04e7fade63c8834b5"
+    },
+    {
+      "id": "frame_zootopia_ref_1756_18",
+      "file": "ref_1756_18.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1756_18.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4000,
+      "sha256": "28ad2e9ce6324fd8a29fe48d1ee53a72bc982e6940bb5d1eaf63aaa5f4893ea7"
+    },
+    {
+      "id": "frame_zootopia_ref_1756_19",
+      "file": "ref_1756_19.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1756_19.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5272,
+      "sha256": "91f5c61f4c5a073e15df88a5b3b5fd281a02d10fc11e6da449d71e406991e5bd"
+    },
+    {
+      "id": "frame_zootopia_ref_1756_2",
+      "file": "ref_1756_2.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1756_2.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5116,
+      "sha256": "487253c1f7e8e946fe49093c42b35c2f9691560961dfb93892eb1ece540e6417"
+    },
+    {
+      "id": "frame_zootopia_ref_1756_3",
+      "file": "ref_1756_3.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1756_3.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4810,
+      "sha256": "c0d29144f136d05aea409b5d88b37d4a30600e161c40979c483e30c11a4dbe4c"
+    },
+    {
+      "id": "frame_zootopia_ref_1756_38",
+      "file": "ref_1756_38.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1756_38.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4444,
+      "sha256": "bd9d056a3d9570a8baad7c84587fb7c02b5b907c3fadde3ff2f6f982a29518d5"
+    },
+    {
+      "id": "frame_zootopia_ref_1756_39",
+      "file": "ref_1756_39.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1756_39.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5086,
+      "sha256": "83929c38dffffacf9f531d4932b9a3506d4e666ee506faeae9c70604cc35ca00"
+    },
+    {
+      "id": "frame_zootopia_ref_1756_4",
+      "file": "ref_1756_4.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1756_4.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5468,
+      "sha256": "b1f74d54ccc3a3510ecc011bbbc5b6a93f06ad6bde43c1d4305a238a9cce41ac"
+    },
+    {
+      "id": "frame_zootopia_ref_1756_40",
+      "file": "ref_1756_40.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1756_40.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4422,
+      "sha256": "c88ba00e7b5d25956b46adfa6fe1662ba524a178f71acee736baea44cf5fc1e8"
+    },
+    {
+      "id": "frame_zootopia_ref_1756_41",
+      "file": "ref_1756_41.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1756_41.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5272,
+      "sha256": "8afba9b78757826aef3438ac42ec74b6847487b41072f6524875b00d77f43e11"
+    },
+    {
+      "id": "frame_zootopia_ref_1756_42",
+      "file": "ref_1756_42.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1756_42.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5030,
+      "sha256": "fd2b12e21ba33ae116a4db357d80817354796ce45c4fec8190cb683ea84fa733"
+    },
+    {
+      "id": "frame_zootopia_ref_1756_43",
+      "file": "ref_1756_43.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1756_43.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5928,
+      "sha256": "394be155daa5f74b4021a6956f3da69fd7e85a211064a466f26e63c9ea7a110f"
+    },
+    {
+      "id": "frame_zootopia_ref_1756_44",
+      "file": "ref_1756_44.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1756_44.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6094,
+      "sha256": "df721220d93213ba3b9606eedf84305ec1f0b8728d73fd360d829bfdbd994a12"
+    },
+    {
+      "id": "frame_zootopia_ref_1756_45",
+      "file": "ref_1756_45.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1756_45.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5022,
+      "sha256": "9df9b88ef41d46e277d1994cc48139bfe984d4ba687eec3a15ad4d18fd709397"
+    },
+    {
+      "id": "frame_zootopia_ref_1756_46",
+      "file": "ref_1756_46.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1756_46.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5208,
+      "sha256": "f94760c8e869ea219c2ae979eb0b08a62176284ea09bec95c43c43cab9fd08da"
+    },
+    {
+      "id": "frame_zootopia_ref_1756_5",
+      "file": "ref_1756_5.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1756_5.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5468,
+      "sha256": "b1f74d54ccc3a3510ecc011bbbc5b6a93f06ad6bde43c1d4305a238a9cce41ac"
+    },
+    {
+      "id": "frame_zootopia_ref_1756_6",
+      "file": "ref_1756_6.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1756_6.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5460,
+      "sha256": "ceea8dff58b88cd4bdd37af11764436bef9825dafc3a4ebfb8e3e8f80580b9b0"
+    },
+    {
+      "id": "frame_zootopia_ref_1756_7",
+      "file": "ref_1756_7.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1756_7.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5490,
+      "sha256": "8f4d3f92843a63f0f1e0481aa2a8376caf5a97a3e4f0b204f78dcf7931326f57"
+    },
+    {
+      "id": "frame_zootopia_ref_1756_8",
+      "file": "ref_1756_8.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1756_8.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5530,
+      "sha256": "595f16722b2ac91bf3a64c502189724d266cf902fe88a93cab4b831dd99e28a1"
+    },
+    {
+      "id": "frame_zootopia_ref_1757_1",
+      "file": "ref_1757_1.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1757_1.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5794,
+      "sha256": "2965222e856624363a3b8b764725f41a79cc55f58262a6617e702751d851c149"
+    },
+    {
+      "id": "frame_zootopia_ref_1757_10",
+      "file": "ref_1757_10.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1757_10.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5778,
+      "sha256": "4cc6689060d6cc6e2483436619f5de382050f8a348bd276026a11fdd95a18fd2"
+    },
+    {
+      "id": "frame_zootopia_ref_1757_11",
+      "file": "ref_1757_11.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1757_11.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4964,
+      "sha256": "63f6ca440bfc72c4199af7252d2b0af6494db7867985343adfc4ac86a9407284"
+    },
+    {
+      "id": "frame_zootopia_ref_1757_12",
+      "file": "ref_1757_12.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1757_12.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5246,
+      "sha256": "f73f94f9c43628daeca6a0218bf9ac0204df1c6c1b0c61cbc8e5d41dbd134f90"
+    },
+    {
+      "id": "frame_zootopia_ref_1757_13",
+      "file": "ref_1757_13.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1757_13.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5176,
+      "sha256": "0d6916dcf104f8e065c9f292c6ad7e362ab89c8c033c5fb13edfeec3dcdb8fe0"
+    },
+    {
+      "id": "frame_zootopia_ref_1757_14",
+      "file": "ref_1757_14.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1757_14.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5324,
+      "sha256": "f3db3075873d886b9d1aff4d959220aaa13edf2e200310ef1bd8933f651bc5f3"
+    },
+    {
+      "id": "frame_zootopia_ref_1757_18",
+      "file": "ref_1757_18.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1757_18.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5476,
+      "sha256": "0283954ddbcbaea6c4e6256d8248e9e8b694fd41d78b9f7e162b7b7cf80f4703"
+    },
+    {
+      "id": "frame_zootopia_ref_1757_19",
+      "file": "ref_1757_19.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1757_19.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5886,
+      "sha256": "b09b1ff0d01816d5a162f3664b15ec0249e63719cbfacd95c1f0859733daf5f5"
+    },
+    {
+      "id": "frame_zootopia_ref_1757_2",
+      "file": "ref_1757_2.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1757_2.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6268,
+      "sha256": "7b03994ef932c3afa9df98cfcaabbaae8df7a18cf916ad4c7bb39321411fdd2c"
+    },
+    {
+      "id": "frame_zootopia_ref_1757_3",
+      "file": "ref_1757_3.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1757_3.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5458,
+      "sha256": "3eab65cc833557be14b5cd6167043a96428923be3f011c4498f9114b31e6f9a5"
+    },
+    {
+      "id": "frame_zootopia_ref_1757_38",
+      "file": "ref_1757_38.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1757_38.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5692,
+      "sha256": "35d20380a06eb2a31ba94dbb1d394fbacee59c5da63abbb3e100d5436deefbf8"
+    },
+    {
+      "id": "frame_zootopia_ref_1757_39",
+      "file": "ref_1757_39.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1757_39.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5660,
+      "sha256": "410540ddee5e090db4e90f1e98a4463fb11c8135bccf819a1cdc32f02121a0af"
+    },
+    {
+      "id": "frame_zootopia_ref_1757_4",
+      "file": "ref_1757_4.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1757_4.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6374,
+      "sha256": "a45e259500ad531d51b097b2f9085fbb257da7e4f76f5c255f596303e78df893"
+    },
+    {
+      "id": "frame_zootopia_ref_1757_40",
+      "file": "ref_1757_40.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1757_40.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5212,
+      "sha256": "cb284f00ff9f2e2dd40cb8a0ce1a810296f90cefa01b637566892223fa5933a0"
+    },
+    {
+      "id": "frame_zootopia_ref_1757_41",
+      "file": "ref_1757_41.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1757_41.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5668,
+      "sha256": "ee1f34cf328416fbc315f04881e620417bf32490f8f485705f4defac2c9c46c0"
+    },
+    {
+      "id": "frame_zootopia_ref_1757_42",
+      "file": "ref_1757_42.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1757_42.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5538,
+      "sha256": "60197295bd7703099513c8abf89cee211d3bbdb38bde76576cf05c630b1daeee"
+    },
+    {
+      "id": "frame_zootopia_ref_1757_43",
+      "file": "ref_1757_43.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1757_43.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6614,
+      "sha256": "cb9807d147dd162cc2cfd40a1e4fd6a688772704c174728ce4b83f3e3a5868d9"
+    },
+    {
+      "id": "frame_zootopia_ref_1757_44",
+      "file": "ref_1757_44.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1757_44.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6138,
+      "sha256": "e9c147576b25e2b0336537ef8e151094ade6588e91e0ae7b1fd364d9e6386966"
+    },
+    {
+      "id": "frame_zootopia_ref_1757_45",
+      "file": "ref_1757_45.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1757_45.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5904,
+      "sha256": "add798699e80c5d7bd7cd09a1f28ba4f6a7a229ed3dc4eeeb4e8c2015c08db17"
+    },
+    {
+      "id": "frame_zootopia_ref_1757_46",
+      "file": "ref_1757_46.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1757_46.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6392,
+      "sha256": "fbef3e7977879bff248fadab2027f3e426e1c399d46b9b43d4e0afc2889677a1"
+    },
+    {
+      "id": "frame_zootopia_ref_1757_5",
+      "file": "ref_1757_5.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1757_5.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6430,
+      "sha256": "727ba65f520a13721831ed01c8e61210b97fcfac9848cc365ca7fb1df7e36a16"
+    },
+    {
+      "id": "frame_zootopia_ref_1757_6",
+      "file": "ref_1757_6.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1757_6.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6252,
+      "sha256": "4927e3aa7da0707b058c31776151ebfa2152010ff9526ab0c50adb72307e0afb"
+    },
+    {
+      "id": "frame_zootopia_ref_1757_7",
+      "file": "ref_1757_7.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1757_7.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6334,
+      "sha256": "b3ab8755a58aa134cf494b7c820259eaec907628ec0571e0bce849a9713742b5"
+    },
+    {
+      "id": "frame_zootopia_ref_1757_8",
+      "file": "ref_1757_8.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1757_8.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6288,
+      "sha256": "df6f112803c0d509cf7eed848909f9938823a686d360d9fbe838fe5fa7d6908e"
+    },
+    {
+      "id": "frame_zootopia_ref_1758_1",
+      "file": "ref_1758_1.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1758_1.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6810,
+      "sha256": "adaf102542956111cb426318c2e30b2e59ce2bfb036bc7181db015de260481ad"
+    },
+    {
+      "id": "frame_zootopia_ref_1758_10",
+      "file": "ref_1758_10.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1758_10.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6750,
+      "sha256": "a87c61a059217db56681f2d365f49ce70b9125088d74578288b95941ecce07d4"
+    },
+    {
+      "id": "frame_zootopia_ref_1758_11",
+      "file": "ref_1758_11.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1758_11.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5532,
+      "sha256": "ff4602f90a32f1ce2a6e0e6b4788ad791c13124def1d3c5b28443eac2bd16a44"
+    },
+    {
+      "id": "frame_zootopia_ref_1758_12",
+      "file": "ref_1758_12.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1758_12.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5662,
+      "sha256": "05655771998b9ad3083951b7eae3170b97f9e8f577f5b739aaab13edbd0861bc"
+    },
+    {
+      "id": "frame_zootopia_ref_1758_13",
+      "file": "ref_1758_13.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1758_13.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5354,
+      "sha256": "bf4e03b7e812f0b4aaea9f21d557214c51187b3097123d34f644b7bdf35d2204"
+    },
+    {
+      "id": "frame_zootopia_ref_1758_14",
+      "file": "ref_1758_14.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1758_14.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5688,
+      "sha256": "8121f670e4877e61ee8409e0dc2ce3f215be36870798a4b1faecd2bb02ea2291"
+    },
+    {
+      "id": "frame_zootopia_ref_1758_18",
+      "file": "ref_1758_18.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1758_18.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5610,
+      "sha256": "be635e39736dffd7a591b4bb50e2638e366ab8a670e5eb4152d03638fe0428e4"
+    },
+    {
+      "id": "frame_zootopia_ref_1758_19",
+      "file": "ref_1758_19.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1758_19.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 7260,
+      "sha256": "988d479d5c3d9f993e98c9c9223c7cbd0bdb0f23c9bd4514ffc60c77df09718c"
+    },
+    {
+      "id": "frame_zootopia_ref_1758_2",
+      "file": "ref_1758_2.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1758_2.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 7470,
+      "sha256": "41dcd1c013f09249a373c5fdd8671b9406aca92d7f5adfe56bee94b970cef35c"
+    },
+    {
+      "id": "frame_zootopia_ref_1758_3",
+      "file": "ref_1758_3.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1758_3.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6166,
+      "sha256": "d97f7deabd4c50770c270c09763d0f367ea28d8a2c3b1ff8ffa175a266c10f1c"
+    },
+    {
+      "id": "frame_zootopia_ref_1758_38",
+      "file": "ref_1758_38.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1758_38.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6020,
+      "sha256": "e953026a1f5287fb4437bef178ccf951772ead7bd411cbe9ea3e5ed659c0c70b"
+    },
+    {
+      "id": "frame_zootopia_ref_1758_39",
+      "file": "ref_1758_39.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1758_39.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6156,
+      "sha256": "d496c7ee22d192e256fc34dd3c4044100d3ab267538b56921d88feb3e98de9ab"
+    },
+    {
+      "id": "frame_zootopia_ref_1758_4",
+      "file": "ref_1758_4.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1758_4.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 7396,
+      "sha256": "13caa547786f58cc53c6cbe186b7f0e1c45305120f379fa73d80e6a172f9239a"
+    },
+    {
+      "id": "frame_zootopia_ref_1758_40",
+      "file": "ref_1758_40.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1758_40.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5712,
+      "sha256": "aaa83228423bc196e5c4b6cb734ed1c285c278ee96cae62c6622afd247a7c068"
+    },
+    {
+      "id": "frame_zootopia_ref_1758_41",
+      "file": "ref_1758_41.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1758_41.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6850,
+      "sha256": "469ba85631ccf2f6ff68ba136b887116a941d4427521a408fdfbe35193f12f76"
+    },
+    {
+      "id": "frame_zootopia_ref_1758_42",
+      "file": "ref_1758_42.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1758_42.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 7162,
+      "sha256": "6aef1fcb5af4eda08bd7670b1d36019a96e40e585c32b5d5f01e7f6bc3f42e79"
+    },
+    {
+      "id": "frame_zootopia_ref_1758_43",
+      "file": "ref_1758_43.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1758_43.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 7502,
+      "sha256": "9f4aa232c0e9925c50cc1e0219ed63e555e18d1ee0724def5b1788f84277cb1f"
+    },
+    {
+      "id": "frame_zootopia_ref_1758_44",
+      "file": "ref_1758_44.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1758_44.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 8550,
+      "sha256": "5e85eb0fa9ee7990b52685eb41686a4ecc1559ea738dae1dd80ad248754ad13d"
+    },
+    {
+      "id": "frame_zootopia_ref_1758_45",
+      "file": "ref_1758_45.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1758_45.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6122,
+      "sha256": "4e654987a9c460ec1b3efa89da3272e4b5259fcdb26ef0726e8d28edbdef7efb"
+    },
+    {
+      "id": "frame_zootopia_ref_1758_46",
+      "file": "ref_1758_46.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1758_46.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 9176,
+      "sha256": "2339a88ff051b1c42d594787ce8f673b759fa3e8bb1bbcd9f6a24019dd17a2e9"
+    },
+    {
+      "id": "frame_zootopia_ref_1758_5",
+      "file": "ref_1758_5.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1758_5.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6924,
+      "sha256": "afd6402152c6a7d06c5316d3ed506be9ecefbdc678618711f592c141ab1fd5f9"
+    },
+    {
+      "id": "frame_zootopia_ref_1758_6",
+      "file": "ref_1758_6.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1758_6.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6944,
+      "sha256": "4f55f744358d00ac92e374d20dd6a8ffcfdd1e7620cf6bb338b83fa1fe4bd089"
+    },
+    {
+      "id": "frame_zootopia_ref_1758_7",
+      "file": "ref_1758_7.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1758_7.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 8328,
+      "sha256": "ce99193f653f824882f74c1c8f7f69a436cf5d4882459cf0efa67ea288ca319a"
+    },
+    {
+      "id": "frame_zootopia_ref_1758_8",
+      "file": "ref_1758_8.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1758_8.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 8128,
+      "sha256": "ec26a3ed6aa19164f2e17703f35e90b46c98787635092254552b86efe93ac8f0"
+    },
+    {
+      "id": "frame_zootopia_ref_1759_1",
+      "file": "ref_1759_1.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1759_1.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6762,
+      "sha256": "fa7db487fe8dad3bf3dc75d7fd9095b4615e61bd0f87ae3ae15b646f2dd2350d"
+    },
+    {
+      "id": "frame_zootopia_ref_1759_10",
+      "file": "ref_1759_10.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1759_10.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6922,
+      "sha256": "56f737ec5ea302caa9fefa04069bf1c56992d685dd914d3736628ed088904749"
+    },
+    {
+      "id": "frame_zootopia_ref_1759_11",
+      "file": "ref_1759_11.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1759_11.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5436,
+      "sha256": "ba282269ca5755932294580f7b3c7159478e5c01ccfbd5f850b8b29db6d75df2"
+    },
+    {
+      "id": "frame_zootopia_ref_1759_12",
+      "file": "ref_1759_12.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1759_12.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6470,
+      "sha256": "97c33f2966e49e75707fdbf4c988e820668a13f045a8fc1a5419e590a6e4cd61"
+    },
+    {
+      "id": "frame_zootopia_ref_1759_13",
+      "file": "ref_1759_13.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1759_13.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6368,
+      "sha256": "21d91e0b6c49fd07d7b95df746d5b54a1e6cc37b9bc6c762ac18c9a97aa7de5c"
+    },
+    {
+      "id": "frame_zootopia_ref_1759_14",
+      "file": "ref_1759_14.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1759_14.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6460,
+      "sha256": "c97c43a087885434e4d6e9ec2174b284aa19ca6b5ac56cea09ceacf2c64ed46d"
+    },
+    {
+      "id": "frame_zootopia_ref_1759_18",
+      "file": "ref_1759_18.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1759_18.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5654,
+      "sha256": "fee364fa5cf4cc8c92f33a7eb892df9bf30a5c8e93e84f319883bfdb4604c1c2"
+    },
+    {
+      "id": "frame_zootopia_ref_1759_19",
+      "file": "ref_1759_19.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1759_19.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6378,
+      "sha256": "073f542f119458bd73556c56764a492bfb481b7d63c53fc9f756b6d1421e984f"
+    },
+    {
+      "id": "frame_zootopia_ref_1759_2",
+      "file": "ref_1759_2.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1759_2.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 7830,
+      "sha256": "360525b1b3c430f04db9f9ac7ffe4568dfacd57cf7d007044df899aef3da58d1"
+    },
+    {
+      "id": "frame_zootopia_ref_1759_3",
+      "file": "ref_1759_3.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1759_3.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6460,
+      "sha256": "dfa123656613a3b06ed61c6f1d9c39b9c3d2d9f27ac4b015ad3926ba92650870"
+    },
+    {
+      "id": "frame_zootopia_ref_1759_38",
+      "file": "ref_1759_38.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1759_38.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6560,
+      "sha256": "c75165744512ba5001aa5d21c4e9f0864f46bec52d57e9d173b723352c70d6c6"
+    },
+    {
+      "id": "frame_zootopia_ref_1759_39",
+      "file": "ref_1759_39.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1759_39.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 8974,
+      "sha256": "645ccab7608f3276f09efa6e113ec4134e5b8650bbc10311028555a16850fbe1"
+    },
+    {
+      "id": "frame_zootopia_ref_1759_4",
+      "file": "ref_1759_4.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1759_4.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 7036,
+      "sha256": "665c8d5ee5f894e4cb68de2d9c618571b20f6e4c004d77ace22f5e686ec5927f"
+    },
+    {
+      "id": "frame_zootopia_ref_1759_40",
+      "file": "ref_1759_40.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1759_40.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6328,
+      "sha256": "5b5622452805a1f880952985e53e89a6af3a72cca6cc0f2a6f610b8c14a13286"
+    },
+    {
+      "id": "frame_zootopia_ref_1759_41",
+      "file": "ref_1759_41.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1759_41.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 7372,
+      "sha256": "498a3a5bcd2c3e0c704ae4733e46bad851fa9f4398f7df916d5c6bdf50e055ee"
+    },
+    {
+      "id": "frame_zootopia_ref_1759_42",
+      "file": "ref_1759_42.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1759_42.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6568,
+      "sha256": "dba802f5c05bf16c4cfbae317e4cb683db441678e2f6678cec3d6136458f8481"
+    },
+    {
+      "id": "frame_zootopia_ref_1759_43",
+      "file": "ref_1759_43.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1759_43.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6328,
+      "sha256": "5b5622452805a1f880952985e53e89a6af3a72cca6cc0f2a6f610b8c14a13286"
+    },
+    {
+      "id": "frame_zootopia_ref_1759_44",
+      "file": "ref_1759_44.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1759_44.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6752,
+      "sha256": "cbfc50363fb5e0d3d36af68580357ad1788c7257569ca624904650979df267cd"
+    },
+    {
+      "id": "frame_zootopia_ref_1759_45",
+      "file": "ref_1759_45.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1759_45.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5968,
+      "sha256": "21eba9588fd83789f198b2aa9312122bf9088d37d12b17c323ccfa502992f829"
+    },
+    {
+      "id": "frame_zootopia_ref_1759_46",
+      "file": "ref_1759_46.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1759_46.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6328,
+      "sha256": "5b5622452805a1f880952985e53e89a6af3a72cca6cc0f2a6f610b8c14a13286"
+    },
+    {
+      "id": "frame_zootopia_ref_1759_5",
+      "file": "ref_1759_5.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1759_5.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6668,
+      "sha256": "7cec8ae40505571d1e69d037d278d18d99923f9b81d0033ec8ff093d85cb4b4b"
+    },
+    {
+      "id": "frame_zootopia_ref_1759_6",
+      "file": "ref_1759_6.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1759_6.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6774,
+      "sha256": "3ff437b4ba7d2e95568ced3720ca86bb661372feb331610057b6619a273d577f"
+    },
+    {
+      "id": "frame_zootopia_ref_1759_7",
+      "file": "ref_1759_7.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1759_7.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6774,
+      "sha256": "2cd43e6735009ce11861dfdea97d8b05e4f3508d61e5e0fe646bf7aacb6b3a31"
+    },
+    {
+      "id": "frame_zootopia_ref_1759_8",
+      "file": "ref_1759_8.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1759_8.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6718,
+      "sha256": "a10ea0b8e55f54e40a6b8e888153b628e8837e5c0d861888bcb96e0809d2eb06"
+    },
+    {
+      "id": "frame_zootopia_ref_1760_1",
+      "file": "ref_1760_1.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1760_1.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 8904,
+      "sha256": "9697368f862c9ad987be7b98c9a140ed15c446a453fd31b9773ac7c4376b8245"
+    },
+    {
+      "id": "frame_zootopia_ref_1760_10",
+      "file": "ref_1760_10.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1760_10.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 9226,
+      "sha256": "97a7e56ce14b0943bdeba05caed466c2e96dbdb3c0907037fa88e9103c6b73db"
+    },
+    {
+      "id": "frame_zootopia_ref_1760_11",
+      "file": "ref_1760_11.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1760_11.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 7290,
+      "sha256": "39e5e14f195e19e0aafba4a26fe9e94b3bd272cc7a2276b19e6cd832eb3aac5c"
+    },
+    {
+      "id": "frame_zootopia_ref_1760_12",
+      "file": "ref_1760_12.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1760_12.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 7688,
+      "sha256": "efc776fff1e2bbab20e7de2346a3674828a6c3b53d603321ac8e62fc2bb0a2e9"
+    },
+    {
+      "id": "frame_zootopia_ref_1760_13",
+      "file": "ref_1760_13.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1760_13.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6856,
+      "sha256": "aa658efe47a56291e4d1b73f7d044a74e04a3108f24e2f9062dd2165c95e2d8c"
+    },
+    {
+      "id": "frame_zootopia_ref_1760_14",
+      "file": "ref_1760_14.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1760_14.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 7730,
+      "sha256": "b39fc84a2248aa8a1d13740a8d102721e45e9193f61e4a2e68e0be8ee4e1ca97"
+    },
+    {
+      "id": "frame_zootopia_ref_1760_18",
+      "file": "ref_1760_18.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1760_18.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6782,
+      "sha256": "a146d5ea0cd4cb1ec60fb0bdafa3954683d975f489e824436873027d13087b11"
+    },
+    {
+      "id": "frame_zootopia_ref_1760_19",
+      "file": "ref_1760_19.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1760_19.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 8594,
+      "sha256": "4aee0b0d8726350a28366f0ccf64567c865d2d1a22a423a8b7f848cda738eef4"
+    },
+    {
+      "id": "frame_zootopia_ref_1760_2",
+      "file": "ref_1760_2.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1760_2.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 8316,
+      "sha256": "f2d645fc4de5a486742aae6c061416bad6cc67caf0536403224bf0c002934751"
+    },
+    {
+      "id": "frame_zootopia_ref_1760_3",
+      "file": "ref_1760_3.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1760_3.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 8852,
+      "sha256": "20bf1c11760e1ab52f3c37c31e26f9a33108375be050589719c6ece4053cbb50"
+    },
+    {
+      "id": "frame_zootopia_ref_1760_38",
+      "file": "ref_1760_38.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1760_38.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 7492,
+      "sha256": "7735c600ffb93c00e47a2b4812c18cbf75b1a38ae7ce335121a16053516fed8d"
+    },
+    {
+      "id": "frame_zootopia_ref_1760_39",
+      "file": "ref_1760_39.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1760_39.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 7946,
+      "sha256": "904b4558918358b5bcac1afa93f2dcf8d586f70ab6cfd3ef961cfb82a4693ae6"
+    },
+    {
+      "id": "frame_zootopia_ref_1760_4",
+      "file": "ref_1760_4.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1760_4.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 10172,
+      "sha256": "787790574070efecc12a6ba2705a2f84b2a6d6d04c240ac338690b31e432985f"
+    },
+    {
+      "id": "frame_zootopia_ref_1760_40",
+      "file": "ref_1760_40.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1760_40.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 7794,
+      "sha256": "683ac5b1009a5cbf0c017666ad28def8ab72fb38e965297577f73cf3a3c93e5d"
+    },
+    {
+      "id": "frame_zootopia_ref_1760_41",
+      "file": "ref_1760_41.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1760_41.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 8778,
+      "sha256": "5ed6b316658fe8a837a36a7505079ca96bd7efb2bd3c13106b4ab4ce54f47a67"
+    },
+    {
+      "id": "frame_zootopia_ref_1760_42",
+      "file": "ref_1760_42.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1760_42.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 9984,
+      "sha256": "b976642b09a74bb8f978c7621e78552576ae7f1c3b9230bdc9c9cb8d02b3b46c"
+    },
+    {
+      "id": "frame_zootopia_ref_1760_43",
+      "file": "ref_1760_43.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1760_43.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 8404,
+      "sha256": "8c861118e465ce0652e91f494cd3f337bb8e38c275dd7be5cd22f5429fb97acb"
+    },
+    {
+      "id": "frame_zootopia_ref_1760_44",
+      "file": "ref_1760_44.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1760_44.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 9586,
+      "sha256": "88ac6559a296cbff55c2efd75e1891bcbfb9d73632bc1b733d144727436a1f8e"
+    },
+    {
+      "id": "frame_zootopia_ref_1760_45",
+      "file": "ref_1760_45.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1760_45.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 8002,
+      "sha256": "a9cad303e53e64fc9a714efc68e079baf12834091f3370b7d1ee0b77798389e4"
+    },
+    {
+      "id": "frame_zootopia_ref_1760_46",
+      "file": "ref_1760_46.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1760_46.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 9762,
+      "sha256": "5291dc5809f5445b56c400cc6ef7861481dd6c4bb15bf232c8cb185e656017a3"
+    },
+    {
+      "id": "frame_zootopia_ref_1760_5",
+      "file": "ref_1760_5.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1760_5.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 7882,
+      "sha256": "6353dbd98d5465a1caa37e6c380bd64ed65bce6dded5108ee55418785fad0fc0"
+    },
+    {
+      "id": "frame_zootopia_ref_1760_6",
+      "file": "ref_1760_6.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1760_6.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 7954,
+      "sha256": "18a514d167891be8da51648ccc606904da3757aff8ec5e916993802870347a15"
+    },
+    {
+      "id": "frame_zootopia_ref_1760_7",
+      "file": "ref_1760_7.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1760_7.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 8066,
+      "sha256": "e8aba622e95e90fe255eb7b1fc3c21837ec066e3633104cd81ada3eb5413afe5"
+    },
+    {
+      "id": "frame_zootopia_ref_1760_8",
+      "file": "ref_1760_8.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1760_8.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 8050,
+      "sha256": "18d683c87a01d9e95d02fe09b8dbade90f0c3aa434cf3fe2691c6ec8d3683318"
+    },
+    {
+      "id": "frame_zootopia_ref_1761_1",
+      "file": "ref_1761_1.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1761_1.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 8338,
+      "sha256": "5a84d0f6e868169ec7b0707d57148e72130a2a9df452d0064ea13b5c5857dde8"
+    },
+    {
+      "id": "frame_zootopia_ref_1761_10",
+      "file": "ref_1761_10.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1761_10.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 8012,
+      "sha256": "0894a9c7f4d8518c0ebdc1c8303a86bef2a68d9b18f012a927ca4df5eb990c5e"
+    },
+    {
+      "id": "frame_zootopia_ref_1761_11",
+      "file": "ref_1761_11.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1761_11.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 8932,
+      "sha256": "8f4a522f2004f6b5b9c9d7de71a3b810459deed2ff0e5f33b2eb0a33ee1bc0c3"
+    },
+    {
+      "id": "frame_zootopia_ref_1761_12",
+      "file": "ref_1761_12.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1761_12.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6722,
+      "sha256": "913f832b6d5b090870ee3be3604cb4bea6c15132c673564e2e93041b2f323668"
+    },
+    {
+      "id": "frame_zootopia_ref_1761_13",
+      "file": "ref_1761_13.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1761_13.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6870,
+      "sha256": "673067ba3a62de87e4ec09ab087abd2bafeaac26f0fbeaacb9172ff078b17d5e"
+    },
+    {
+      "id": "frame_zootopia_ref_1761_14",
+      "file": "ref_1761_14.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1761_14.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6406,
+      "sha256": "6dd0b0a6d307012d9364973d920c3cdf989e4e03aac7de45642bcd60198c6b35"
+    },
+    {
+      "id": "frame_zootopia_ref_1761_18",
+      "file": "ref_1761_18.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1761_18.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 7744,
+      "sha256": "ff2d4bfeb597095cd15d880f7d62ba792b3f3cc26942a31c2605843b3f0783b9"
+    },
+    {
+      "id": "frame_zootopia_ref_1761_19",
+      "file": "ref_1761_19.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1761_19.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 7352,
+      "sha256": "69b178ce352fe7772b7bacd338c778a6b6ae421ef4794546fad1d0c5a196e1fb"
+    },
+    {
+      "id": "frame_zootopia_ref_1761_2",
+      "file": "ref_1761_2.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1761_2.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 8264,
+      "sha256": "f99edf0ebcf8ea9567c909f0c2caf667a733b92a4de8587d8b1b8ece5a0c9ebe"
+    },
+    {
+      "id": "frame_zootopia_ref_1761_3",
+      "file": "ref_1761_3.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1761_3.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 8310,
+      "sha256": "daa7b617adb7b838bfb2fef5afe32b743f59ea00ac25bf42a3ae227b8cd9c622"
+    },
+    {
+      "id": "frame_zootopia_ref_1761_38",
+      "file": "ref_1761_38.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1761_38.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 9322,
+      "sha256": "5b2496f7e32880d805dba12b5c5ce959a9f6ce53f418fafdc90de020c0480312"
+    },
+    {
+      "id": "frame_zootopia_ref_1761_39",
+      "file": "ref_1761_39.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1761_39.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 9288,
+      "sha256": "61aec2c924376afe969769b39581f14fd15c28c340de4f46f9d2e2fb10f7af77"
+    },
+    {
+      "id": "frame_zootopia_ref_1761_4",
+      "file": "ref_1761_4.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1761_4.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 7436,
+      "sha256": "e73f016a0d34cb43077982c28acb20c76a8c6681af83bf7c8e1a65b849f7fd38"
+    },
+    {
+      "id": "frame_zootopia_ref_1761_40",
+      "file": "ref_1761_40.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1761_40.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 8638,
+      "sha256": "7d4930a59e6babf23c3f79930c843a505fd991bd11625d4e088bef1b56515dc0"
+    },
+    {
+      "id": "frame_zootopia_ref_1761_41",
+      "file": "ref_1761_41.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1761_41.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 8704,
+      "sha256": "a50f60350174fb4e666d764aafa6e1067792b8210533b4d289dc20c2c652e462"
+    },
+    {
+      "id": "frame_zootopia_ref_1761_42",
+      "file": "ref_1761_42.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1761_42.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 9938,
+      "sha256": "4378afe5a6894a620d85f2c4fd484885e2e41b7fbff9a3a72a0f5756093cf85d"
+    },
+    {
+      "id": "frame_zootopia_ref_1761_43",
+      "file": "ref_1761_43.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1761_43.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 9938,
+      "sha256": "88160a94bbd302d397e2fa0c745aecefc9ec8f52e33414412856710816b41fca"
+    },
+    {
+      "id": "frame_zootopia_ref_1761_44",
+      "file": "ref_1761_44.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1761_44.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 11154,
+      "sha256": "607cd0d564583b02082062b8452d6e4f5b42ad252c53c86b2b1d31d24763f430"
+    },
+    {
+      "id": "frame_zootopia_ref_1761_45",
+      "file": "ref_1761_45.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1761_45.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 10676,
+      "sha256": "745483367433d155f89d7340bbf0a41257a9af97a2ef6eb80add6e903079dc26"
+    },
+    {
+      "id": "frame_zootopia_ref_1761_46",
+      "file": "ref_1761_46.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1761_46.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 10244,
+      "sha256": "8d749b922a620786ca378f7fe8c60f50f25a589405aaaa7628a2f4f42e4bd163"
+    },
+    {
+      "id": "frame_zootopia_ref_1761_5",
+      "file": "ref_1761_5.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1761_5.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 7816,
+      "sha256": "58b52a5bf321b7a5acbd67ba7d8fc3a0bc126a7b219f62804181362df7f6fad6"
+    },
+    {
+      "id": "frame_zootopia_ref_1761_6",
+      "file": "ref_1761_6.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1761_6.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 7890,
+      "sha256": "30981c79c6f646904544cf5a265c2ebfcca3085204e38c462ec9a2cf94f4608a"
+    },
+    {
+      "id": "frame_zootopia_ref_1761_7",
+      "file": "ref_1761_7.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1761_7.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 7840,
+      "sha256": "6aa214f0e8439831b9914d2b9782f099ce1cf461e401f30f076f932087cbea86"
+    },
+    {
+      "id": "frame_zootopia_ref_1761_8",
+      "file": "ref_1761_8.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1761_8.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 7874,
+      "sha256": "430d9c1acb35413af2efc632a579700ac162f879fe203db2cb965f96b57b5a15"
+    },
+    {
+      "id": "frame_zootopia_ref_1762_1",
+      "file": "ref_1762_1.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1762_1.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6392,
+      "sha256": "cbb13e0f048df2e1f7488223e5bff76a0c42c04943b98b1d1824221e3096e45c"
+    },
+    {
+      "id": "frame_zootopia_ref_1762_10",
+      "file": "ref_1762_10.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1762_10.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6688,
+      "sha256": "d0005d15e64f347fc5b638440e1ecd68394e5ef8df3e7e1268410aca40187374"
+    },
+    {
+      "id": "frame_zootopia_ref_1762_11",
+      "file": "ref_1762_11.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1762_11.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4662,
+      "sha256": "1a4291dc2a06da80aceea68f14510da51cbb2f7d7ee31539952ef798cff6bec5"
+    },
+    {
+      "id": "frame_zootopia_ref_1762_12",
+      "file": "ref_1762_12.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1762_12.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5060,
+      "sha256": "cd312dbc93e2b1176cf69aa07bc6e5f174e9525d6c0d4cecb569137f73471440"
+    },
+    {
+      "id": "frame_zootopia_ref_1762_13",
+      "file": "ref_1762_13.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1762_13.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6076,
+      "sha256": "d95aa9c535448c63c6df45956787624cbf6d1ec274ef8046ba62798bc5e9b524"
+    },
+    {
+      "id": "frame_zootopia_ref_1762_14",
+      "file": "ref_1762_14.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1762_14.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5576,
+      "sha256": "c8857754391f3e51fedcf9146050b2c3a7d98647ed4055764ddfaadf780ee3b0"
+    },
+    {
+      "id": "frame_zootopia_ref_1762_18",
+      "file": "ref_1762_18.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1762_18.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5094,
+      "sha256": "694116660151e10f9fb84ba0f3f2e10ed1652ffd76cb76263bc8c291396f2e2e"
+    },
+    {
+      "id": "frame_zootopia_ref_1762_19",
+      "file": "ref_1762_19.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1762_19.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5318,
+      "sha256": "c587e5420c51af77aee3c3a0cc3b3603738026cd979fb0785192e9a1559bd57f"
+    },
+    {
+      "id": "frame_zootopia_ref_1762_2",
+      "file": "ref_1762_2.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1762_2.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6176,
+      "sha256": "0400d4ec9f111864918a1b3304f650e935e46614886834aeb0a33997dad56706"
+    },
+    {
+      "id": "frame_zootopia_ref_1762_3",
+      "file": "ref_1762_3.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1762_3.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6272,
+      "sha256": "660d866577b2f795ab8bd6be5494b36d481f0770720d4b3d64d36eb5b4a1d5e8"
+    },
+    {
+      "id": "frame_zootopia_ref_1762_38",
+      "file": "ref_1762_38.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1762_38.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 7116,
+      "sha256": "3b741917a1db7c8959ffc23242f5a4f17ecd67055741ae04b0484f1354204c49"
+    },
+    {
+      "id": "frame_zootopia_ref_1762_39",
+      "file": "ref_1762_39.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1762_39.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6870,
+      "sha256": "bb239a7032df7c4f4545df6f0e17d521ead0b823f6d5bd376eb25bfa11c9195d"
+    },
+    {
+      "id": "frame_zootopia_ref_1762_4",
+      "file": "ref_1762_4.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1762_4.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6438,
+      "sha256": "743799acc000d18733afe002dd50054c4670bc51b7bd14432584818b2545bc4d"
+    },
+    {
+      "id": "frame_zootopia_ref_1762_40",
+      "file": "ref_1762_40.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1762_40.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6298,
+      "sha256": "5d587308e40b888d95f3b3fea6bff9fc2e644ccea7335589e3ea40227530a189"
+    },
+    {
+      "id": "frame_zootopia_ref_1762_41",
+      "file": "ref_1762_41.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1762_41.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6548,
+      "sha256": "5ef594ea8013d2641025286343d53f986071be0194e3ac21262965ba54e68ff2"
+    },
+    {
+      "id": "frame_zootopia_ref_1762_42",
+      "file": "ref_1762_42.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1762_42.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5672,
+      "sha256": "392700fb1bccaba6837484c708b16ac8ffef33ab650e4ab8667275c4e512c5a1"
+    },
+    {
+      "id": "frame_zootopia_ref_1762_43",
+      "file": "ref_1762_43.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1762_43.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6458,
+      "sha256": "5bd6462473fa80b8b7687488526f6b2fcb3cbb4404bfbe32f71a82966c8d963e"
+    },
+    {
+      "id": "frame_zootopia_ref_1762_44",
+      "file": "ref_1762_44.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1762_44.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6276,
+      "sha256": "c4c928cb2b77529842faff0bd7c3fb1826c7cb334f9a65fef3810a9fdaf3380e"
+    },
+    {
+      "id": "frame_zootopia_ref_1762_45",
+      "file": "ref_1762_45.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1762_45.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5660,
+      "sha256": "0996309c771a5cfb66c848138f0d72cd959fcddb5dd11c9f1f6bda3e112c2bfb"
+    },
+    {
+      "id": "frame_zootopia_ref_1762_46",
+      "file": "ref_1762_46.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1762_46.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5978,
+      "sha256": "e1f1b369bce5f03e811d7b7abbcc519def218d72db68faf457c17bedc4f09c85"
+    },
+    {
+      "id": "frame_zootopia_ref_1762_5",
+      "file": "ref_1762_5.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1762_5.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5832,
+      "sha256": "6241205a8a9564073f72e553893b0ae1268fd7cf6c10b653c43a757e41fa5931"
+    },
+    {
+      "id": "frame_zootopia_ref_1762_6",
+      "file": "ref_1762_6.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1762_6.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5694,
+      "sha256": "8124dca496b82da516cd56ef695b6f3b37662d6eea807133b5f0a3a24461bd70"
+    },
+    {
+      "id": "frame_zootopia_ref_1762_7",
+      "file": "ref_1762_7.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1762_7.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5734,
+      "sha256": "ed2ef1286ad31252553c5ff8489383363679575d6d23a95ff65d1f258c00230e"
+    },
+    {
+      "id": "frame_zootopia_ref_1762_8",
+      "file": "ref_1762_8.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/zootopia/ref_1762_8.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5708,
+      "sha256": "7a196faf53fe899c7e343965097d62e6acd45f2aa719b66e9a88e8c584b986e3"
+    }
+  ]
+}

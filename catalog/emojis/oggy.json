@@ -1,0 +1,108 @@
+{
+  "schema_version": 1,
+  "kind": "emojis",
+  "id": "oggy",
+  "title": "Oggy",
+  "items": [
+    {
+      "id": "emoji_oggy_01",
+      "file": "e_01.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/oggy/e_01.webp",
+      "width": 512,
+      "height": 512,
+      "animated": false,
+      "bytes": 11900,
+      "sha256": "149794a51c3bb4f509d707379b4bad51534ac7b30a22869894adc8cf99dd933d"
+    },
+    {
+      "id": "emoji_oggy_02",
+      "file": "e_02.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/oggy/e_02.webp",
+      "width": 512,
+      "height": 512,
+      "animated": false,
+      "bytes": 14190,
+      "sha256": "5fa66100d3833cbea6aea6eb6b6c967e2e187aa42907cb4a88307114e97f6aaf"
+    },
+    {
+      "id": "emoji_oggy_03",
+      "file": "e_03.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/oggy/e_03.webp",
+      "width": 512,
+      "height": 512,
+      "animated": false,
+      "bytes": 14252,
+      "sha256": "23a8d2a84e048c5baa6f26796dc67792564c2912aea363a152d3c0eccde4f294"
+    },
+    {
+      "id": "emoji_oggy_04",
+      "file": "e_04.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/oggy/e_04.webp",
+      "width": 512,
+      "height": 512,
+      "animated": false,
+      "bytes": 9880,
+      "sha256": "d15d753678ffc347647fe26391dcf55509c87a174dac8d33c5ec189cfa3b827b"
+    },
+    {
+      "id": "emoji_oggy_05",
+      "file": "e_05.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/oggy/e_05.webp",
+      "width": 512,
+      "height": 512,
+      "animated": false,
+      "bytes": 16776,
+      "sha256": "2efa84877ad40ac9dc798784c19a3b417bf57e29fbb0c948a1f233ee9de76a96"
+    },
+    {
+      "id": "emoji_oggy_06",
+      "file": "e_06.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/oggy/e_06.webp",
+      "width": 512,
+      "height": 512,
+      "animated": false,
+      "bytes": 15950,
+      "sha256": "664177f0e90ab1261665a273555dfa9863f74637ce4fb4ad56b2a05e21296f59"
+    },
+    {
+      "id": "emoji_oggy_07",
+      "file": "e_07.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/oggy/e_07.webp",
+      "width": 512,
+      "height": 512,
+      "animated": false,
+      "bytes": 12730,
+      "sha256": "b5260ea33b37da964bfb54b5b96950fdd797151904bffa8616f18b0b7a4718ed"
+    },
+    {
+      "id": "emoji_oggy_08",
+      "file": "e_08.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/oggy/e_08.webp",
+      "width": 512,
+      "height": 512,
+      "animated": false,
+      "bytes": 23946,
+      "sha256": "f4cf50701fe3e648961f55ca62856c70424e428c5f39fa42951b9297c8619a27"
+    },
+    {
+      "id": "emoji_oggy_09",
+      "file": "e_09.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/oggy/e_09.webp",
+      "width": 512,
+      "height": 512,
+      "animated": false,
+      "bytes": 27632,
+      "sha256": "587588a7e4e77f069a1f089243c18297c48165d69564d396e13eeed7f007ef64"
+    },
+    {
+      "id": "emoji_oggy_10",
+      "file": "e_10.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/oggy/e_10.webp",
+      "width": 512,
+      "height": 512,
+      "animated": false,
+      "bytes": 10238,
+      "sha256": "318c1aafd30eb6ab97cb8f8a831c7593221c532f999edda1c8f3e5fa5faf41ea"
+    }
+  ]
+}

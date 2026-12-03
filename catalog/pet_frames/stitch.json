@@ -1,0 +1,728 @@
+{
+  "schema_version": 1,
+  "kind": "pet_frames",
+  "id": "stitch",
+  "title": "Stitch",
+  "items": [
+    {
+      "id": "frame_stitch_ref_1176_1",
+      "file": "ref_1176_1.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/stitch/ref_1176_1.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6550,
+      "sha256": "ec3d5271e3633244efac03e394849a07efc480f4dab3b8f9093d67055ffb02b4"
+    },
+    {
+      "id": "frame_stitch_ref_1176_10",
+      "file": "ref_1176_10.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/stitch/ref_1176_10.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6586,
+      "sha256": "41d6d5bc1bc3b1e794c486c024476bc572f22d3b8c75b6d7fcc1f2ef457ee70a"
+    },
+    {
+      "id": "frame_stitch_ref_1176_11",
+      "file": "ref_1176_11.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/stitch/ref_1176_11.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6342,
+      "sha256": "4dd31cdeb45016532d4d3a18bb4a4a1353f0454b4b9507b616ff4d54619de250"
+    },
+    {
+      "id": "frame_stitch_ref_1176_12",
+      "file": "ref_1176_12.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/stitch/ref_1176_12.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5952,
+      "sha256": "863aa4deadbbe155b24391c8eb3b052cc863edbd789d54b5f67f861a85a85b6e"
+    },
+    {
+      "id": "frame_stitch_ref_1176_13",
+      "file": "ref_1176_13.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/stitch/ref_1176_13.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5680,
+      "sha256": "6d4c414787bb01d60be5802be760d015113256dd821a464c4e49b21aeac29207"
+    },
+    {
+      "id": "frame_stitch_ref_1176_14",
+      "file": "ref_1176_14.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/stitch/ref_1176_14.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5996,
+      "sha256": "ba0bc88aeadedbb6666cc3c151c23938f5143cdb68dc2b922433241d154658cd"
+    },
+    {
+      "id": "frame_stitch_ref_1176_18",
+      "file": "ref_1176_18.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/stitch/ref_1176_18.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5570,
+      "sha256": "54ea8f6cf2db8a28f52d5a3afa2f9b98cd1996af4fe8eb2381acd5dae016c3f5"
+    },
+    {
+      "id": "frame_stitch_ref_1176_19",
+      "file": "ref_1176_19.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/stitch/ref_1176_19.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6228,
+      "sha256": "f899dabb68128c81a267fc99a8369bbf74c7ab84083c60324f817286b708d1d9"
+    },
+    {
+      "id": "frame_stitch_ref_1176_2",
+      "file": "ref_1176_2.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/stitch/ref_1176_2.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6636,
+      "sha256": "7b5db47706203440d547b0271217f18ea2f5e90d2663ba6215d0f79bc8ad1f36"
+    },
+    {
+      "id": "frame_stitch_ref_1176_3",
+      "file": "ref_1176_3.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/stitch/ref_1176_3.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6206,
+      "sha256": "319a1e7ad6b293d1d98e22393775586ee3366f14710ace76376547a44f497588"
+    },
+    {
+      "id": "frame_stitch_ref_1176_38",
+      "file": "ref_1176_38.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/stitch/ref_1176_38.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6488,
+      "sha256": "d7e5f36a95d73c034573320584b3be3f888ee939642706c7656c5804b83a5bc0"
+    },
+    {
+      "id": "frame_stitch_ref_1176_39",
+      "file": "ref_1176_39.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/stitch/ref_1176_39.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6338,
+      "sha256": "37eafab30c06648731e2d5748b62d3da1b15b2aa72f73db519e83b7fee638bf2"
+    },
+    {
+      "id": "frame_stitch_ref_1176_4",
+      "file": "ref_1176_4.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/stitch/ref_1176_4.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6716,
+      "sha256": "c6331222a7b4367e1702d230a28c17f669c1a6044bb204c92fce5c245a1fe389"
+    },
+    {
+      "id": "frame_stitch_ref_1176_40",
+      "file": "ref_1176_40.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/stitch/ref_1176_40.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6260,
+      "sha256": "282de462393ed90fdfb683e28ede76f2285a9cbed07d99320a40a99c031b16d8"
+    },
+    {
+      "id": "frame_stitch_ref_1176_41",
+      "file": "ref_1176_41.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/stitch/ref_1176_41.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 7200,
+      "sha256": "d70f71e0ef4778256f51a63bf8fa0ad0a7059c0992cf560ffaeaea25b09a5f84"
+    },
+    {
+      "id": "frame_stitch_ref_1176_42",
+      "file": "ref_1176_42.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/stitch/ref_1176_42.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6550,
+      "sha256": "290a2d53c1cde20b8b68b0f73719c3732c4b6694d1bef37616e89c6d3a0b4c70"
+    },
+    {
+      "id": "frame_stitch_ref_1176_43",
+      "file": "ref_1176_43.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/stitch/ref_1176_43.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6768,
+      "sha256": "591923047789845906967b211c15b31bf48964e31ad641b1d423051338679310"
+    },
+    {
+      "id": "frame_stitch_ref_1176_44",
+      "file": "ref_1176_44.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/stitch/ref_1176_44.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6966,
+      "sha256": "75f7a5b26150f07640f4927e93305f2bcb4e840504dfc3777b6fede686574335"
+    },
+    {
+      "id": "frame_stitch_ref_1176_45",
+      "file": "ref_1176_45.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/stitch/ref_1176_45.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6664,
+      "sha256": "f63df93d7b0a2fe64488fab4f2ed941ca5ef93bdd50b98547633f1f50a191f04"
+    },
+    {
+      "id": "frame_stitch_ref_1176_46",
+      "file": "ref_1176_46.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/stitch/ref_1176_46.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5626,
+      "sha256": "7d8d4e201959f65a1afe277b76ab34ebfde93cae8fa053f453215d1327421b5e"
+    },
+    {
+      "id": "frame_stitch_ref_1176_5",
+      "file": "ref_1176_5.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/stitch/ref_1176_5.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6958,
+      "sha256": "2b503817fed13e0c4aa7fcd5592c87c61072950784af499c11cbc322ecd3fca7"
+    },
+    {
+      "id": "frame_stitch_ref_1176_6",
+      "file": "ref_1176_6.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/stitch/ref_1176_6.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 7254,
+      "sha256": "c23b1f3d74882e3347ffa0250dafd2c5df8aee226eda99ec2541492dbf59b540"
+    },
+    {
+      "id": "frame_stitch_ref_1176_7",
+      "file": "ref_1176_7.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/stitch/ref_1176_7.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 7114,
+      "sha256": "31cf63ea1e9ad1f9e90eaf329b189b9647a661f1a06842bfdd41ae82405d8565"
+    },
+    {
+      "id": "frame_stitch_ref_1176_8",
+      "file": "ref_1176_8.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/stitch/ref_1176_8.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 7188,
+      "sha256": "7b656175d71e16d3ddeba256107a253ed587042b8e5bff70552b06efb62f154d"
+    },
+    {
+      "id": "frame_stitch_ref_1177_1",
+      "file": "ref_1177_1.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/stitch/ref_1177_1.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5648,
+      "sha256": "a18e5e1f2d97156b00a61110930ae90b62574c14712e474052bf9a9f906f9a29"
+    },
+    {
+      "id": "frame_stitch_ref_1177_10",
+      "file": "ref_1177_10.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/stitch/ref_1177_10.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5626,
+      "sha256": "dc5bc6595380280373631c1ed215163c2ea7b496056b346c0d506785b3c3e7e5"
+    },
+    {
+      "id": "frame_stitch_ref_1177_11",
+      "file": "ref_1177_11.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/stitch/ref_1177_11.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5590,
+      "sha256": "884944776dab86eb64978fe34472992b7045e0e9442d42f2e59693d62545f393"
+    },
+    {
+      "id": "frame_stitch_ref_1177_12",
+      "file": "ref_1177_12.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/stitch/ref_1177_12.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4494,
+      "sha256": "bcdc95e689aab32d3f8bd935f9fc9f6ee18eba0dab0f3bffa3f098287d085935"
+    },
+    {
+      "id": "frame_stitch_ref_1177_13",
+      "file": "ref_1177_13.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/stitch/ref_1177_13.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4816,
+      "sha256": "a878156b7712b8e34b83d45743d32943ce01e7a52f2e883b3bb02bd6a00f40d2"
+    },
+    {
+      "id": "frame_stitch_ref_1177_14",
+      "file": "ref_1177_14.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/stitch/ref_1177_14.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 4638,
+      "sha256": "2ec2398186d6388f557819175d189aa0f8bf7aca170dd9dacb093f83c6957c20"
+    },
+    {
+      "id": "frame_stitch_ref_1177_18",
+      "file": "ref_1177_18.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/stitch/ref_1177_18.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5388,
+      "sha256": "f08b23209db147f77749e241a7f1303cd78ad7da28e6b7d28ae23c6460498acf"
+    },
+    {
+      "id": "frame_stitch_ref_1177_19",
+      "file": "ref_1177_19.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/stitch/ref_1177_19.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5536,
+      "sha256": "5d04a27e43d2d3bc23d55b20176df15276322f58b713fa65d9942cc2ffcab84d"
+    },
+    {
+      "id": "frame_stitch_ref_1177_2",
+      "file": "ref_1177_2.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/stitch/ref_1177_2.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5758,
+      "sha256": "2d708f76f593c98ed35e5abd111cfe938eb85ccc199970378f1549d91a5c1a12"
+    },
+    {
+      "id": "frame_stitch_ref_1177_3",
+      "file": "ref_1177_3.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/stitch/ref_1177_3.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5448,
+      "sha256": "18b6ec1fe8dc5b88618e1442c41e30e4820476146505a0fa215e4a50f7619dd0"
+    },
+    {
+      "id": "frame_stitch_ref_1177_38",
+      "file": "ref_1177_38.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/stitch/ref_1177_38.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 7074,
+      "sha256": "759c99c6ad43306daaa4198736a8bacc4e7ad30fda6203b1373f721902df8ff2"
+    },
+    {
+      "id": "frame_stitch_ref_1177_39",
+      "file": "ref_1177_39.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/stitch/ref_1177_39.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5992,
+      "sha256": "28a5b7e0be35ccef3fa2eb35d11a9fefe8450e39a687cc3109f7251270d34bad"
+    },
+    {
+      "id": "frame_stitch_ref_1177_4",
+      "file": "ref_1177_4.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/stitch/ref_1177_4.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5742,
+      "sha256": "f9558f52cd35ef8477bd5536b8945e4686461d10640769d5125d74e8f7e286f3"
+    },
+    {
+      "id": "frame_stitch_ref_1177_40",
+      "file": "ref_1177_40.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/stitch/ref_1177_40.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5410,
+      "sha256": "7b0c36361eefcc9ee282a39955b98819d710f12139d513581e89a180ec410af6"
+    },
+    {
+      "id": "frame_stitch_ref_1177_41",
+      "file": "ref_1177_41.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/stitch/ref_1177_41.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6040,
+      "sha256": "8b9e3cd2598b5bb5a5bdb58f1e08c19cb79034da35501bdfe3b7e576e7080376"
+    },
+    {
+      "id": "frame_stitch_ref_1177_42",
+      "file": "ref_1177_42.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/stitch/ref_1177_42.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6046,
+      "sha256": "152891687326430e1946d622d2e36252d14254b353be0e49120313dd055e396a"
+    },
+    {
+      "id": "frame_stitch_ref_1177_43",
+      "file": "ref_1177_43.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/stitch/ref_1177_43.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5694,
+      "sha256": "582f4c3e5eeafe4d28c4ff0f82bb8e1b487e958feaf18e0dee8036c14b4e9e77"
+    },
+    {
+      "id": "frame_stitch_ref_1177_44",
+      "file": "ref_1177_44.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/stitch/ref_1177_44.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5762,
+      "sha256": "dc08a478cc371966890445fe2bf6ede87e7ce29ddf13dedbdc29de856fc53df4"
+    },
+    {
+      "id": "frame_stitch_ref_1177_45",
+      "file": "ref_1177_45.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/stitch/ref_1177_45.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5384,
+      "sha256": "9ac2a4c9ed891715974ec0f91b577e1d502c5e1b49bea52e93cd84217e4585b1"
+    },
+    {
+      "id": "frame_stitch_ref_1177_46",
+      "file": "ref_1177_46.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/stitch/ref_1177_46.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 178,
+      "sha256": "f7239aa23643ce2304610033ef58d72829acc5f44ebd3a2d8de57524959d0143"
+    },
+    {
+      "id": "frame_stitch_ref_1177_5",
+      "file": "ref_1177_5.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/stitch/ref_1177_5.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5068,
+      "sha256": "72cd78ad3ba8bc62a412f554e94a16f46e5da777708b0dee1c58ef8e08f7889e"
+    },
+    {
+      "id": "frame_stitch_ref_1177_6",
+      "file": "ref_1177_6.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/stitch/ref_1177_6.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5222,
+      "sha256": "8ff2736f5efc3e4bfe3c227a917d52ca0dbc932162dcd6ed17d38a681b1c36e8"
+    },
+    {
+      "id": "frame_stitch_ref_1177_7",
+      "file": "ref_1177_7.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/stitch/ref_1177_7.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5270,
+      "sha256": "b7fc34888c01c95c7e35ec91f0c61476e9cdb2131440c724e1254fb1c82311c9"
+    },
+    {
+      "id": "frame_stitch_ref_1177_8",
+      "file": "ref_1177_8.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/stitch/ref_1177_8.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5306,
+      "sha256": "568d7c840976b6aa991c66ca54173ee33686800bcb366a13cc8334a36e341f77"
+    },
+    {
+      "id": "frame_stitch_ref_1179_1",
+      "file": "ref_1179_1.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/stitch/ref_1179_1.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 9028,
+      "sha256": "4af6553f0abfef99a8fcd095fc70527ffde8b0a1397334ed26301870118c84e9"
+    },
+    {
+      "id": "frame_stitch_ref_1179_10",
+      "file": "ref_1179_10.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/stitch/ref_1179_10.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 9108,
+      "sha256": "5cb385a43e0c7d1f175ecdf60ef4dab66f36e7fa21738f5e204d409de3c2995a"
+    },
+    {
+      "id": "frame_stitch_ref_1179_11",
+      "file": "ref_1179_11.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/stitch/ref_1179_11.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 7282,
+      "sha256": "0398407de87cbc1ec6b5a28ff22249ca392b3afa0ab83b93aece6d436c6ce339"
+    },
+    {
+      "id": "frame_stitch_ref_1179_12",
+      "file": "ref_1179_12.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/stitch/ref_1179_12.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6966,
+      "sha256": "49524d4405f3de637f199801db8efa95c72fef7bf142da42b3f11214a34f75b6"
+    },
+    {
+      "id": "frame_stitch_ref_1179_13",
+      "file": "ref_1179_13.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/stitch/ref_1179_13.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6782,
+      "sha256": "9fbe43bea3f5ea5484aec4dfa5ff8de43c11626200569fdd5cd5e8c7ca746376"
+    },
+    {
+      "id": "frame_stitch_ref_1179_14",
+      "file": "ref_1179_14.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/stitch/ref_1179_14.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6680,
+      "sha256": "55650462a78a9d624ad608d02ec2edac8548a34c1c89f207a3025dd39283d430"
+    },
+    {
+      "id": "frame_stitch_ref_1179_18",
+      "file": "ref_1179_18.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/stitch/ref_1179_18.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 9604,
+      "sha256": "00fea3b226218e256b63e59c578b1ae8b38779d778f1f75461b90a8e7fdacf65"
+    },
+    {
+      "id": "frame_stitch_ref_1179_19",
+      "file": "ref_1179_19.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/stitch/ref_1179_19.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 8938,
+      "sha256": "9c7e5b14bde32bb9f388cae91cc335d85f8984a161af78b03c9f430d8f7c929b"
+    },
+    {
+      "id": "frame_stitch_ref_1179_2",
+      "file": "ref_1179_2.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/stitch/ref_1179_2.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 9094,
+      "sha256": "10b440354d4b75d9d0719eccc675aee1e20a5425b325aa7c311cd8d1a843e4f6"
+    },
+    {
+      "id": "frame_stitch_ref_1179_3",
+      "file": "ref_1179_3.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/stitch/ref_1179_3.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 9060,
+      "sha256": "4feb214314e4aee19ab0a8ee2af06039a273b9f6d6b1d3ec4610addb6a4417a5"
+    },
+    {
+      "id": "frame_stitch_ref_1179_38",
+      "file": "ref_1179_38.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/stitch/ref_1179_38.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 7562,
+      "sha256": "a8452ddc256f466cf37f3ed5db9742250c56a37fce6d83a41cdf0311ba013a36"
+    },
+    {
+      "id": "frame_stitch_ref_1179_39",
+      "file": "ref_1179_39.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/stitch/ref_1179_39.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 7546,
+      "sha256": "419edc38ac56b797bfd3c14b13a6e2fb15bd691798d64cf6d05555841764b129"
+    },
+    {
+      "id": "frame_stitch_ref_1179_4",
+      "file": "ref_1179_4.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/stitch/ref_1179_4.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 9088,
+      "sha256": "3af6fe2f0bae3ff0161dab494e22e7a374521c4ece9aa3abf42ce3845cf1d43b"
+    },
+    {
+      "id": "frame_stitch_ref_1179_40",
+      "file": "ref_1179_40.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/stitch/ref_1179_40.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 7632,
+      "sha256": "8ce9d8f69ddad86f13bbe5adf379cf422399a1d2a6a9301e144157f38363e1ee"
+    },
+    {
+      "id": "frame_stitch_ref_1179_41",
+      "file": "ref_1179_41.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/stitch/ref_1179_41.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 5880,
+      "sha256": "2286aaa9a5bf6ed6b3120bf9d8627aa2bcd95c883a1dd9a208b5ea86db6ccd9a"
+    },
+    {
+      "id": "frame_stitch_ref_1179_42",
+      "file": "ref_1179_42.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/stitch/ref_1179_42.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 7188,
+      "sha256": "a5c24777ec8d3c83e0ce7a440c2aad4e9f3f852ebfa8f469884f1d508b38ba81"
+    },
+    {
+      "id": "frame_stitch_ref_1179_43",
+      "file": "ref_1179_43.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/stitch/ref_1179_43.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6816,
+      "sha256": "d06a7778a308760331b82babb0d730ea24b7acc7ab8809100b3142ac42f35e38"
+    },
+    {
+      "id": "frame_stitch_ref_1179_44",
+      "file": "ref_1179_44.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/stitch/ref_1179_44.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 7132,
+      "sha256": "87d11f3bc6fd871d313fed33daeead0deedb02ad132e0502b91c8c5226170f7a"
+    },
+    {
+      "id": "frame_stitch_ref_1179_45",
+      "file": "ref_1179_45.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/stitch/ref_1179_45.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 7266,
+      "sha256": "8df42298f5a3b22a14255c3f458252e202d9472f2ef34073e8d9ec62e6696381"
+    },
+    {
+      "id": "frame_stitch_ref_1179_46",
+      "file": "ref_1179_46.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/stitch/ref_1179_46.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 6222,
+      "sha256": "23d9c93c81a92d187a670c9d067a647c3c3fdf863d975bacb6917599a2eb8fbb"
+    },
+    {
+      "id": "frame_stitch_ref_1179_5",
+      "file": "ref_1179_5.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/stitch/ref_1179_5.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 9702,
+      "sha256": "f3926f2a20e8312442c1e61cf32c552ca5262f34f577b36ad59c58932ece255f"
+    },
+    {
+      "id": "frame_stitch_ref_1179_6",
+      "file": "ref_1179_6.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/stitch/ref_1179_6.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 9346,
+      "sha256": "50885930148680a9a749b6a6bc2e41d62ed2a852f4bbd32f782e3473de67bfca"
+    },
+    {
+      "id": "frame_stitch_ref_1179_7",
+      "file": "ref_1179_7.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/stitch/ref_1179_7.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 9392,
+      "sha256": "eac04d65981de643a264bcb68edf96a524c463305ad6eed0bc93230e458f21f7"
+    },
+    {
+      "id": "frame_stitch_ref_1179_8",
+      "file": "ref_1179_8.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/pet_frames/stitch/ref_1179_8.webp",
+      "width": 192,
+      "height": 208,
+      "animated": false,
+      "bytes": 10242,
+      "sha256": "f57c132917476fa473cbc303e71666c66bf9f742dd85d447fa470b56530261b5"
+    }
+  ]
+}

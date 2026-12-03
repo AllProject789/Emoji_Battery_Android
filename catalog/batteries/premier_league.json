@@ -1,0 +1,158 @@
+{
+  "schema_version": 1,
+  "kind": "batteries",
+  "id": "premier_league",
+  "title": "Premier League",
+  "items": [
+    {
+      "id": "battery_premier_league_01",
+      "file": "b_01.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/premier_league/b_01.webp",
+      "width": 512,
+      "height": 512,
+      "animated": false,
+      "bytes": 3370,
+      "sha256": "ae1cff97b2487552302a36edfbb61f33e49725fdd79bf457381b27c1542edc7b"
+    },
+    {
+      "id": "battery_premier_league_02",
+      "file": "b_02.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/premier_league/b_02.webp",
+      "width": 512,
+      "height": 512,
+      "animated": false,
+      "bytes": 5010,
+      "sha256": "f0e44bae0ad38e8746f8f2710aad7e10914844dfecb5bf068c6d1b48fc814468"
+    },
+    {
+      "id": "battery_premier_league_03",
+      "file": "b_03.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/premier_league/b_03.webp",
+      "width": 512,
+      "height": 512,
+      "animated": false,
+      "bytes": 17126,
+      "sha256": "bc3cf2aef196fe87c2469727c02d46c1aa23dfbb541d7c7d3a5d569207cd2976"
+    },
+    {
+      "id": "battery_premier_league_04",
+      "file": "b_04.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/premier_league/b_04.webp",
+      "width": 512,
+      "height": 512,
+      "animated": false,
+      "bytes": 4612,
+      "sha256": "d7e83ad0818fc2d359fd6a1a0a5402c4d2fbe220c9ba4f2868f6b2552a953adb"
+    },
+    {
+      "id": "battery_premier_league_05",
+      "file": "b_05.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/premier_league/b_05.webp",
+      "width": 512,
+      "height": 512,
+      "animated": false,
+      "bytes": 13418,
+      "sha256": "94ca2e1cedf193a9e6a95e5e7ec0b2705d979d8accbe94902ad3df1760e7b2f4"
+    },
+    {
+      "id": "battery_premier_league_06",
+      "file": "b_06.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/premier_league/b_06.webp",
+      "width": 512,
+      "height": 512,
+      "animated": false,
+      "bytes": 12640,
+      "sha256": "4ef3d4b1efd6caf12d48cc7c6db9350185a45ab8b89262fa72494c7c3c845ea2"
+    },
+    {
+      "id": "battery_premier_league_07",
+      "file": "b_07.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/premier_league/b_07.webp",
+      "width": 512,
+      "height": 512,
+      "animated": false,
+      "bytes": 5422,
+      "sha256": "d06a7f3c94ab6d957cfa4f1029770d8b1f45269adb3cfb01dadb32986c3112e7"
+    },
+    {
+      "id": "battery_premier_league_08",
+      "file": "b_08.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/premier_league/b_08.webp",
+      "width": 512,
+      "height": 512,
+      "animated": false,
+      "bytes": 5184,
+      "sha256": "ce19b1f2b3fb1857c6dca25719f19d2ed40ae668710f31729f0d294ae02d09b0"
+    },
+    {
+      "id": "battery_premier_league_09",
+      "file": "b_09.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/premier_league/b_09.webp",
+      "width": 512,
+      "height": 512,
+      "animated": false,
+      "bytes": 4902,
+      "sha256": "ae1ceb05e4f7bffdd7bce9b7b34b8332b5b3a734e39ea50cfbac80cf1377b513"
+    },
+    {
+      "id": "battery_premier_league_10",
+      "file": "b_10.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/premier_league/b_10.webp",
+      "width": 512,
+      "height": 512,
+      "animated": false,
+      "bytes": 13342,
+      "sha256": "590cfccd8d39943b129efb3e82530947dbec864f45a929a4b4f3dcb9592c2c1f"
+    },
+    {
+      "id": "battery_premier_league_11",
+      "file": "b_11.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/premier_league/b_11.webp",
+      "width": 512,
+      "height": 512,
+      "animated": false,
+      "bytes": 6498,
+      "sha256": "2b1cd7b0f6094b9e92f61d54ca0a80227f471b1f5c0f76a3e9e0649c04952e70"
+    },
+    {
+      "id": "battery_premier_league_12",
+      "file": "b_12.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/premier_league/b_12.webp",
+      "width": 512,
+      "height": 512,
+      "animated": false,
+      "bytes": 10224,
+      "sha256": "168d37fd03404a669cfb39408523085fc846b193e97ed78043ff0b8450479d07"
+    },
+    {
+      "id": "battery_premier_league_13",
+      "file": "b_13.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/premier_league/b_13.webp",
+      "width": 512,
+      "height": 512,
+      "animated": false,
+      "bytes": 11632,
+      "sha256": "0ae151a47f3641a6fe6073e0f54d5bf7c24ad8b737b90af6e6016db869b36221"
+    },
+    {
+      "id": "battery_premier_league_14",
+      "file": "b_14.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/premier_league/b_14.webp",
+      "width": 512,
+      "height": 512,
+      "animated": false,
+      "bytes": 12256,
+      "sha256": "4f7f6b3da2a7fa531a8a5a2c2597446507bf39974a40b0bc93d52755c26b63ec"
+    },
+    {
+      "id": "battery_premier_league_15",
+      "file": "b_15.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/premier_league/b_15.webp",
+      "width": 512,
+      "height": 512,
+      "animated": false,
+      "bytes": 8590,
+      "sha256": "1938bceaabe70a1dfcb311a9f62925c12c4f5c2251c6764b03eaa2f91166f390"
+    }
+  ]
+}

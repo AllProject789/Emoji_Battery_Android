@@ -1,0 +1,108 @@
+{
+  "schema_version": 1,
+  "kind": "batteries",
+  "id": "loopy",
+  "title": "Loopy",
+  "items": [
+    {
+      "id": "battery_loopy_01",
+      "file": "b_01.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/loopy/b_01.webp",
+      "width": 512,
+      "height": 512,
+      "animated": false,
+      "bytes": 3628,
+      "sha256": "9ec16425e6b818d2c9b5aea602848c298fa8f98029abb54d8d94e7273ac2fcec"
+    },
+    {
+      "id": "battery_loopy_02",
+      "file": "b_02.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/loopy/b_02.webp",
+      "width": 512,
+      "height": 512,
+      "animated": false,
+      "bytes": 21468,
+      "sha256": "fabba63ac1060448de51b12d806d4e5aaa0f8d7e456e1cfa09f1178c863391dc"
+    },
+    {
+      "id": "battery_loopy_03",
+      "file": "b_03.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/loopy/b_03.webp",
+      "width": 512,
+      "height": 512,
+      "animated": false,
+      "bytes": 3000,
+      "sha256": "121d0a14f5bbd19597fe9331511ae73063381e671c0c6a1973ba9dee12239d36"
+    },
+    {
+      "id": "battery_loopy_04",
+      "file": "b_04.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/loopy/b_04.webp",
+      "width": 512,
+      "height": 512,
+      "animated": false,
+      "bytes": 4226,
+      "sha256": "cbe2fb98265e5f24b2f201757d695261e16250ff1b09797d307a42ee51d818c5"
+    },
+    {
+      "id": "battery_loopy_05",
+      "file": "b_05.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/loopy/b_05.webp",
+      "width": 512,
+      "height": 512,
+      "animated": false,
+      "bytes": 5016,
+      "sha256": "e8046106bfd9e9c6734642bd695a069fd0981611da3151978289e7ea302a2299"
+    },
+    {
+      "id": "battery_loopy_06",
+      "file": "b_06.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/loopy/b_06.webp",
+      "width": 512,
+      "height": 512,
+      "animated": false,
+      "bytes": 4664,
+      "sha256": "87c8becf1e9c77709452308c6e6f1ef51734d9de38fac99188c517e47f523b17"
+    },
+    {
+      "id": "battery_loopy_07",
+      "file": "b_07.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/loopy/b_07.webp",
+      "width": 512,
+      "height": 512,
+      "animated": false,
+      "bytes": 4430,
+      "sha256": "513bc2356f5a3a868e430312a09328c1528ef13aec57e6ee15a4d5afb3bf02f5"
+    },
+    {
+      "id": "battery_loopy_08",
+      "file": "b_08.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/loopy/b_08.webp",
+      "width": 512,
+      "height": 512,
+      "animated": false,
+      "bytes": 4380,
+      "sha256": "071417c0b9316a9daa1325d2e186cca36c13e4ec474b00e91fce5236906144c0"
+    },
+    {
+      "id": "battery_loopy_09",
+      "file": "b_09.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/loopy/b_09.webp",
+      "width": 512,
+      "height": 512,
+      "animated": false,
+      "bytes": 4234,
+      "sha256": "ca8bb154ce371c8cc1ba1cdffd3d6c651fbf92b1c93bedc30f8dcc3932c2fe49"
+    },
+    {
+      "id": "battery_loopy_10",
+      "file": "b_10.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/loopy/b_10.webp",
+      "width": 512,
+      "height": 512,
+      "animated": false,
+      "bytes": 2996,
+      "sha256": "164315ff2a3d9c76397aae4a620f99a3ff4d53d2b92616c0b12fb91d106680cd"
+    }
+  ]
+}

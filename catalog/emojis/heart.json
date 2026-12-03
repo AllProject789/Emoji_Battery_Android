@@ -1,0 +1,188 @@
+{
+  "schema_version": 1,
+  "kind": "emojis",
+  "id": "heart",
+  "title": "Heart",
+  "items": [
+    {
+      "id": "emoji_heart_01",
+      "file": "e_01.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/heart/e_01.webp",
+      "width": 512,
+      "height": 512,
+      "animated": false,
+      "bytes": 20562,
+      "sha256": "f4c61f75c4391adcdebaff8816bff2d1bc2ac596b172da4cdbb88b89561e550a"
+    },
+    {
+      "id": "emoji_heart_02",
+      "file": "e_02.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/heart/e_02.webp",
+      "width": 512,
+      "height": 512,
+      "animated": false,
+      "bytes": 19550,
+      "sha256": "7141a72797db7ae59eca40fc5eb81138ef17826881d1383af1bb695394b8c99e"
+    },
+    {
+      "id": "emoji_heart_03",
+      "file": "e_03.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/heart/e_03.webp",
+      "width": 512,
+      "height": 512,
+      "animated": false,
+      "bytes": 14708,
+      "sha256": "5f8cf2412a901f52dc578f355bd6b626009815da4d3de74abf879e61478fd251"
+    },
+    {
+      "id": "emoji_heart_04",
+      "file": "e_04.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/heart/e_04.webp",
+      "width": 512,
+      "height": 512,
+      "animated": false,
+      "bytes": 19224,
+      "sha256": "399513c623f396593bb08ad6b50912596dce887b9e1ad305b71d20ecfd699732"
+    },
+    {
+      "id": "emoji_heart_05",
+      "file": "e_05.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/heart/e_05.webp",
+      "width": 512,
+      "height": 512,
+      "animated": false,
+      "bytes": 27536,
+      "sha256": "de6b45a044cdeb214cdcfa198ceefed2055c3665cbc599c73a84bee5d947072a"
+    },
+    {
+      "id": "emoji_heart_06",
+      "file": "e_06.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/heart/e_06.webp",
+      "width": 512,
+      "height": 512,
+      "animated": false,
+      "bytes": 28306,
+      "sha256": "cf13085c35cfac864bcafbd3700fb1f4a085dcb28487c15401afe1b7d3c94069"
+    },
+    {
+      "id": "emoji_heart_07",
+      "file": "e_07.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/heart/e_07.webp",
+      "width": 512,
+      "height": 512,
+      "animated": false,
+      "bytes": 24098,
+      "sha256": "1c93b8c04c54a117b4ac75c018204a0c9bbe27619d2ee4090023bdd88582b6d7"
+    },
+    {
+      "id": "emoji_heart_08",
+      "file": "e_08.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/heart/e_08.webp",
+      "width": 512,
+      "height": 512,
+      "animated": false,
+      "bytes": 24594,
+      "sha256": "ed329d83c15b272acf5b43d284ba5c766bc21ca642d5d9b121bffcc82f6e56f6"
+    },
+    {
+      "id": "emoji_heart_09",
+      "file": "e_09.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/heart/e_09.webp",
+      "width": 512,
+      "height": 512,
+      "animated": false,
+      "bytes": 32694,
+      "sha256": "3271d01222620e228ebe15b391dad0a4a7684711b011151275779e8935355487"
+    },
+    {
+      "id": "emoji_heart_10",
+      "file": "e_10.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/heart/e_10.webp",
+      "width": 512,
+      "height": 512,
+      "animated": false,
+      "bytes": 25058,
+      "sha256": "b8f3fb715a27a42826b435c0253725400e047778b83b34992f1be4ee9e221c39"
+    },
+    {
+      "id": "emoji_heart_11",
+      "file": "e_11.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/heart/e_11.webp",
+      "width": 512,
+      "height": 512,
+      "animated": false,
+      "bytes": 26676,
+      "sha256": "a2c83ab16b5a660af72402c2abdf61bab980e5a4542613755b6a189a34bddfbd"
+    },
+    {
+      "id": "emoji_heart_12",
+      "file": "e_12.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/heart/e_12.webp",
+      "width": 512,
+      "height": 512,
+      "animated": false,
+      "bytes": 33756,
+      "sha256": "bbf493901d345519733c8fa6b7a1c71c3ca27579ad5a31d9660e62362708501f"
+    },
+    {
+      "id": "emoji_heart_13",
+      "file": "e_13.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/heart/e_13.webp",
+      "width": 512,
+      "height": 512,
+      "animated": false,
+      "bytes": 26590,
+      "sha256": "6ecf3ed88575014696c27f63defe2b13fdbb77b1427ce2658e1fc8fc51aad5b9"
+    },
+    {
+      "id": "emoji_heart_14",
+      "file": "e_14.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/heart/e_14.webp",
+      "width": 512,
+      "height": 512,
+      "animated": false,
+      "bytes": 33066,
+      "sha256": "d20f7a28e9f89451373323178c0cb8e1379d1d69d8ab3b7d9b941bfe83af543c"
+    },
+    {
+      "id": "emoji_heart_15",
+      "file": "e_15.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/heart/e_15.webp",
+      "width": 512,
+      "height": 512,
+      "animated": false,
+      "bytes": 21138,
+      "sha256": "f74cf2b44f4ecbc491f8d2e3de99aeba15e4d987725516ed77e292cbb683d69f"
+    },
+    {
+      "id": "emoji_heart_16",
+      "file": "e_16.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/heart/e_16.webp",
+      "width": 512,
+      "height": 512,
+      "animated": false,
+      "bytes": 27214,
+      "sha256": "0a68376c907ea0e7ca0460d6aa13fc3cb3f86b5fb59041c312f50a407558705d"
+    },
+    {
+      "id": "emoji_heart_17",
+      "file": "e_17.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/heart/e_17.webp",
+      "width": 512,
+      "height": 512,
+      "animated": false,
+      "bytes": 38942,
+      "sha256": "da841dd768ac19cfcdab3895c9a6adecf65a0aadad1e62969aa63da59e2ab4de"
+    },
+    {
+      "id": "emoji_heart_18",
+      "file": "e_18.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/heart/e_18.webp",
+      "width": 512,
+      "height": 512,
+      "animated": false,
+      "bytes": 38396,
+      "sha256": "204bb346371fa03238e9bdaa035e1f894570141be4e2439c0f0c8de5fa096175"
+    }
+  ]
+}

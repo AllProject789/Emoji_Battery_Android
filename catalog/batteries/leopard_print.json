@@ -1,0 +1,108 @@
+{
+  "schema_version": 1,
+  "kind": "batteries",
+  "id": "leopard_print",
+  "title": "Leopard Print",
+  "items": [
+    {
+      "id": "battery_leopard_print_01",
+      "file": "b_01.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/leopard_print/b_01.webp",
+      "width": 512,
+      "height": 512,
+      "animated": false,
+      "bytes": 13008,
+      "sha256": "fb02ac3c21d64e09600e08fa9a99b474ed7e5f832ea9dfaf2ebd4a03532f6f7a"
+    },
+    {
+      "id": "battery_leopard_print_02",
+      "file": "b_02.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/leopard_print/b_02.webp",
+      "width": 512,
+      "height": 512,
+      "animated": false,
+      "bytes": 7252,
+      "sha256": "5344403b39b9d625dbb6c4f624b946c94e13d3746f1677d17aa1859a07d8f888"
+    },
+    {
+      "id": "battery_leopard_print_03",
+      "file": "b_03.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/leopard_print/b_03.webp",
+      "width": 512,
+      "height": 512,
+      "animated": false,
+      "bytes": 9966,
+      "sha256": "138619537fa8e5113623cdf1f465e4bc149d6e3512a159d1ecd9fe1563c8a890"
+    },
+    {
+      "id": "battery_leopard_print_04",
+      "file": "b_04.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/leopard_print/b_04.webp",
+      "width": 512,
+      "height": 512,
+      "animated": false,
+      "bytes": 18978,
+      "sha256": "325bb16d4f67289564e75c7e5920d6735d3156bb72d661ad023f4192f3c0084f"
+    },
+    {
+      "id": "battery_leopard_print_05",
+      "file": "b_05.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/leopard_print/b_05.webp",
+      "width": 512,
+      "height": 512,
+      "animated": false,
+      "bytes": 9710,
+      "sha256": "0a3375ad0c9656b23191cf65618834810f38ff06bf82a7ed218eabd921883968"
+    },
+    {
+      "id": "battery_leopard_print_06",
+      "file": "b_06.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/leopard_print/b_06.webp",
+      "width": 512,
+      "height": 512,
+      "animated": false,
+      "bytes": 15464,
+      "sha256": "35f19ae91db7f0422946aeae22cb572fb3bf50289ca594069159511a1149f8c8"
+    },
+    {
+      "id": "battery_leopard_print_07",
+      "file": "b_07.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/leopard_print/b_07.webp",
+      "width": 512,
+      "height": 512,
+      "animated": false,
+      "bytes": 8154,
+      "sha256": "b4ba875c955390627fae6f4e26caa92eb1b51432f5c17a68eb9dade7b970f28b"
+    },
+    {
+      "id": "battery_leopard_print_08",
+      "file": "b_08.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/leopard_print/b_08.webp",
+      "width": 512,
+      "height": 512,
+      "animated": false,
+      "bytes": 7520,
+      "sha256": "fae79933ed6aef15bbb63efab5f1da59758b2193f84403059fcf687002eb24d8"
+    },
+    {
+      "id": "battery_leopard_print_09",
+      "file": "b_09.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/leopard_print/b_09.webp",
+      "width": 512,
+      "height": 512,
+      "animated": false,
+      "bytes": 21540,
+      "sha256": "d26fe3155dc4036ec27fcca0626cb0c4b10e4e220d979e8c9f15a7725c40b045"
+    },
+    {
+      "id": "battery_leopard_print_10",
+      "file": "b_10.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/leopard_print/b_10.webp",
+      "width": 512,
+      "height": 512,
+      "animated": false,
+      "bytes": 20206,
+      "sha256": "abea7c3de1e2d08f1319b9640d6a6d26c70eee5d842ecbae5219d956769201a5"
+    }
+  ]
+}

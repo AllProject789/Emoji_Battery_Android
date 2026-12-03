@@ -1,0 +1,108 @@
+{
+  "schema_version": 1,
+  "kind": "emojis",
+  "id": "marvel",
+  "title": "Marvel",
+  "items": [
+    {
+      "id": "emoji_marvel_01",
+      "file": "e_01.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/marvel/e_01.webp",
+      "width": 512,
+      "height": 512,
+      "animated": false,
+      "bytes": 12114,
+      "sha256": "14fcda3596b8e762d16807129e18ae32644796d05571e1aeb17ebeefbb2c7e62"
+    },
+    {
+      "id": "emoji_marvel_02",
+      "file": "e_02.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/marvel/e_02.webp",
+      "width": 512,
+      "height": 512,
+      "animated": false,
+      "bytes": 12000,
+      "sha256": "53a71b16de7e14f5559410676ea413178576c7a918b417123ba0a6bd8e005c5c"
+    },
+    {
+      "id": "emoji_marvel_03",
+      "file": "e_03.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/marvel/e_03.webp",
+      "width": 512,
+      "height": 512,
+      "animated": false,
+      "bytes": 13960,
+      "sha256": "d7574d56fdeed2e7d891a55e4593805771fdc38ca2cf951ef3e8cca2f7fc1ac5"
+    },
+    {
+      "id": "emoji_marvel_04",
+      "file": "e_04.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/marvel/e_04.webp",
+      "width": 512,
+      "height": 512,
+      "animated": false,
+      "bytes": 13490,
+      "sha256": "c8c79439acd275e1d467f07028dbc9e135abf62a1f800c7be20a1de67d9f0126"
+    },
+    {
+      "id": "emoji_marvel_05",
+      "file": "e_05.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/marvel/e_05.webp",
+      "width": 512,
+      "height": 512,
+      "animated": false,
+      "bytes": 11166,
+      "sha256": "d5030a4337861d6f6e4bd641deebe79b200aa87c716e3aa3b3077fdb7b30d6d2"
+    },
+    {
+      "id": "emoji_marvel_06",
+      "file": "e_06.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/marvel/e_06.webp",
+      "width": 512,
+      "height": 512,
+      "animated": false,
+      "bytes": 12078,
+      "sha256": "34731da6a9ac76ca2946daf067d6c5b758c725bc04fa64a81bfa7355894df4b5"
+    },
+    {
+      "id": "emoji_marvel_07",
+      "file": "e_07.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/marvel/e_07.webp",
+      "width": 512,
+      "height": 512,
+      "animated": false,
+      "bytes": 8526,
+      "sha256": "0e0ad02060600c35f9260c9402ba38d7ab8098fae4fd1528fa3f01189eb09f8c"
+    },
+    {
+      "id": "emoji_marvel_08",
+      "file": "e_08.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/marvel/e_08.webp",
+      "width": 512,
+      "height": 512,
+      "animated": false,
+      "bytes": 7494,
+      "sha256": "cf1c6b6a9f8045febfd27f45606407c2cc6a344f59b07448791a660fec5cc322"
+    },
+    {
+      "id": "emoji_marvel_09",
+      "file": "e_09.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/marvel/e_09.webp",
+      "width": 512,
+      "height": 512,
+      "animated": false,
+      "bytes": 7256,
+      "sha256": "64e3b4881b281aedd25f7d24e84893b220ef28a7feeef3f75a8d96073e4df9a7"
+    },
+    {
+      "id": "emoji_marvel_10",
+      "file": "e_10.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/marvel/e_10.webp",
+      "width": 512,
+      "height": 512,
+      "animated": false,
+      "bytes": 9176,
+      "sha256": "a8481b155912fbe8cf2e4a1942e940a7b17dee775b6efb0543ab102fec32619f"
+    }
+  ]
+}

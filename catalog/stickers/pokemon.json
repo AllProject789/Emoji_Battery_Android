@@ -1,0 +1,108 @@
+{
+  "schema_version": 1,
+  "kind": "stickers",
+  "id": "pokemon",
+  "title": "Pokemon",
+  "items": [
+    {
+      "id": "sticker_pokemon_01",
+      "file": "s_01.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/stickers/pokemon/s_01.webp",
+      "width": 120,
+      "height": 120,
+      "animated": true,
+      "bytes": 85576,
+      "sha256": "465c47e29b8be33068acd669a30cfb311fdc6de43eb151b5fba161df01d9ee57"
+    },
+    {
+      "id": "sticker_pokemon_02",
+      "file": "s_02.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/stickers/pokemon/s_02.webp",
+      "width": 119,
+      "height": 119,
+      "animated": true,
+      "bytes": 50864,
+      "sha256": "744da04a11b0a0c85738a00456bab025c33ead468ae2e1965e9de319585f95e5"
+    },
+    {
+      "id": "sticker_pokemon_03",
+      "file": "s_03.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/stickers/pokemon/s_03.webp",
+      "width": 119,
+      "height": 119,
+      "animated": true,
+      "bytes": 77224,
+      "sha256": "c62678f921f28700596700f0be4954a1bc1499be5d1cb02e354410efb627d712"
+    },
+    {
+      "id": "sticker_pokemon_04",
+      "file": "s_04.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/stickers/pokemon/s_04.webp",
+      "width": 119,
+      "height": 119,
+      "animated": true,
+      "bytes": 71666,
+      "sha256": "0f6d6f99658158aaf91eb0109d73fcad17963893e54e8227459f378399d51e44"
+    },
+    {
+      "id": "sticker_pokemon_05",
+      "file": "s_05.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/stickers/pokemon/s_05.webp",
+      "width": 119,
+      "height": 115,
+      "animated": true,
+      "bytes": 40960,
+      "sha256": "0c83b2742dbb0a5247a47da833e61857de54b106648484a8e2476fb5e8d7a086"
+    },
+    {
+      "id": "sticker_pokemon_06",
+      "file": "s_06.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/stickers/pokemon/s_06.webp",
+      "width": 119,
+      "height": 119,
+      "animated": true,
+      "bytes": 75332,
+      "sha256": "c866f931e5d0b261d18cf32f377dbba5cc2726a6ea2c8d51af8c8503ba41b035"
+    },
+    {
+      "id": "sticker_pokemon_07",
+      "file": "s_07.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/stickers/pokemon/s_07.webp",
+      "width": 119,
+      "height": 119,
+      "animated": true,
+      "bytes": 71144,
+      "sha256": "1a67ee24b59c65a7ac91ff47d4c5b8e8890e8b3cb3df7d2f1d69b9220a4bd97a"
+    },
+    {
+      "id": "sticker_pokemon_08",
+      "file": "s_08.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/stickers/pokemon/s_08.webp",
+      "width": 118,
+      "height": 118,
+      "animated": true,
+      "bytes": 29980,
+      "sha256": "13e1295121887ee9d3daed4add664bba4542329c6a943151464ad7695adb9938"
+    },
+    {
+      "id": "sticker_pokemon_09",
+      "file": "s_09.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/stickers/pokemon/s_09.webp",
+      "width": 160,
+      "height": 176,
+      "animated": true,
+      "bytes": 21984,
+      "sha256": "5e2281118b902c540f7af644ca279324eecf073534f7c1c35846a7b56ee1db5a"
+    },
+    {
+      "id": "sticker_pokemon_10",
+      "file": "s_10.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/stickers/pokemon/s_10.webp",
+      "width": 80,
+      "height": 80,
+      "animated": true,
+      "bytes": 36602,
+      "sha256": "aab52e99318eed5f87237a7956fd886b8edcbe65f6d068eafbb0794d52d22a04"
+    }
+  ]
+}

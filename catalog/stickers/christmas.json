@@ -1,0 +1,248 @@
+{
+  "schema_version": 1,
+  "kind": "stickers",
+  "id": "christmas",
+  "title": "Christmas",
+  "items": [
+    {
+      "id": "sticker_christmas_12",
+      "file": "s_12.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/stickers/christmas/s_12.webp",
+      "width": 109,
+      "height": 109,
+      "animated": true,
+      "bytes": 84314,
+      "sha256": "a088b3e215b3827f8b5708375e1ef00ecc52535952de65591ce9674ec4342823"
+    },
+    {
+      "id": "sticker_christmas_01",
+      "file": "s_01.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/stickers/christmas/s_01.webp",
+      "width": 110,
+      "height": 109,
+      "animated": true,
+      "bytes": 86182,
+      "sha256": "74f630bf874d1bdab5f26bbf3e401e12727e5138a4d35097b2697526fe217516"
+    },
+    {
+      "id": "sticker_christmas_21",
+      "file": "s_21.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/stickers/christmas/s_21.webp",
+      "width": 256,
+      "height": 256,
+      "animated": true,
+      "bytes": 257146,
+      "sha256": "d496807e4ddb70be2ab29392823ef6aa89f6433104fba4baf59c29537e475977"
+    },
+    {
+      "id": "sticker_christmas_04",
+      "file": "s_04.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/stickers/christmas/s_04.webp",
+      "width": 109,
+      "height": 109,
+      "animated": true,
+      "bytes": 72018,
+      "sha256": "4f9004f5af02686d87e4a0308bedb91e1f8871e32b48c03f4a18fbcba8ce08d1"
+    },
+    {
+      "id": "sticker_christmas_11",
+      "file": "s_11.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/stickers/christmas/s_11.webp",
+      "width": 109,
+      "height": 109,
+      "animated": true,
+      "bytes": 102272,
+      "sha256": "3c9eed4aa9d620672d09e2a5a24c59978d47493ccfd56a11186366affc309d0c"
+    },
+    {
+      "id": "sticker_christmas_16",
+      "file": "s_16.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/stickers/christmas/s_16.webp",
+      "width": 256,
+      "height": 256,
+      "animated": true,
+      "bytes": 280270,
+      "sha256": "8496a7c35c6575b1063f4bcb63066e252dd51fbd16e5f5787373cc398d7400cc"
+    },
+    {
+      "id": "sticker_christmas_13",
+      "file": "s_13.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/stickers/christmas/s_13.webp",
+      "width": 109,
+      "height": 109,
+      "animated": true,
+      "bytes": 93102,
+      "sha256": "54202f404d8575e1b90bb48cfafb1c0c684a5f66798a98900467d0f38b1a4d31"
+    },
+    {
+      "id": "sticker_christmas_08",
+      "file": "s_08.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/stickers/christmas/s_08.webp",
+      "width": 109,
+      "height": 109,
+      "animated": true,
+      "bytes": 110016,
+      "sha256": "423dbfe32584c61939c9ddcaef8fd876762d40b477f196d1db4b6b1e1617bbfc"
+    },
+    {
+      "id": "sticker_christmas_07",
+      "file": "s_07.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/stickers/christmas/s_07.webp",
+      "width": 109,
+      "height": 109,
+      "animated": true,
+      "bytes": 120926,
+      "sha256": "8961a1db47acf3dbae1504b08b6095f747770a0ee739dc2aee5f0f52cbb39d68"
+    },
+    {
+      "id": "sticker_christmas_14",
+      "file": "s_14.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/stickers/christmas/s_14.webp",
+      "width": 109,
+      "height": 109,
+      "animated": true,
+      "bytes": 87900,
+      "sha256": "a28eb5ea5ac78851876e0960d107b8399112bf6646a71502c090e9ae73d36765"
+    },
+    {
+      "id": "sticker_christmas_15",
+      "file": "s_15.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/stickers/christmas/s_15.webp",
+      "width": 109,
+      "height": 109,
+      "animated": true,
+      "bytes": 128828,
+      "sha256": "3e7d46202da681d272a21a859d9d5d6dcaa970a11bd6e573cd8a8208673cd5d6"
+    },
+    {
+      "id": "sticker_christmas_03",
+      "file": "s_03.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/stickers/christmas/s_03.webp",
+      "width": 94,
+      "height": 94,
+      "animated": true,
+      "bytes": 88974,
+      "sha256": "4becfee140b71cb0bff94b5fff55e074f64d06edfe7beb2ee89a3dfafb20f727"
+    },
+    {
+      "id": "sticker_christmas_19",
+      "file": "s_19.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/stickers/christmas/s_19.webp",
+      "width": 192,
+      "height": 192,
+      "animated": true,
+      "bytes": 270312,
+      "sha256": "6c2bfb979aded1add6ddba7108765f71f2579f3baf207008a601c430e83d6464"
+    },
+    {
+      "id": "sticker_christmas_17",
+      "file": "s_17.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/stickers/christmas/s_17.webp",
+      "width": 256,
+      "height": 256,
+      "animated": true,
+      "bytes": 193094,
+      "sha256": "477745d849d6fc80e2769dceab5d38f1851698d5d0b75ab7143ffb8343263005"
+    },
+    {
+      "id": "sticker_christmas_20",
+      "file": "s_20.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/stickers/christmas/s_20.webp",
+      "width": 256,
+      "height": 256,
+      "animated": true,
+      "bytes": 294772,
+      "sha256": "41a5a3d6de9fe56aa6e8d53f048a9f0b61dca7f3897c0b5e82f5b8e1a0a0f2de"
+    },
+    {
+      "id": "sticker_christmas_18",
+      "file": "s_18.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/stickers/christmas/s_18.webp",
+      "width": 256,
+      "height": 256,
+      "animated": true,
+      "bytes": 207602,
+      "sha256": "43a5418cbb9b911b96bcbdc873ddc49578e1d15623093335af76ab63865f4898"
+    },
+    {
+      "id": "sticker_christmas_09",
+      "file": "s_09.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/stickers/christmas/s_09.webp",
+      "width": 109,
+      "height": 109,
+      "animated": true,
+      "bytes": 86998,
+      "sha256": "bcce62a36d1b56646ed6a6cd208902e57af0519af2247ccb58c748102c5e52cf"
+    },
+    {
+      "id": "sticker_christmas_10",
+      "file": "s_10.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/stickers/christmas/s_10.webp",
+      "width": 109,
+      "height": 109,
+      "animated": true,
+      "bytes": 77562,
+      "sha256": "b887ef648dba4768c6a65eca113cf1c6c32a500282fd102c3839b0e31de8f912"
+    },
+    {
+      "id": "sticker_christmas_06",
+      "file": "s_06.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/stickers/christmas/s_06.webp",
+      "width": 109,
+      "height": 109,
+      "animated": true,
+      "bytes": 101632,
+      "sha256": "69b43cbff436757d61865fe869629cd2fafc35e8d56775584b1ab3ccb2e9faaa"
+    },
+    {
+      "id": "sticker_christmas_02",
+      "file": "s_02.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/stickers/christmas/s_02.webp",
+      "width": 109,
+      "height": 109,
+      "animated": true,
+      "bytes": 67910,
+      "sha256": "15816d5c812a2bcf8cdc50f2ea9c6fb5d4ec90ec4c73ae318556a97de1f84922"
+    },
+    {
+      "id": "sticker_christmas_05",
+      "file": "s_05.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/stickers/christmas/s_05.webp",
+      "width": 109,
+      "height": 109,
+      "animated": true,
+      "bytes": 62522,
+      "sha256": "3e541099a457cb84f9ac0df3a73488df85670c3ac71721aae410934f843d9073"
+    },
+    {
+      "id": "sticker_christmas_22",
+      "file": "s_22.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/stickers/christmas/s_22.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 15828,
+      "sha256": "744ff72c8511fc3f593330ca7d810e7bc7848abbc2cc58163c6db29ed4fd0860"
+    },
+    {
+      "id": "sticker_christmas_23",
+      "file": "s_23.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/stickers/christmas/s_23.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 20414,
+      "sha256": "0941320e60c43f54f5f684aa1dcb7edd5e68682185794c5814ed247f37393d5f"
+    },
+    {
+      "id": "sticker_christmas_24",
+      "file": "s_24.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/stickers/christmas/s_24.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 17010,
+      "sha256": "cfeeb21d4e4a94bc01e97cb3918901dd25b9f9988a46fd27f14249675e8e7e72"
+    }
+  ]
+}
