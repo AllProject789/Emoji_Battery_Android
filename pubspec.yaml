@@ -1,0 +1,116 @@
+name: battery_customize
+description: "A new Flutter project."
+publish_to: 'none'
+version: 0.1.0
+
+environment:
+  sdk: ^3.10.7
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  flutter_animate: ^4.5.2
+  flutter_screenutil: ^5.9.3
+  get: ^4.7.3
+  google_mobile_ads: ^9.2.0
+  in_app_review: ^2.0.12
+  lottie: ^3.3.3
+  shared_preferences: ^2.5.5
+  shimmer: ^3.0.0
+  visibility_detector: ^0.4.0+2
+  firebase_core: ^4.13.0
+  firebase_analytics: ^12.4.6
+  firebase_crashlytics: ^5.2.7
+  facebook_app_events: ^0.27.2
+  adjust_sdk: ^5.6.2
+  clarity_flutter: ^1.9.0
+  url_launcher: ^6.3.2
+  purchases_flutter: 10.18.1
+  purchases_ui_flutter: 10.18.1
+  firebase_remote_config: ^6.7.1
+  flutter_local_notifications: ^22.3.0
+  timezone: ^0.11.1
+  flutter_timezone: ^5.1.0
+  share_plus: ^13.3.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+
+  fonts:
+    - family: Baloo2
+      fonts:
+      - asset: assets/fonts/Baloo2.ttf
+
+  assets:
+    - assets/config/
+    - assets/lottie/
+    - assets/images/home/
+    - assets/images/uninstall/
+    - assets/images/brand/
+    - assets/images/onboarding/
+    - assets/images/customize/
+    - assets/images/settings/
+    - assets/images/common/
+    - assets/images/backgrounds/
+    - assets/images/troll/
+    - assets/images/animations/
+    - assets/images/notch/
+    - assets/images/batteries/trending/
+    - assets/images/emojis/trending/
+    - assets/images/batteries/christmas/
+    - assets/images/emojis/christmas/
+    - assets/images/batteries/gta6/
+    - assets/images/emojis/gta6/
+    - assets/images/batteries/ninja/
+    - assets/images/emojis/ninja/
+    - assets/images/batteries/cute/
+    - assets/images/emojis/cute/
+    - assets/images/batteries/animal/
+    - assets/images/emojis/animal/
+    - assets/images/batteries/halloween/
+    - assets/images/emojis/halloween/
+    - assets/images/batteries/football/
+    - assets/images/emojis/football/
+    - assets/images/batteries/kpop/
+    - assets/images/emojis/kpop/
+    - assets/images/batteries/food/
+    - assets/images/emojis/food/
+    - assets/images/batteries/fruit/
+    - assets/images/emojis/fruit/
+    - assets/images/batteries/love/
+    - assets/images/emojis/love/
+    - assets/images/batteries/nature/
+    - assets/images/emojis/nature/
+    - assets/images/batteries/bunnies/
+    - assets/images/emojis/bunnies/
+    - assets/images/batteries/ocean/
+    - assets/images/emojis/ocean/
+    - assets/images/batteries/sweets/
+    - assets/images/emojis/sweets/
+    - assets/images/batteries/space/
+    - assets/images/emojis/space/
+    - assets/images/batteries/dino/
+    - assets/images/emojis/dino/
+    - assets/images/stickers/chibi/
+    - assets/images/stickers/love/
+    - assets/images/stickers/festival/
+    - assets/images/stickers/sports/
+    - assets/images/stickers/pets/
+    - assets/images/stickers/gta6/
+    - assets/images/pets/christmas/
+    - assets/images/pet_frames/christmas/
+    - assets/images/pets/cute/
+    - assets/images/pet_frames/cute/
+    - assets/images/pets/wc2026/
+    - assets/images/pet_frames/wc2026/
+    - assets/images/pets/players/
+    - assets/images/pet_frames/players/
+    - assets/images/pendants/cute/
+

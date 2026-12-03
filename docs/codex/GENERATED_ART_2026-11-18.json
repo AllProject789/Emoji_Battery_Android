@@ -1,0 +1,109 @@
+{
+  "tool": "built-in image_gen",
+  "date": "2026-11-18",
+  "style": "Kawaii/chibi, pastel pink #FF8FC7, lavender #B98BFF, baby blue #7FD6FF, mint #8BE3A8, butter #FFD36E, peach #FFA48F; thick rounded outlines, soft cel shading, white highlights, friendly faces; no watermark.",
+  "assets": [
+    {
+      "path": "assets/images/brand/app_icon.png",
+      "prompt": "1024x1024 square full bleed. Pink to lavender gradient tile, cute brown bear hugging glossy pink battery showing exactly '85%' in white bold rounded text. No other text.",
+      "transparent": false,
+      "sourceHint": "Generated images are saved to /Users/jeet/.codex/generated_images/01a1ed13-2e0d-7e73-90c8-f84688a7ee80 as /Users/jeet/.codex/generated_images/01a1ed13-2e0d-7e73-90c8-f84688a7ee80/exec-94508a9b-06e9-4d47-b704-a8255fcdcde4.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link."
+    },
+    {
+      "path": "assets/images/brand/splash_mascot.png",
+      "prompt": "900x900 square transparent background. Cute brown bear wearing little blue night cap peeking over big glossy pink battery showing exactly '85%' in white bold rounded text. Complete centered cutout, ample padding, no shadow on background.",
+      "transparent": true,
+      "sourceHint": "Generated images are saved to /Users/jeet/.codex/generated_images/01a1ed13-2e0d-7e73-90c8-f84688a7ee80 as /Users/jeet/.codex/generated_images/01a1ed13-2e0d-7e73-90c8-f84688a7ee80/exec-e84ecb03-8f34-4ae0-aa30-2814ac6354ba.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link."
+    },
+    {
+      "path": "assets/images/brand/splash_bg.png",
+      "prompt": "1080x2400 portrait full bleed dreamy pastel pink lavender baby blue clouds gradient, tiny sparkles; mostly empty calm center for mascot overlaid later. No characters no battery no text.",
+      "transparent": false,
+      "sourceHint": "Generated images are saved to /Users/jeet/.codex/generated_images/01a1ed13-2e0d-7e73-90c8-f84688a7ee80 as /Users/jeet/.codex/generated_images/01a1ed13-2e0d-7e73-90c8-f84688a7ee80/exec-674e9341-dbd8-4c66-a481-16be55e9b069.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link."
+    },
+    {
+      "path": "assets/images/onboarding/onb_1.png",
+      "prompt": "1080x1300 portrait full bleed. Phone mockup showing cute bunny battery in status bar, white bunny painting with a palette, hearts stars pastel clouds. Concept: Create your own emoji battery. No written headline or text (app overlays copy).",
+      "transparent": false,
+      "sourceHint": "Generated images are saved to /Users/jeet/.codex/generated_images/01a1ed13-2e0d-7e73-90c8-f84688a7ee80 as /Users/jeet/.codex/generated_images/01a1ed13-2e0d-7e73-90c8-f84688a7ee80/exec-502d2184-545a-464f-8db0-ffa27cd0a2db.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link."
+    },
+    {
+      "path": "assets/images/onboarding/onb_2.png",
+      "prompt": "1080x1300 portrait full bleed. Floating status bar strips with different cute batteries (corgi, hedgehog, pixel heart), sliders and color dots in pastel cloud world. Concept easy customization. No written headline or text (app overlays copy).",
+      "transparent": false,
+      "sourceHint": "Generated images are saved to /Users/jeet/.codex/generated_images/01a1ed13-2e0d-7e73-90c8-f84688a7ee80 as /Users/jeet/.codex/generated_images/01a1ed13-2e0d-7e73-90c8-f84688a7ee80/exec-b83db18d-ad31-49d4-948e-c6cde4f23e33.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link."
+    },
+    {
+      "path": "assets/images/onboarding/onb_3.png",
+      "prompt": "1080x1300 portrait full bleed. Shocked kawaii cat looking at a battery showing exactly '150%' with ?! bubbles, in pastel cloud world. Concept battery troll prank. No written headline (app overlays copy).",
+      "transparent": false,
+      "sourceHint": "Generated images are saved to /Users/jeet/.codex/generated_images/01a1ed13-2e0d-7e73-90c8-f84688a7ee80 as /Users/jeet/.codex/generated_images/01a1ed13-2e0d-7e73-90c8-f84688a7ee80/exec-273613a7-e83a-4664-85d5-bfc84525e4f5.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link."
+    },
+    {
+      "path": "assets/images/customize/card_status_bar.png",
+      "prompt": "720x720 transparent background. Two stacked status bar battery pills: pink battery with brown bear peeking and exactly '85%'; below rainbow battery with wifi icon and bear. Complete centered cutout, ample padding.",
+      "transparent": true,
+      "sourceHint": "Generated images are saved to /Users/jeet/.codex/generated_images/01a1ed13-2e0d-7e73-90c8-f84688a7ee80 as /Users/jeet/.codex/generated_images/01a1ed13-2e0d-7e73-90c8-f84688a7ee80/exec-98e81e1a-762a-4ad5-a979-06d4602b8e9b.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link."
+    },
+    {
+      "path": "assets/images/customize/card_notch.png",
+      "prompt": "720x720 transparent background. Rounded phone top with black pill notch decorated with cat ears and pink bow. Complete centered cutout, ample padding, no text.",
+      "transparent": true,
+      "sourceHint": "Generated images are saved to /Users/jeet/.codex/generated_images/01a1ed13-2e0d-7e73-90c8-f84688a7ee80 as /Users/jeet/.codex/generated_images/01a1ed13-2e0d-7e73-90c8-f84688a7ee80/exec-bbab5f88-63f5-4855-ba5e-20852ff663e9.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link."
+    },
+    {
+      "path": "assets/images/customize/card_animation.png",
+      "prompt": "720x720 transparent background. Tiny white kitten running on a status bar line, motion lines. Complete centered cutout, ample padding, no text.",
+      "transparent": true,
+      "sourceHint": "Generated images are saved to /Users/jeet/.codex/generated_images/01a1ed13-2e0d-7e73-90c8-f84688a7ee80 as /Users/jeet/.codex/generated_images/01a1ed13-2e0d-7e73-90c8-f84688a7ee80/exec-ecf6274d-3a8e-472a-b6a5-2d0695efe69b.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link."
+    },
+    {
+      "path": "assets/images/customize/card_troll.png",
+      "prompt": "720x720 transparent background. Phone showing green battery with exactly '150%' and lightning bolt; shocked emoji face and confused emoji face around it. Complete centered cutout, ample padding, no other text.",
+      "transparent": true,
+      "sourceHint": "Generated images are saved to /Users/jeet/.codex/generated_images/01a1ed13-2e0d-7e73-90c8-f84688a7ee80 as /Users/jeet/.codex/generated_images/01a1ed13-2e0d-7e73-90c8-f84688a7ee80/exec-1010222e-3a73-46d5-bc36-3e36064657b9.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link."
+    },
+    {
+      "path": "assets/images/settings/premium_crown.png",
+      "prompt": "512x512 transparent background. Glossy pink magenta crown with gold gems, slight tilt. Complete centered cutout, ample padding, no text.",
+      "transparent": true,
+      "sourceHint": "Generated images are saved to /Users/jeet/.codex/generated_images/01a1ed13-2e0d-7e73-90c8-f84688a7ee80 as /Users/jeet/.codex/generated_images/01a1ed13-2e0d-7e73-90c8-f84688a7ee80/exec-38d20b35-3eae-41d1-a362-58423b433233.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link."
+    },
+    {
+      "path": "assets/images/common/empty_favorites.png",
+      "prompt": "600x600 transparent background. Cute lavender heart character hugging a pillow, sleepy. Complete centered cutout, ample padding, no text.",
+      "transparent": true,
+      "sourceHint": "Generated images are saved to /Users/jeet/.codex/generated_images/01a1ed13-2e0d-7e73-90c8-f84688a7ee80 as /Users/jeet/.codex/generated_images/01a1ed13-2e0d-7e73-90c8-f84688a7ee80/exec-997e58fa-aa1b-4a5a-ba75-f42d06c6945c.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link."
+    },
+    {
+      "path": "assets/images/common/empty_search.png",
+      "prompt": "600x600 transparent background. Cute white bunny holding a magnifying glass, confused. Complete centered cutout, ample padding, no text.",
+      "transparent": true,
+      "sourceHint": "Generated images are saved to /Users/jeet/.codex/generated_images/01a1ed13-2e0d-7e73-90c8-f84688a7ee80 as /Users/jeet/.codex/generated_images/01a1ed13-2e0d-7e73-90c8-f84688a7ee80/exec-7c9b64ca-f891-4f4a-bced-497c420f84e3.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link."
+    },
+    {
+      "path": "assets/images/common/crown_icon.png",
+      "tool": "built-in image_gen",
+      "transparent": true,
+      "prompt": "Clean three-point rounded golden crown for 24px app header; central pink diamond, warm dark-gold outline, glossy white highlight, soft cel shading; crown only, no mascot, text, badge or background. 512x512 transparent PNG."
+    }
+  ],
+  "backgrounds": {
+    "path": "tools/sheets/done/backgrounds.png",
+    "grid": "6 rows \u00d7 2 columns, full bleed, no green",
+    "subjects": [
+      "sky + clouds",
+      "night stars",
+      "moon",
+      "sakura",
+      "rainbow",
+      "snow",
+      "clover",
+      "ocean",
+      "sunset",
+      "lavender sparkles",
+      "candy stripes",
+      "sunny"
+    ]
+  }
+}
