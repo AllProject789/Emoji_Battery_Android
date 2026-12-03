@@ -155,7 +155,15 @@ def main() -> int:
     index = sorted(
         "assets/" + item["image_url"][len(RAW_BASE):] for body in files.values() for item in body["items"]
     )
-    (CATALOG / "app_index.json").write_text(json.dumps({"catalog_version": manifest["catalog_version"], "files": index}) + "\n")
+    # Category titles/order per kind, so the app can show NEW categories without an app update.
+    titles = {
+        sec["kind"]: [{"id": c["id"], "title": c["title"]} for c in sec.get("categories", []) if not c.get("retired")]
+        for sec in manifest["sections"]
+        if "categories" in sec
+    }
+    (CATALOG / "app_index.json").write_text(
+        json.dumps({"catalog_version": manifest["catalog_version"], "categories": titles, "files": index}) + "\n"
+    )
     print("wrote catalog/manifest.json + app_index.json +", len(files), "files")
     return 0
 
