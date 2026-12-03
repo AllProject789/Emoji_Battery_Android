@@ -1,6 +1,6 @@
 # emoji-battery-catalog
 
-Battery art for the **Emoji Battery Customize** Android app. The app's code lives on GitLab. This
+Battery, sticker and notch art for the **Emoji Battery Customize** Android app. The app's code lives on GitLab. This
 repo holds only the images plus a versioned JSON catalog. The app downloads single files on demand
 from `raw.githubusercontent.com` (jsDelivr as fallback) and caches them on the phone. It never
 clones this repo.
@@ -9,25 +9,32 @@ clones this repo.
 
 ```text
 catalog/
-  manifest.json              catalog_version, totals, one entry per category
-  batteries/<category>.json  every battery: id, image_url, width/height, bytes, sha256
-images/batteries/<category>/b_NN.webp   the battery images (WebP)
+  manifest.json              catalog_version, totals, every section + its category files
+  batteries/<category>.json  items: id, image_url, width/height, animated, bytes, sha256
+  stickers/<category>.json
+  notch.json                 flat section (no categories)
+images/
+  batteries/<category>/b_NN.webp
+  stickers/<category>/s_NN.webp      (animated WebP allowed)
+  notch/n_NN.webp
 scripts/
-  categories.json            category order + display titles
+  categories.json            sections, category order + display titles
   generate_catalog.py        validates the images and regenerates catalog/ (stdlib only)
 ```
 
-Image URL pattern used by the app:
+Image URL pattern used by the app (same for `stickers/<category>/s_NN.webp` and `notch/n_NN.webp`):
 
 ```text
 https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/<category>/b_NN.webp
 ```
 
-## Adding or changing batteries
+## Adding or changing art
 
-1. Put WebP files in `images/batteries/<category>/` named `b_01.webp`, `b_02.webp`, …
+1. Put WebP files in `images/batteries/<category>/` (`b_01.webp`, …), `images/stickers/<category>/`
+   (`s_01.webp`, …) or `images/notch/` (`n_01.webp`, …). Number files without gaps: the app builds
+   the file names from the count it knows.
    (convert with `cwebp -q 75 -alpha_q 100 in.png -o b_01.webp`; keep each file under 300 KB).
-2. For a new category, add it to `scripts/categories.json`. The app also needs the category in
+2. For a new category, add it to its section in `scripts/categories.json`. The app also needs the category in
    its `MockCatalog` (GitLab) before it shows up.
 3. Validate and regenerate the catalog:
 
@@ -39,7 +46,7 @@ https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/image
 4. Commit and push (never force-push):
 
    ```bash
-   git add -A && git commit -m "Add <category> batteries" && git push
+   git add -A && git commit -m "Add <category> art" && git push
    ```
 
 Notes:

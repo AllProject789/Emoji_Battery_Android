@@ -1,118 +1,170 @@
 {
-  "schema_version": 1,
-  "catalog_version": "2026.12.03-084754",
-  "generated_at": "2026-12-03T08:47:54Z",
+  "schema_version": 2,
+  "catalog_version": "2026.12.03-085821",
+  "generated_at": "2026-12-03T08:58:21Z",
   "raw_base_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/",
-  "total_categories": 18,
-  "total_batteries": 216,
-  "categories": [
+  "totals": {
+    "batteries": 216,
+    "stickers": 49,
+    "notch": 8
+  },
+  "sections": [
     {
-      "id": "trending",
-      "title": "Trending",
-      "count": 12,
-      "file": "catalog/batteries/trending.json"
+      "kind": "batteries",
+      "total": 216,
+      "categories": [
+        {
+          "id": "trending",
+          "title": "Trending",
+          "count": 12,
+          "file": "catalog/batteries/trending.json"
+        },
+        {
+          "id": "christmas",
+          "title": "Christmas",
+          "count": 12,
+          "file": "catalog/batteries/christmas.json"
+        },
+        {
+          "id": "gta6",
+          "title": "GTA 6",
+          "count": 12,
+          "file": "catalog/batteries/gta6.json"
+        },
+        {
+          "id": "ninja",
+          "title": "Ninja",
+          "count": 12,
+          "file": "catalog/batteries/ninja.json"
+        },
+        {
+          "id": "cute",
+          "title": "Cute",
+          "count": 12,
+          "file": "catalog/batteries/cute.json"
+        },
+        {
+          "id": "animal",
+          "title": "Animal",
+          "count": 12,
+          "file": "catalog/batteries/animal.json"
+        },
+        {
+          "id": "fruit",
+          "title": "Fruit",
+          "count": 12,
+          "file": "catalog/batteries/fruit.json"
+        },
+        {
+          "id": "love",
+          "title": "Love",
+          "count": 12,
+          "file": "catalog/batteries/love.json"
+        },
+        {
+          "id": "nature",
+          "title": "Nature",
+          "count": 12,
+          "file": "catalog/batteries/nature.json"
+        },
+        {
+          "id": "bunnies",
+          "title": "Bunnies",
+          "count": 12,
+          "file": "catalog/batteries/bunnies.json"
+        },
+        {
+          "id": "ocean",
+          "title": "Ocean",
+          "count": 12,
+          "file": "catalog/batteries/ocean.json"
+        },
+        {
+          "id": "sweets",
+          "title": "Sweets",
+          "count": 12,
+          "file": "catalog/batteries/sweets.json"
+        },
+        {
+          "id": "space",
+          "title": "Space",
+          "count": 12,
+          "file": "catalog/batteries/space.json"
+        },
+        {
+          "id": "dino",
+          "title": "Dino",
+          "count": 12,
+          "file": "catalog/batteries/dino.json"
+        },
+        {
+          "id": "halloween",
+          "title": "Halloween",
+          "count": 12,
+          "file": "catalog/batteries/halloween.json"
+        },
+        {
+          "id": "football",
+          "title": "Football",
+          "count": 12,
+          "file": "catalog/batteries/football.json"
+        },
+        {
+          "id": "kpop",
+          "title": "K-Pop",
+          "count": 12,
+          "file": "catalog/batteries/kpop.json"
+        },
+        {
+          "id": "food",
+          "title": "Food",
+          "count": 12,
+          "file": "catalog/batteries/food.json"
+        }
+      ]
     },
     {
-      "id": "christmas",
-      "title": "Christmas",
-      "count": 12,
-      "file": "catalog/batteries/christmas.json"
+      "kind": "stickers",
+      "total": 49,
+      "categories": [
+        {
+          "id": "chibi",
+          "title": "Chibi",
+          "count": 12,
+          "file": "catalog/stickers/chibi.json"
+        },
+        {
+          "id": "festival",
+          "title": "Festival",
+          "count": 12,
+          "file": "catalog/stickers/festival.json"
+        },
+        {
+          "id": "sports",
+          "title": "Sports",
+          "count": 12,
+          "file": "catalog/stickers/sports.json"
+        },
+        {
+          "id": "gta6",
+          "title": "GTA 6",
+          "count": 12,
+          "file": "catalog/stickers/gta6.json"
+        },
+        {
+          "id": "love",
+          "title": "Love",
+          "count": 1,
+          "file": "catalog/stickers/love.json",
+          "retired": true
+        }
+      ]
     },
     {
-      "id": "gta6",
-      "title": "GTA 6",
-      "count": 12,
-      "file": "catalog/batteries/gta6.json"
-    },
-    {
-      "id": "ninja",
-      "title": "Ninja",
-      "count": 12,
-      "file": "catalog/batteries/ninja.json"
-    },
-    {
-      "id": "cute",
-      "title": "Cute",
-      "count": 12,
-      "file": "catalog/batteries/cute.json"
-    },
-    {
-      "id": "animal",
-      "title": "Animal",
-      "count": 12,
-      "file": "catalog/batteries/animal.json"
-    },
-    {
-      "id": "fruit",
-      "title": "Fruit",
-      "count": 12,
-      "file": "catalog/batteries/fruit.json"
-    },
-    {
-      "id": "love",
-      "title": "Love",
-      "count": 12,
-      "file": "catalog/batteries/love.json"
-    },
-    {
-      "id": "nature",
-      "title": "Nature",
-      "count": 12,
-      "file": "catalog/batteries/nature.json"
-    },
-    {
-      "id": "bunnies",
-      "title": "Bunnies",
-      "count": 12,
-      "file": "catalog/batteries/bunnies.json"
-    },
-    {
-      "id": "ocean",
-      "title": "Ocean",
-      "count": 12,
-      "file": "catalog/batteries/ocean.json"
-    },
-    {
-      "id": "sweets",
-      "title": "Sweets",
-      "count": 12,
-      "file": "catalog/batteries/sweets.json"
-    },
-    {
-      "id": "space",
-      "title": "Space",
-      "count": 12,
-      "file": "catalog/batteries/space.json"
-    },
-    {
-      "id": "dino",
-      "title": "Dino",
-      "count": 12,
-      "file": "catalog/batteries/dino.json"
-    },
-    {
-      "id": "halloween",
-      "title": "Halloween",
-      "count": 12,
-      "file": "catalog/batteries/halloween.json"
-    },
-    {
-      "id": "football",
-      "title": "Football",
-      "count": 12,
-      "file": "catalog/batteries/football.json"
-    },
-    {
-      "id": "kpop",
-      "title": "K-Pop",
-      "count": 12,
-      "file": "catalog/batteries/kpop.json"
-    },
-    {
-      "id": "food",
-      "title": "Food",
-      "count": 12,
-      "file": "catalog/batteries/food.json"
+      "kind": "notch",
+      "flat": true,
+      "total": 8,
+      "file": "catalog/notch.json"
     }
   ]
 }

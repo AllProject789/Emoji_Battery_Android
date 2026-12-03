@@ -1,14 +1,16 @@
 {
   "schema_version": 1,
+  "kind": "batteries",
   "id": "gta6",
   "title": "GTA 6",
-  "batteries": [
+  "items": [
     {
       "id": "battery_gta6_01",
       "file": "b_01.webp",
       "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/gta6/b_01.webp",
       "width": 512,
       "height": 256,
+      "animated": false,
       "bytes": 14182,
       "sha256": "0332a2a4842db4dbaeec8c886a57bbe9c82879ba303b6f1c368d1338cc32aad7"
     },
@@ -18,6 +20,7 @@
       "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/gta6/b_02.webp",
       "width": 512,
       "height": 256,
+      "animated": false,
       "bytes": 14142,
       "sha256": "a40eeb43d842458e5157b9237196ea9ffe36319e63491f587a1109350d96ce2b"
     },
@@ -27,6 +30,7 @@
       "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/gta6/b_03.webp",
       "width": 512,
       "height": 256,
+      "animated": false,
       "bytes": 15640,
       "sha256": "731458df3b2cd5fe95c3d3d4a117fd66ebefabcc15ab0bc452d06fb646386fd6"
     },
@@ -36,6 +40,7 @@
       "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/gta6/b_04.webp",
       "width": 512,
       "height": 256,
+      "animated": false,
       "bytes": 12912,
       "sha256": "ac5ea0a7beb6ce421cfbf0470ea1ef3b07b78bc3086d2a976a972e9fc256ed1a"
     },
@@ -45,6 +50,7 @@
       "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/gta6/b_05.webp",
       "width": 512,
       "height": 256,
+      "animated": false,
       "bytes": 14332,
       "sha256": "5d0b68a178e0e09f6e6b77a0b65826cb2707aea5eb7af64282551c113e94c5e5"
     },
@@ -54,6 +60,7 @@
       "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/gta6/b_06.webp",
       "width": 512,
       "height": 256,
+      "animated": false,
       "bytes": 15454,
       "sha256": "09b3e3882dd68fe4ec0bccc949f7e0b218aa74e6eb5c25227d2030a25c787000"
     },
@@ -63,6 +70,7 @@
       "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/gta6/b_07.webp",
       "width": 512,
       "height": 256,
+      "animated": false,
       "bytes": 14740,
       "sha256": "4e2233189dfd9a150238cafa0e20aa7b783befd00d441faeb9dc0e76cae06ade"
     },
@@ -72,6 +80,7 @@
       "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/gta6/b_08.webp",
       "width": 512,
       "height": 256,
+      "animated": false,
       "bytes": 14456,
       "sha256": "1c595c4c2ad24e3d98a01d5ea2b67d52f7e51a7e1d54f8251fc8cd734b98ff6f"
     },
@@ -81,6 +90,7 @@
       "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/gta6/b_09.webp",
       "width": 512,
       "height": 256,
+      "animated": false,
       "bytes": 17574,
       "sha256": "dcd979136e55ae77942034d017bc4772caab5de4865b50b03449e7dc492de6b0"
     },
@@ -90,6 +100,7 @@
       "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/gta6/b_10.webp",
       "width": 512,
       "height": 256,
+      "animated": false,
       "bytes": 14304,
       "sha256": "32036a696a8ff1b6d2da75c625fb77c524f7dc9aa5376a05a52c5772c1d82d5a"
     },
@@ -99,6 +110,7 @@
       "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/gta6/b_11.webp",
       "width": 512,
       "height": 256,
+      "animated": false,
       "bytes": 15188,
       "sha256": "6a387c575dd7c3cbaa08d2bfd8dd6399336a704d2110a611682ddbbbd0afee70"
     },
@@ -108,6 +120,7 @@
       "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/gta6/b_12.webp",
       "width": 512,
       "height": 256,
+      "animated": false,
       "bytes": 13338,
       "sha256": "b398845a8cdd196ac6834f470fa723dec95f8cbb12678f199cb2430f8284e5e5"
     }

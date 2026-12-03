@@ -1,0 +1,128 @@
+{
+  "schema_version": 1,
+  "kind": "stickers",
+  "id": "sports",
+  "title": "Sports",
+  "items": [
+    {
+      "id": "sticker_sports_01",
+      "file": "s_01.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/stickers/sports/s_01.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 23000,
+      "sha256": "544a840fc50ead2c4aef428b6ea4e78caf2a1df41918b1cacaa3087ae364190a"
+    },
+    {
+      "id": "sticker_sports_02",
+      "file": "s_02.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/stickers/sports/s_02.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 15174,
+      "sha256": "e74e88ff2aab79335a3bf903cb8409e972887516c4cdf1c7dde5dbcd59e65819"
+    },
+    {
+      "id": "sticker_sports_03",
+      "file": "s_03.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/stickers/sports/s_03.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 20366,
+      "sha256": "044277811f32c558754c850e3b983a353eded6ba5af29fd81d63bf4e664cc933"
+    },
+    {
+      "id": "sticker_sports_04",
+      "file": "s_04.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/stickers/sports/s_04.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 8386,
+      "sha256": "573f24a94e24892bb5181dbb06b941dee6b64ba80d60805125b56f6f045adecf"
+    },
+    {
+      "id": "sticker_sports_05",
+      "file": "s_05.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/stickers/sports/s_05.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 16348,
+      "sha256": "21fc073b9820e6432eaef189ec3bf2ddd6bb89c2b5e4875049ff79059a616a51"
+    },
+    {
+      "id": "sticker_sports_06",
+      "file": "s_06.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/stickers/sports/s_06.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 18430,
+      "sha256": "1bbf08646eb44dcbf1b1743415acff3f8dbd78470e69a2f0b88de97e8a209f7a"
+    },
+    {
+      "id": "sticker_sports_07",
+      "file": "s_07.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/stickers/sports/s_07.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 20176,
+      "sha256": "649cd0d6dbe52f6fcc143350bd3eb3eb5d9d6251e06bda41bad0d95c10ec268b"
+    },
+    {
+      "id": "sticker_sports_08",
+      "file": "s_08.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/stickers/sports/s_08.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 24030,
+      "sha256": "546a4da2ab4fcf71620bf02cc387be4fbcc2348b25f9b30f6027eaf7d892a9c0"
+    },
+    {
+      "id": "sticker_sports_09",
+      "file": "s_09.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/stickers/sports/s_09.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 19170,
+      "sha256": "606bfef81dffe946093a992a16186b56b91a279744cc01f1f0bc2e127ca89561"
+    },
+    {
+      "id": "sticker_sports_10",
+      "file": "s_10.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/stickers/sports/s_10.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 16760,
+      "sha256": "b617eea2d18bfb4d49a13fb2d1db52782755241d47313c8a08f5fb04503c3b7f"
+    },
+    {
+      "id": "sticker_sports_11",
+      "file": "s_11.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/stickers/sports/s_11.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 24580,
+      "sha256": "36a8420756767acdbad81e88c8dcf200e2253c78732741a232343b30a643539a"
+    },
+    {
+      "id": "sticker_sports_12",
+      "file": "s_12.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/stickers/sports/s_12.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 17854,
+      "sha256": "eb8df243f518b91d868ea81c361a8cdd5d5ef556bb7088d67c5e8396e349f8a2"
+    }
+  ]
+}

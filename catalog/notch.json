@@ -1,0 +1,87 @@
+{
+  "schema_version": 1,
+  "kind": "notch",
+  "title": "Notch",
+  "items": [
+    {
+      "id": "notch_01",
+      "file": "n_01.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/notch/n_01.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 8764,
+      "sha256": "8f38e7bdae73eba813ab273bc1ea8776be70e661552533dd1413c9d2b7ba1295"
+    },
+    {
+      "id": "notch_02",
+      "file": "n_02.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/notch/n_02.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 8352,
+      "sha256": "0cd52902a39a9fbbe15fe2b2bbe50f04753db68d5be58b6e9c2f765a0cc148a5"
+    },
+    {
+      "id": "notch_03",
+      "file": "n_03.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/notch/n_03.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 10340,
+      "sha256": "8669b24ff43d6c8e809d6a28a81434affcc5295ef04206af55cdc4251d2cb100"
+    },
+    {
+      "id": "notch_04",
+      "file": "n_04.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/notch/n_04.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 12014,
+      "sha256": "c4c1e7ca9fa24ab6f7575b9e9b71ac052b86add93f5fc9706257acfac14ddf9b"
+    },
+    {
+      "id": "notch_05",
+      "file": "n_05.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/notch/n_05.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 9572,
+      "sha256": "427fbe60d70d4ad392f0c17eccedb095e26974eda0666ce6f6e229b527cb9d9c"
+    },
+    {
+      "id": "notch_06",
+      "file": "n_06.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/notch/n_06.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 9684,
+      "sha256": "c5f757762279c38b31b86154237c010d2b9b52c5ee6d4d1755b968c4eeb4e2d6"
+    },
+    {
+      "id": "notch_07",
+      "file": "n_07.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/notch/n_07.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 8314,
+      "sha256": "f7ed1b92614bec42a8510ef86d9a711c91cdd700c0ae531ef1ea6fe28c29419a"
+    },
+    {
+      "id": "notch_08",
+      "file": "n_08.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/notch/n_08.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 11748,
+      "sha256": "4b484c99ac1beee110ee044a0f9b8b90a7bfac09b8ea3265749782f60f06cdb2"
+    }
+  ]
+}

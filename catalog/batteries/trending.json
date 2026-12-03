@@ -1,14 +1,16 @@
 {
   "schema_version": 1,
+  "kind": "batteries",
   "id": "trending",
   "title": "Trending",
-  "batteries": [
+  "items": [
     {
       "id": "battery_trending_01",
       "file": "b_01.webp",
       "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/trending/b_01.webp",
       "width": 512,
       "height": 256,
+      "animated": false,
       "bytes": 14098,
       "sha256": "fb45e3879d02f6c3186d99193fbf92b317f31ff8099ad9f3fe2c8a5b32099fd4"
     },
@@ -18,6 +20,7 @@
       "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/trending/b_02.webp",
       "width": 512,
       "height": 256,
+      "animated": false,
       "bytes": 10872,
       "sha256": "92fb890ccee688e0e701b16828d58d221f8e482d24cb05ba6bd96fd54b7c8804"
     },
@@ -27,6 +30,7 @@
       "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/trending/b_03.webp",
       "width": 512,
       "height": 256,
+      "animated": false,
       "bytes": 12538,
       "sha256": "1978419e7b6be65fd1e1c709442ba76c9fb96cc0c06a2a6e6c2b8f5f9da1b782"
     },
@@ -36,6 +40,7 @@
       "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/trending/b_04.webp",
       "width": 512,
       "height": 256,
+      "animated": false,
       "bytes": 13204,
       "sha256": "c39d28b6f4545d82dca9a19c838f28d0904f347c7cb700f072dfea70cd5b2e4d"
     },
@@ -45,6 +50,7 @@
       "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/trending/b_05.webp",
       "width": 512,
       "height": 256,
+      "animated": false,
       "bytes": 13318,
       "sha256": "09775ab637d6c5d76c45386b1a5265710e0e2b1f023f18ff63c52b4e9e1a83f0"
     },
@@ -54,6 +60,7 @@
       "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/trending/b_06.webp",
       "width": 512,
       "height": 256,
+      "animated": false,
       "bytes": 15536,
       "sha256": "e6b920fae5ed2f586dc93e966db2c4d970b9e6caad941e1be64925a02451caf1"
     },
@@ -63,6 +70,7 @@
       "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/trending/b_07.webp",
       "width": 512,
       "height": 256,
+      "animated": false,
       "bytes": 15138,
       "sha256": "354e9764733cda4ee1f84e7069be59e44062e1ae6f4c1384d0e1085204ecc3b8"
     },
@@ -72,6 +80,7 @@
       "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/trending/b_08.webp",
       "width": 512,
       "height": 256,
+      "animated": false,
       "bytes": 13910,
       "sha256": "1c65358d1b9333d6431fa3d0773a5a06ec3f73814671a23f4ac8c12075cb6dad"
     },
@@ -81,6 +90,7 @@
       "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/trending/b_09.webp",
       "width": 512,
       "height": 256,
+      "animated": false,
       "bytes": 11892,
       "sha256": "0b73b180e376b8b7e1e60c464293297d5de9d511df75e80a8e66484338151b7a"
     },
@@ -90,6 +100,7 @@
       "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/trending/b_10.webp",
       "width": 512,
       "height": 256,
+      "animated": false,
       "bytes": 15530,
       "sha256": "96e0aa4d83d397ad9a382938fdec0c6ac9288db07ff40bed0748687118f10028"
     },
@@ -99,6 +110,7 @@
       "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/trending/b_11.webp",
       "width": 512,
       "height": 256,
+      "animated": false,
       "bytes": 15172,
       "sha256": "f07795625215cdd7d14d5d426aaba29efbad2b0b8a29e71df3370d42e5b7b209"
     },
@@ -108,6 +120,7 @@
       "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/trending/b_12.webp",
       "width": 512,
       "height": 256,
+      "animated": false,
       "bytes": 15932,
       "sha256": "8ace349d2d9507ffe57b1e1b415373d2bdc7750aa53cef2c53e0f40a7a067722"
     }

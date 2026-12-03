@@ -1,0 +1,128 @@
+{
+  "schema_version": 1,
+  "kind": "stickers",
+  "id": "festival",
+  "title": "Festival",
+  "items": [
+    {
+      "id": "sticker_festival_01",
+      "file": "s_01.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/stickers/festival/s_01.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 23968,
+      "sha256": "867e623f6f07f88b3d6ed7947c2cadcf9e55c77d6ac782553511e21190d32bdc"
+    },
+    {
+      "id": "sticker_festival_02",
+      "file": "s_02.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/stickers/festival/s_02.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 14704,
+      "sha256": "d6a5cbc201e9db9efc605eb3bf41f46eee77de8190054c2fb11d394a99cf6af0"
+    },
+    {
+      "id": "sticker_festival_03",
+      "file": "s_03.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/stickers/festival/s_03.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 14280,
+      "sha256": "2b2c2183d5dbd111789b0137b33c2cc4b0e917ba93b4ee30fd8189396836abf7"
+    },
+    {
+      "id": "sticker_festival_04",
+      "file": "s_04.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/stickers/festival/s_04.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 8766,
+      "sha256": "301e3563774558713483bcea64431de436d9b34a8ea17f4d592612c921e1cd5e"
+    },
+    {
+      "id": "sticker_festival_05",
+      "file": "s_05.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/stickers/festival/s_05.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 27450,
+      "sha256": "fafa773298034044a667323d928ae68e1e5ce56bc52544cf5db2e7a1116958c0"
+    },
+    {
+      "id": "sticker_festival_06",
+      "file": "s_06.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/stickers/festival/s_06.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 15828,
+      "sha256": "744ff72c8511fc3f593330ca7d810e7bc7848abbc2cc58163c6db29ed4fd0860"
+    },
+    {
+      "id": "sticker_festival_07",
+      "file": "s_07.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/stickers/festival/s_07.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 20414,
+      "sha256": "0941320e60c43f54f5f684aa1dcb7edd5e68682185794c5814ed247f37393d5f"
+    },
+    {
+      "id": "sticker_festival_08",
+      "file": "s_08.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/stickers/festival/s_08.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 17010,
+      "sha256": "cfeeb21d4e4a94bc01e97cb3918901dd25b9f9988a46fd27f14249675e8e7e72"
+    },
+    {
+      "id": "sticker_festival_09",
+      "file": "s_09.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/stickers/festival/s_09.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 20090,
+      "sha256": "5a69c6fa8b90c972846cdf0587dbfd57d84a8d59e2e5bfaea4a1e887792136d4"
+    },
+    {
+      "id": "sticker_festival_10",
+      "file": "s_10.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/stickers/festival/s_10.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 14892,
+      "sha256": "d1cbb9a814e9f01635d7fd1048820418c1d270ec1942c865920cec7b2454fff4"
+    },
+    {
+      "id": "sticker_festival_11",
+      "file": "s_11.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/stickers/festival/s_11.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 15010,
+      "sha256": "0e4934a05885a750c95b9fb9cc0cc70bc68df62d3faeb427035f3e948ecac94d"
+    },
+    {
+      "id": "sticker_festival_12",
+      "file": "s_12.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/stickers/festival/s_12.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 26528,
+      "sha256": "be9704ab753b7a7ab1e7fa0f707b858d4c49a8ebd8f74db643ec503a96eba0d7"
+    }
+  ]
+}

@@ -1,14 +1,16 @@
 {
   "schema_version": 1,
+  "kind": "batteries",
   "id": "love",
   "title": "Love",
-  "batteries": [
+  "items": [
     {
       "id": "battery_love_01",
       "file": "b_01.webp",
       "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/love/b_01.webp",
       "width": 512,
       "height": 256,
+      "animated": false,
       "bytes": 11716,
       "sha256": "3bbff3240084a1a66ed49549377641443037eed0dc5f77ecef06a6b3e9921cd6"
     },
@@ -18,6 +20,7 @@
       "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/love/b_02.webp",
       "width": 512,
       "height": 256,
+      "animated": false,
       "bytes": 10680,
       "sha256": "615d5ab2857bc1aec8b69b4a7d19763fa1006c769b9852a425c12ae52c69d887"
     },
@@ -27,6 +30,7 @@
       "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/love/b_03.webp",
       "width": 512,
       "height": 256,
+      "animated": false,
       "bytes": 13100,
       "sha256": "7fe57f3fb0d858e52691d8ef833b4f54807a3139bd7ed20f0f2f53d7382da00a"
     },
@@ -36,6 +40,7 @@
       "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/love/b_04.webp",
       "width": 512,
       "height": 256,
+      "animated": false,
       "bytes": 15922,
       "sha256": "dced7481d53ac03aeae0d1f32b4e530ecb9d735647e9a63f9b1c667d0210a7ec"
     },
@@ -45,6 +50,7 @@
       "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/love/b_05.webp",
       "width": 512,
       "height": 256,
+      "animated": false,
       "bytes": 11052,
       "sha256": "750ed99ff8e6fbb4d6e74835938af424b5cf0d670a4a4722aba7469f1fecd345"
     },
@@ -54,6 +60,7 @@
       "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/love/b_06.webp",
       "width": 512,
       "height": 256,
+      "animated": false,
       "bytes": 13366,
       "sha256": "04ccc8a6445c99f110f41fedb8e39faa035674ffdea4b6963a87ff63e82b9375"
     },
@@ -63,6 +70,7 @@
       "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/love/b_07.webp",
       "width": 512,
       "height": 256,
+      "animated": false,
       "bytes": 12826,
       "sha256": "aea3a2388321d62ea421b7cf7334fb90e64a23092833c3b7af2f1af51cbb4912"
     },
@@ -72,6 +80,7 @@
       "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/love/b_08.webp",
       "width": 512,
       "height": 256,
+      "animated": false,
       "bytes": 14770,
       "sha256": "1a2a1db396655c2c02870f130c745f78956ee31fff8a0d2cb204d16fba47872a"
     },
@@ -81,6 +90,7 @@
       "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/love/b_09.webp",
       "width": 512,
       "height": 256,
+      "animated": false,
       "bytes": 20532,
       "sha256": "b50c5099f172d83b1d0585d3947997c90335826ef13cbc52e5add4eff7eea8dd"
     },
@@ -90,6 +100,7 @@
       "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/love/b_10.webp",
       "width": 512,
       "height": 256,
+      "animated": false,
       "bytes": 19512,
       "sha256": "b3dca7f83258e390ec356b34433c3d1562b8763192f4f8ae31d7e49eee4689bc"
     },
@@ -99,6 +110,7 @@
       "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/love/b_11.webp",
       "width": 512,
       "height": 256,
+      "animated": false,
       "bytes": 13078,
       "sha256": "1b36ba8ae2b271276b976f5c4f325182c7e74a75527bf40d7ea620bbbca8ef54"
     },
@@ -108,6 +120,7 @@
       "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/love/b_12.webp",
       "width": 512,
       "height": 256,
+      "animated": false,
       "bytes": 15582,
       "sha256": "ce1573d19bba6f090bb6414e2a2c262e70cd9a86e733e77e068b2d5cf6d53f93"
     }

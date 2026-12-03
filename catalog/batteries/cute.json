@@ -1,14 +1,16 @@
 {
   "schema_version": 1,
+  "kind": "batteries",
   "id": "cute",
   "title": "Cute",
-  "batteries": [
+  "items": [
     {
       "id": "battery_cute_01",
       "file": "b_01.webp",
       "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/cute/b_01.webp",
       "width": 512,
       "height": 256,
+      "animated": false,
       "bytes": 8834,
       "sha256": "b63c4f75e3a4b686c9cc36290d6d68ec379ea2c0863f47c82fffd5f91e581934"
     },
@@ -18,6 +20,7 @@
       "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/cute/b_02.webp",
       "width": 512,
       "height": 256,
+      "animated": false,
       "bytes": 13290,
       "sha256": "7edced32830c2f4b195cc0d53cfe0a7c71432d16358e22754f12239646c1f46d"
     },
@@ -27,6 +30,7 @@
       "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/cute/b_03.webp",
       "width": 512,
       "height": 256,
+      "animated": false,
       "bytes": 12400,
       "sha256": "7d2054e14dcc9b5d4515513e797afa5c965128289622404c4f99b8dfd9f0b424"
     },
@@ -36,6 +40,7 @@
       "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/cute/b_04.webp",
       "width": 512,
       "height": 256,
+      "animated": false,
       "bytes": 16874,
       "sha256": "b1510a180f39194e4b7a30ccb3072e7e4ac6b12be8e0fc6a9a61e5e149beb32b"
     },
@@ -45,6 +50,7 @@
       "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/cute/b_05.webp",
       "width": 512,
       "height": 256,
+      "animated": false,
       "bytes": 14548,
       "sha256": "52c2c074e6928ea21b68525600eb46c6f5702429bb891a97e42b287e5b8994e4"
     },
@@ -54,6 +60,7 @@
       "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/cute/b_06.webp",
       "width": 512,
       "height": 256,
+      "animated": false,
       "bytes": 13092,
       "sha256": "2ef87fd4258cbb4924e75631c6abf34b7e5f0efa4d9838a76b63fc56049c0a3c"
     },
@@ -63,6 +70,7 @@
       "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/cute/b_07.webp",
       "width": 512,
       "height": 256,
+      "animated": false,
       "bytes": 11296,
       "sha256": "be0acf901d7419aaf2a2897cfd4549d4d83a3be5451008a1a16ff8376229ed95"
     },
@@ -72,6 +80,7 @@
       "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/cute/b_08.webp",
       "width": 512,
       "height": 256,
+      "animated": false,
       "bytes": 15154,
       "sha256": "c86ba4424a5f1d57a4e4b7bda20041d0e8c56d14dec58b8cac4a1ea950c65b93"
     },
@@ -81,6 +90,7 @@
       "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/cute/b_09.webp",
       "width": 512,
       "height": 256,
+      "animated": false,
       "bytes": 15662,
       "sha256": "1fb58c1475033cf59285926ea881076e7cba1d9d83f7ae90cc9c30e1e358571a"
     },
@@ -90,6 +100,7 @@
       "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/cute/b_10.webp",
       "width": 512,
       "height": 256,
+      "animated": false,
       "bytes": 15322,
       "sha256": "3fad98e2bc4905e1f3c36553587452390fc25ca57eaf62c31242b8cb4f140eba"
     },
@@ -99,6 +110,7 @@
       "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/cute/b_11.webp",
       "width": 512,
       "height": 256,
+      "animated": false,
       "bytes": 14228,
       "sha256": "f1a9f991123e967b2abe1b94f63b6518fb8db86aeb525982b0dcfd6b05167f69"
     },
@@ -108,6 +120,7 @@
       "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/cute/b_12.webp",
       "width": 512,
       "height": 256,
+      "animated": false,
       "bytes": 15130,
       "sha256": "8cd23edec39c38fdf80b0472dfb8e953ab461a56c5ea3b281bb9fdd898787026"
     }

@@ -1,14 +1,16 @@
 {
   "schema_version": 1,
+  "kind": "batteries",
   "id": "halloween",
   "title": "Halloween",
-  "batteries": [
+  "items": [
     {
       "id": "battery_halloween_01",
       "file": "b_01.webp",
       "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/halloween/b_01.webp",
       "width": 512,
       "height": 256,
+      "animated": false,
       "bytes": 16506,
       "sha256": "eae892ca75303514718f31318b125aa131c8e7b0c783f811c5f28498637c0c7d"
     },
@@ -18,6 +20,7 @@
       "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/halloween/b_02.webp",
       "width": 512,
       "height": 256,
+      "animated": false,
       "bytes": 11798,
       "sha256": "b7910e925370cd8c28ba32e52d9902b6ce15fa0e65284e16b6888c7e640dcf1a"
     },
@@ -27,6 +30,7 @@
       "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/halloween/b_03.webp",
       "width": 512,
       "height": 256,
+      "animated": false,
       "bytes": 9342,
       "sha256": "8eb7a3dfb5486a13f648222cd85856f24531315fc72ab9268def9cae6f49f0ac"
     },
@@ -36,6 +40,7 @@
       "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/halloween/b_04.webp",
       "width": 512,
       "height": 256,
+      "animated": false,
       "bytes": 10908,
       "sha256": "7185ac4aed0979a7f89196976f01282603bd5915359ed16b98eed7f546869c4b"
     },
@@ -45,6 +50,7 @@
       "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/halloween/b_05.webp",
       "width": 512,
       "height": 256,
+      "animated": false,
       "bytes": 14696,
       "sha256": "28a3ca12410449b8365bfd224dace296c1c9bd73a92bead46e9e0ec595ffe39c"
     },
@@ -54,6 +60,7 @@
       "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/halloween/b_06.webp",
       "width": 512,
       "height": 256,
+      "animated": false,
       "bytes": 11176,
       "sha256": "ebe60631699a583ab513589f84d5183a89c4f82b85a2871894c3ad497b68dd92"
     },
@@ -63,6 +70,7 @@
       "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/halloween/b_07.webp",
       "width": 512,
       "height": 256,
+      "animated": false,
       "bytes": 13136,
       "sha256": "950520c0e2c93285ad6655792da209c96ed71945e77be3022c6c82549435c0f8"
     },
@@ -72,6 +80,7 @@
       "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/halloween/b_08.webp",
       "width": 512,
       "height": 256,
+      "animated": false,
       "bytes": 11216,
       "sha256": "302605ef09cbef5d0dfe29f319ad74fd0e5434d720aa2e9b625b59b8e3088cad"
     },
@@ -81,6 +90,7 @@
       "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/halloween/b_09.webp",
       "width": 512,
       "height": 256,
+      "animated": false,
       "bytes": 14556,
       "sha256": "edff3e2f6bbf6428d8ca55de9472be3f2ca96b9db6a69a3be3bc9a64e7c549be"
     },
@@ -90,6 +100,7 @@
       "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/halloween/b_10.webp",
       "width": 512,
       "height": 256,
+      "animated": false,
       "bytes": 14802,
       "sha256": "b5c703c5dc2deeab5042399e3dcd2d08923b5530820426501d7fd4328e66af6b"
     },
@@ -99,6 +110,7 @@
       "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/halloween/b_11.webp",
       "width": 512,
       "height": 256,
+      "animated": false,
       "bytes": 14194,
       "sha256": "63507f1abf93925ac2ab62339be5e664e1a46f8ff0f0d7ce712b2006a2c952d7"
     },
@@ -108,6 +120,7 @@
       "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/halloween/b_12.webp",
       "width": 512,
       "height": 256,
+      "animated": false,
       "bytes": 15922,
       "sha256": "eedcbdf9bde2ab10f7659a14e92ea8501f1cd38d2b16e162e56c22319f9af948"
     }

@@ -1,13 +1,15 @@
 #!/usr/bin/env python3
-"""Generate + validate the battery catalog JSON from images/batteries/.
+"""Generate + validate the catalog JSON from images/.
 
     python3 scripts/generate_catalog.py            # write catalog/
     python3 scripts/generate_catalog.py --check    # validate only (exit 1 on problems)
 
+Sections come from scripts/categories.json (batteries, stickers, notch, ...).
 Layout produced (mirrors LoveSticker_AD):
-    catalog/manifest.json                 versions + list of category files
-    catalog/batteries/<category>.json     every battery with its raw GitHub image URL
-Images: images/batteries/<category>/b_NN.webp (WebP, keep each file small, ~10-30 KB).
+    catalog/manifest.json                 versions + every section and its category files
+    catalog/<kind>/<category>.json        items with their raw GitHub image URL
+    catalog/<kind>.json                   flat sections (e.g. notch)
+Images: images/<kind>/<category>/<prefix>_NN.webp, or images/<kind>/<prefix>_NN.webp when flat.
 Standard library only.
 """
 
@@ -24,81 +26,100 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 OWNER, REPO, BRANCH = "AllProject789", "Emoji_Battery_Android", "main"
 RAW_BASE = f"https://raw.githubusercontent.com/{OWNER}/{REPO}/{BRANCH}/"
-IMAGES = ROOT / "images" / "batteries"
 CATALOG = ROOT / "catalog"
 MAX_BYTES = 300 * 1024
+IGNORED = {".DS_Store", ".gitkeep"}
 
 
-def webp_size(data: bytes) -> tuple[int, int] | None:
-    """(width, height) of a WebP file, or None when it is not a valid WebP."""
+def webp_info(data: bytes) -> tuple[int, int, bool] | None:
+    """(width, height, animated) of a WebP file, or None when it is not a valid WebP."""
     if len(data) < 30 or data[:4] != b"RIFF" or data[8:12] != b"WEBP":
         return None
     chunk = data[12:16]
     if chunk == b"VP8X":
-        w = 1 + int.from_bytes(data[24:27], "little")
-        h = 1 + int.from_bytes(data[27:30], "little")
-        return w, h
+        animated = bool(data[20] & 0x02)
+        return 1 + int.from_bytes(data[24:27], "little"), 1 + int.from_bytes(data[27:30], "little"), animated
     if chunk == b"VP8L":
         b = struct.unpack("<I", data[21:25])[0]
-        return 1 + (b & 0x3FFF), 1 + ((b >> 14) & 0x3FFF)
+        return 1 + (b & 0x3FFF), 1 + ((b >> 14) & 0x3FFF), False
     if chunk == b"VP8 ":
         w, h = struct.unpack("<HH", data[26:30])
-        return w & 0x3FFF, h & 0x3FFF
+        return w & 0x3FFF, h & 0x3FFF, False
     return None
 
 
-def build() -> tuple[dict, dict[str, dict], list[str]]:
-    config = json.loads((ROOT / "scripts" / "categories.json").read_text())["categories"]
-    problems: list[str] = []
-    known = {c["id"] for c in config}
-    for d in sorted(p.name for p in IMAGES.iterdir() if p.is_dir()):
-        if d not in known:
-            problems.append(f"folder images/batteries/{d} is not listed in scripts/categories.json")
-
-    files: dict[str, dict] = {}
-    entries = []
-    total = 0
-    for c in config:
-        cid = c["id"]
-        folder = IMAGES / cid
-        if not folder.is_dir():
-            problems.append(f"missing folder images/batteries/{cid}")
+def scan(folder: Path, id_base: str, problems: list[str]) -> list[dict]:
+    items = []
+    for img in sorted(folder.glob("*.webp")):
+        data = img.read_bytes()
+        info = webp_info(data)
+        rel = img.relative_to(ROOT).as_posix()
+        if info is None:
+            problems.append(f"not a WebP: {rel}")
             continue
-        items = []
-        for img in sorted(folder.glob("*.webp")):
-            data = img.read_bytes()
-            size = webp_size(data)
-            if size is None:
-                problems.append(f"not a WebP: {img.relative_to(ROOT)}")
+        if len(data) > MAX_BYTES:
+            problems.append(f"too large ({len(data)} B): {rel}")
+        items.append({
+            "id": f"{id_base}_{img.stem.split('_')[-1]}",
+            "file": img.name,
+            "image_url": RAW_BASE + rel,
+            "width": info[0],
+            "height": info[1],
+            "animated": info[2],
+            "bytes": len(data),
+            "sha256": hashlib.sha256(data).hexdigest(),
+        })
+    for p in folder.iterdir():
+        if p.is_file() and p.suffix != ".webp" and p.name not in IGNORED:
+            problems.append(f"non-WebP file: {p.relative_to(ROOT).as_posix()}")
+    return items
+
+
+def build() -> tuple[dict, dict[str, dict], list[str]]:
+    config = json.loads((ROOT / "scripts" / "categories.json").read_text())["sections"]
+    problems: list[str] = []
+    files: dict[str, dict] = {}
+    sections = []
+    for sec in config:
+        kind, prefix = sec["kind"], sec["id_prefix"]
+        base = ROOT / "images" / kind
+        if not base.is_dir():
+            problems.append(f"missing folder images/{kind}")
+            continue
+        if sec.get("flat"):
+            items = scan(base, prefix, problems)
+            rel_file = f"catalog/{kind}.json"
+            files[rel_file] = {"schema_version": 1, "kind": kind, "title": sec.get("title", kind), "items": items}
+            sections.append({"kind": kind, "flat": True, "total": len(items), "file": rel_file})
+            continue
+        known = {c["id"] for c in sec["categories"]}
+        for d in sorted(p.name for p in base.iterdir() if p.is_dir()):
+            if d not in known:
+                problems.append(f"folder images/{kind}/{d} is not listed in scripts/categories.json")
+        entries, total = [], 0
+        for c in sec["categories"]:
+            folder = base / c["id"]
+            if not folder.is_dir():
+                problems.append(f"missing folder images/{kind}/{c['id']}")
                 continue
-            if len(data) > MAX_BYTES:
-                problems.append(f"too large ({len(data)} B): {img.relative_to(ROOT)}")
-            rel = img.relative_to(ROOT).as_posix()
-            items.append({
-                "id": f"battery_{cid}_{img.stem.split('_')[-1]}",
-                "file": img.name,
-                "image_url": RAW_BASE + rel,
-                "width": size[0],
-                "height": size[1],
-                "bytes": len(data),
-                "sha256": hashlib.sha256(data).hexdigest(),
-            })
-        others = [p.name for p in folder.iterdir() if p.is_file() and p.suffix != ".webp" and p.name != ".DS_Store"]
-        problems += [f"non-WebP file ignored: images/batteries/{cid}/{n}" for n in others]
-        rel_file = f"catalog/batteries/{cid}.json"
-        files[rel_file] = {"schema_version": 1, "id": cid, "title": c["title"], "batteries": items}
-        entries.append({"id": cid, "title": c["title"], "count": len(items), "file": rel_file})
-        total += len(items)
+            items = scan(folder, f"{prefix}_{c['id']}", problems)
+            rel_file = f"catalog/{kind}/{c['id']}.json"
+            files[rel_file] = {"schema_version": 1, "kind": kind, "id": c["id"], "title": c["title"], "items": items}
+            entry = {"id": c["id"], "title": c["title"], "count": len(items), "file": rel_file}
+            if c.get("retired"):
+                entry["retired"] = True
+            entries.append(entry)
+            total += len(items)
+        sections.append({"kind": kind, "total": total, "categories": entries})
 
     now = dt.datetime.now(dt.timezone.utc).replace(microsecond=0)
     manifest = {
-        "schema_version": 1,
+        "schema_version": 2,
         "catalog_version": now.strftime("%Y.%m.%d-%H%M%S"),
         "generated_at": now.isoformat().replace("+00:00", "Z"),
         "raw_base_url": RAW_BASE,
-        "total_categories": len(entries),
-        "total_batteries": total,
-        "categories": entries,
+        "totals": {s["kind"]: s["total"] for s in sections},
+        "sections": sections,
     }
     return manifest, files, problems
 
@@ -111,7 +132,7 @@ def main() -> int:
     manifest, files, problems = build()
     for p in problems:
         print("PROBLEM:", p)
-    print(f"{manifest['total_categories']} categories, {manifest['total_batteries']} batteries")
+    print(", ".join(f"{k}: {v}" for k, v in manifest["totals"].items()))
     if problems:
         print("NOT READY")
         return 1
@@ -119,15 +140,16 @@ def main() -> int:
         print("READY")
         return 0
 
-    out = CATALOG / "batteries"
-    out.mkdir(parents=True, exist_ok=True)
-    for stale in out.glob("*.json"):
-        if f"catalog/batteries/{stale.name}" not in files:
+    for stale in CATALOG.rglob("*.json"):
+        rel = stale.relative_to(ROOT).as_posix()
+        if rel != "catalog/manifest.json" and rel not in files:
             stale.unlink()
     for rel, body in files.items():
-        (ROOT / rel).write_text(json.dumps(body, indent=2, ensure_ascii=False) + "\n")
+        out = ROOT / rel
+        out.parent.mkdir(parents=True, exist_ok=True)
+        out.write_text(json.dumps(body, indent=2, ensure_ascii=False) + "\n")
     (CATALOG / "manifest.json").write_text(json.dumps(manifest, indent=2, ensure_ascii=False) + "\n")
-    print("wrote catalog/manifest.json +", len(files), "category files")
+    print("wrote catalog/manifest.json +", len(files), "files")
     return 0
 
 

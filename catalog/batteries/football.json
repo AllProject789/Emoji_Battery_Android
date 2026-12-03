@@ -1,14 +1,16 @@
 {
   "schema_version": 1,
+  "kind": "batteries",
   "id": "football",
   "title": "Football",
-  "batteries": [
+  "items": [
     {
       "id": "battery_football_01",
       "file": "b_01.webp",
       "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/football/b_01.webp",
       "width": 512,
       "height": 256,
+      "animated": false,
       "bytes": 13280,
       "sha256": "94b2025fbc076f754661c6a8d351cbb4a633a75dacc6fc2c41777a42b9937124"
     },
@@ -18,6 +20,7 @@
       "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/football/b_02.webp",
       "width": 512,
       "height": 256,
+      "animated": false,
       "bytes": 17192,
       "sha256": "48f8fcfb2681af104a0ed518783af542605ad774ba0fe019ed7db24230c4b828"
     },
@@ -27,6 +30,7 @@
       "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/football/b_03.webp",
       "width": 512,
       "height": 256,
+      "animated": false,
       "bytes": 12590,
       "sha256": "a7cb504a2cc31c847d009ff54603b757cea1af92c558e03972e6cce42f8d140e"
     },
@@ -36,6 +40,7 @@
       "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/football/b_04.webp",
       "width": 512,
       "height": 256,
+      "animated": false,
       "bytes": 16492,
       "sha256": "14b026e715b3ae57261ac09edf50efa8f8fedc34147042b46a729acf96daeb4c"
     },
@@ -45,6 +50,7 @@
       "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/football/b_05.webp",
       "width": 512,
       "height": 256,
+      "animated": false,
       "bytes": 16140,
       "sha256": "18460fe0778116bae09e5fddd159e5dabf16c64a20420ab3aa64089c16b96155"
     },
@@ -54,6 +60,7 @@
       "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/football/b_06.webp",
       "width": 512,
       "height": 256,
+      "animated": false,
       "bytes": 15212,
       "sha256": "76972fd493c2ca11ddf0b503af35ae8923e9726ca78cac685519e5867c30251d"
     },
@@ -63,6 +70,7 @@
       "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/football/b_07.webp",
       "width": 512,
       "height": 256,
+      "animated": false,
       "bytes": 16356,
       "sha256": "4b4c2bfa74454bf740658c06f3b923a0e7a53c1a288f3d4b64bac3b5b93c5525"
     },
@@ -72,6 +80,7 @@
       "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/football/b_08.webp",
       "width": 512,
       "height": 256,
+      "animated": false,
       "bytes": 17406,
       "sha256": "4ae5ed282b8aed7707da5738d1d43612f905111bb76ddd88db5d6716023f3cf5"
     },
@@ -81,6 +90,7 @@
       "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/football/b_09.webp",
       "width": 512,
       "height": 256,
+      "animated": false,
       "bytes": 14744,
       "sha256": "8ad002d17906071ed187a860866f54a4b8976a529fdaf03c4caa1591642dde99"
     },
@@ -90,6 +100,7 @@
       "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/football/b_10.webp",
       "width": 512,
       "height": 256,
+      "animated": false,
       "bytes": 11652,
       "sha256": "85918da751f3839a4459aa8fdf3743a57315d9b65d5355e7fa4de87bd756d32a"
     },
@@ -99,6 +110,7 @@
       "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/football/b_11.webp",
       "width": 512,
       "height": 256,
+      "animated": false,
       "bytes": 19132,
       "sha256": "380a70acb9c7adec44f61ebb24791509f9a9ae8e2e5407e862a3853229496e8e"
     },
@@ -108,6 +120,7 @@
       "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/football/b_12.webp",
       "width": 512,
       "height": 256,
+      "animated": false,
       "bytes": 21044,
       "sha256": "71bc5b8c79d965901af8fb7a79c08912159a80af5b69c838c14ad0c8c458164f"
     }

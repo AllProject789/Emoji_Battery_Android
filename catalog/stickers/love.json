@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "kind": "stickers",
+  "id": "love",
+  "title": "Love",
+  "items": [
+    {
+      "id": "sticker_love_01",
+      "file": "s_01.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/stickers/love/s_01.webp",
+      "width": 256,
+      "height": 256,
+      "animated": true,
+      "bytes": 181242,
+      "sha256": "f8b42ed49fd27a6221b3d59e16c6645a67ce0fb37a95669ab0aa67727653f492"
+    }
+  ]
+}

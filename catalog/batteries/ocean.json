@@ -1,14 +1,16 @@
 {
   "schema_version": 1,
+  "kind": "batteries",
   "id": "ocean",
   "title": "Ocean",
-  "batteries": [
+  "items": [
     {
       "id": "battery_ocean_01",
       "file": "b_01.webp",
       "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/ocean/b_01.webp",
       "width": 512,
       "height": 256,
+      "animated": false,
       "bytes": 15890,
       "sha256": "2b85da378d71a0fd2288d2b238b9a0198033062cef490a512d8fc4fdbd460dfd"
     },
@@ -18,6 +20,7 @@
       "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/ocean/b_02.webp",
       "width": 512,
       "height": 256,
+      "animated": false,
       "bytes": 9322,
       "sha256": "e89898d426acf6c937bdbc097a1ffe4ea685b869e83c467d6365f166533fa102"
     },
@@ -27,6 +30,7 @@
       "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/ocean/b_03.webp",
       "width": 512,
       "height": 256,
+      "animated": false,
       "bytes": 15630,
       "sha256": "21075cccb970bace03993dda8b9c55192d3efd6c81d7bada480b4d7330e62af8"
     },
@@ -36,6 +40,7 @@
       "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/ocean/b_04.webp",
       "width": 512,
       "height": 256,
+      "animated": false,
       "bytes": 15774,
       "sha256": "37f6ed0d71f1b5eee05016a0886a829049619b606943c44fd55d2e935975f0e8"
     },
@@ -45,6 +50,7 @@
       "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/ocean/b_05.webp",
       "width": 512,
       "height": 256,
+      "animated": false,
       "bytes": 13748,
       "sha256": "f6f10904406af44bfe3ca6d1c9a9828b5abad5c6b834d6eafb3539238f3a26ff"
     },
@@ -54,6 +60,7 @@
       "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/ocean/b_06.webp",
       "width": 512,
       "height": 256,
+      "animated": false,
       "bytes": 10382,
       "sha256": "52c9d0282ac3144cdc9ff7e4bb406892d5551bf0e1e85f332ed95edb9fc7eb7e"
     },
@@ -63,6 +70,7 @@
       "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/ocean/b_07.webp",
       "width": 512,
       "height": 256,
+      "animated": false,
       "bytes": 11786,
       "sha256": "103d71d3449230410fea0e9104e25b33b211680d7756a24806ea09051b5845d7"
     },
@@ -72,6 +80,7 @@
       "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/ocean/b_08.webp",
       "width": 512,
       "height": 256,
+      "animated": false,
       "bytes": 14768,
       "sha256": "0f2a2f2abc3513bead79ea3b0a8607eea74665cb681fccd42aea98f8033d7e54"
     },
@@ -81,6 +90,7 @@
       "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/ocean/b_09.webp",
       "width": 512,
       "height": 256,
+      "animated": false,
       "bytes": 9700,
       "sha256": "920f4d7806ca69eff4d41b5819be7e2e316c5e95150a6285aebdf80ee18daecd"
     },
@@ -90,6 +100,7 @@
       "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/ocean/b_10.webp",
       "width": 512,
       "height": 256,
+      "animated": false,
       "bytes": 11958,
       "sha256": "f4fc32471568b46a2a78b078511870a282923236b2c104365ade2bfbba167dc6"
     },
@@ -99,6 +110,7 @@
       "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/ocean/b_11.webp",
       "width": 512,
       "height": 256,
+      "animated": false,
       "bytes": 12528,
       "sha256": "469ac8f36a5ae8e7a96a6fd48526d2cfde4b990ec091250e5e8c8af45a927dc1"
     },
@@ -108,6 +120,7 @@
       "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/ocean/b_12.webp",
       "width": 512,
       "height": 256,
+      "animated": false,
       "bytes": 18534,
       "sha256": "e07855b7cb3b32357e28315d0246cb42cdefb54545f304f6addd031c97ca6991"
     }

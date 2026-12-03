@@ -1,0 +1,128 @@
+{
+  "schema_version": 1,
+  "kind": "stickers",
+  "id": "chibi",
+  "title": "Chibi",
+  "items": [
+    {
+      "id": "sticker_chibi_01",
+      "file": "s_01.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/stickers/chibi/s_01.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 21578,
+      "sha256": "dd726908ca0b00be1cb2af32778826de079a128bc92cd3363339734c87c24eeb"
+    },
+    {
+      "id": "sticker_chibi_02",
+      "file": "s_02.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/stickers/chibi/s_02.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 15460,
+      "sha256": "c167f5fd687418e2f81b0eee80122a8965eb1f90ce2b7b4c8e7a802a63278732"
+    },
+    {
+      "id": "sticker_chibi_03",
+      "file": "s_03.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/stickers/chibi/s_03.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 17914,
+      "sha256": "1eef94ca5175ff681040da8aefe59d171aa3431cabd08f76748c722a8ba2e3ff"
+    },
+    {
+      "id": "sticker_chibi_04",
+      "file": "s_04.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/stickers/chibi/s_04.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 14992,
+      "sha256": "d4e387891a7623d1bc534c300d59c22d78cd5bb492f45bd72beb925f7263906c"
+    },
+    {
+      "id": "sticker_chibi_05",
+      "file": "s_05.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/stickers/chibi/s_05.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 18100,
+      "sha256": "b097c89559ccd15ffb02dad263d4029eb9ddc28fcf5cd2031d105eee06781800"
+    },
+    {
+      "id": "sticker_chibi_06",
+      "file": "s_06.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/stickers/chibi/s_06.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 18480,
+      "sha256": "a9718de2c9a9fdd61ed351742dfa9ff51be98943f193cd7e10435348b1244ae3"
+    },
+    {
+      "id": "sticker_chibi_07",
+      "file": "s_07.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/stickers/chibi/s_07.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 15166,
+      "sha256": "c1d4ba60d0bf5273d1a43292b555feff2f6d23583d479aada7d6818299715b0d"
+    },
+    {
+      "id": "sticker_chibi_08",
+      "file": "s_08.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/stickers/chibi/s_08.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 19246,
+      "sha256": "9ed2fe4c79ed0aeb71a705219c96c8cc3eeb73fcff6d55087d86a273f1c944fb"
+    },
+    {
+      "id": "sticker_chibi_09",
+      "file": "s_09.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/stickers/chibi/s_09.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 15468,
+      "sha256": "d22e2208a6b48f50519f799e31c13a9aefcb57b95871d4ceed3d54a500dc6d39"
+    },
+    {
+      "id": "sticker_chibi_10",
+      "file": "s_10.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/stickers/chibi/s_10.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 18706,
+      "sha256": "6b9cb1680457d632fc2241589ec06137eadfdf7fee7c93247af7449c4a02ea07"
+    },
+    {
+      "id": "sticker_chibi_11",
+      "file": "s_11.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/stickers/chibi/s_11.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 15592,
+      "sha256": "e8745949d02a8d10096511a54edeb981ae4e9cee05d715f0c3fa4855f97ded09"
+    },
+    {
+      "id": "sticker_chibi_12",
+      "file": "s_12.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/stickers/chibi/s_12.webp",
+      "width": 256,
+      "height": 256,
+      "animated": false,
+      "bytes": 20174,
+      "sha256": "e153872a7b7b1625ee0093e95809cd4b7189ebb05d8914c078a9f691bf0af296"
+    }
+  ]
+}
