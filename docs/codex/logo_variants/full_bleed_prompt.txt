@@ -1,4 +1,0 @@
-Tool: built-in image_gen edit
-Source: side_hug_512.png
-
-Edit this exact app icon. Remove ONLY its rounded outer corners and the off-white empty areas outside those corners. Extend the existing lavender/pink sky, soft clouds and subtle sparkles naturally into all four corners so the artwork fills the ENTIRE square edge to edge. Output a full-bleed square PNG with an opaque background, NO rounded-corner mask, NO white/off-white margin, NO border and NO transparency. Preserve the bear, hat, scarf, glossy pink vertical battery, lightning bolt and exact '90%' lettering with the same shapes, positions, colors, proportions and rendering. Do not redesign or crop the composition; only complete the missing background in the corners. Target export is 512x512.
