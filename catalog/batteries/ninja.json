@@ -5,124 +5,124 @@
   "title": "Ninja",
   "items": [
     {
-      "id": "battery_ninja_01",
-      "file": "b_01.webp",
-      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/ninja/b_01.webp",
+      "id": "battery_ninja_13",
+      "file": "b_13.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/ninja/b_13.webp",
       "width": 512,
       "height": 256,
       "animated": false,
-      "bytes": 11490,
-      "sha256": "b16c107ed92b4932e7967e65de799a53f3530d35bb57800653cc83c3caa7a876"
+      "bytes": 11980,
+      "sha256": "25428d38fdff2d04ccc43694fcb23d6a92f753df6eb0e6471f9236f14c3f3251"
     },
     {
-      "id": "battery_ninja_02",
-      "file": "b_02.webp",
-      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/ninja/b_02.webp",
+      "id": "battery_ninja_14",
+      "file": "b_14.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/ninja/b_14.webp",
+      "width": 512,
+      "height": 256,
+      "animated": false,
+      "bytes": 11920,
+      "sha256": "48df6760d586bd5d0d726bea4fccb8d03e17284ab6fadfa2ff29fe95d1e427c1"
+    },
+    {
+      "id": "battery_ninja_15",
+      "file": "b_15.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/ninja/b_15.webp",
+      "width": 512,
+      "height": 256,
+      "animated": false,
+      "bytes": 13126,
+      "sha256": "178f757be72961c921c5f53635077162879f5b660f2bb7d71a68d0724f1b5a60"
+    },
+    {
+      "id": "battery_ninja_16",
+      "file": "b_16.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/ninja/b_16.webp",
+      "width": 512,
+      "height": 256,
+      "animated": false,
+      "bytes": 13948,
+      "sha256": "1ca93b85faf269e3684a791083c26b582a083207c7ea82289dabfabf19c32d60"
+    },
+    {
+      "id": "battery_ninja_17",
+      "file": "b_17.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/ninja/b_17.webp",
       "width": 512,
       "height": 256,
       "animated": false,
       "bytes": 11322,
-      "sha256": "d0b1f956c99a320a0d7644488fcd1e226ac23f58270b1a9e80d08ed2f4e230e6"
+      "sha256": "7c6ac3e823aac89f023fb5d50d2c7913fcd866a05b77baafcd09b82bb787f155"
     },
     {
-      "id": "battery_ninja_03",
-      "file": "b_03.webp",
-      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/ninja/b_03.webp",
+      "id": "battery_ninja_18",
+      "file": "b_18.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/ninja/b_18.webp",
       "width": 512,
       "height": 256,
       "animated": false,
-      "bytes": 9840,
-      "sha256": "4689cb2c8251ae38d596479502f636bd46ea2cbd8e00ccf96a1c17c5a9f9c385"
+      "bytes": 11914,
+      "sha256": "c133fbb215b1b97e09edb9f260e8b6fbc6d0326d2c70c7d7083c9b5a71ffd92f"
     },
     {
-      "id": "battery_ninja_04",
-      "file": "b_04.webp",
-      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/ninja/b_04.webp",
+      "id": "battery_ninja_19",
+      "file": "b_19.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/ninja/b_19.webp",
       "width": 512,
       "height": 256,
       "animated": false,
-      "bytes": 13526,
-      "sha256": "7c253717edaee716f42122b8dc3082a40f6132f5f22bf32109379388213c278d"
+      "bytes": 12104,
+      "sha256": "2494eec37fb0949e7526cead0a437a9b975ed34e0e06c49b2d05d0c11956c25f"
     },
     {
-      "id": "battery_ninja_05",
-      "file": "b_05.webp",
-      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/ninja/b_05.webp",
+      "id": "battery_ninja_20",
+      "file": "b_20.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/ninja/b_20.webp",
       "width": 512,
       "height": 256,
       "animated": false,
-      "bytes": 11524,
-      "sha256": "2bea6d7711ff26748e11cf2ccc7c6fac22e5becde92ea8cded004badd88b8f1b"
+      "bytes": 14414,
+      "sha256": "9c54571c8d19ef6699e6bfae0b58c43bde82d1650b3a5d0b41dcc4b01942202e"
     },
     {
-      "id": "battery_ninja_06",
-      "file": "b_06.webp",
-      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/ninja/b_06.webp",
+      "id": "battery_ninja_21",
+      "file": "b_21.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/ninja/b_21.webp",
       "width": 512,
       "height": 256,
       "animated": false,
-      "bytes": 11974,
-      "sha256": "c5e9b3a6ecbd40543f6b52eff30c5d1000dd0eb68b550f0af39e28f829b6fa3c"
+      "bytes": 12296,
+      "sha256": "acabd359138eae19f26e71bac7d2a1b5e66176eaebe18ad197811bba876a4d9d"
     },
     {
-      "id": "battery_ninja_07",
-      "file": "b_07.webp",
-      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/ninja/b_07.webp",
+      "id": "battery_ninja_22",
+      "file": "b_22.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/ninja/b_22.webp",
       "width": 512,
       "height": 256,
       "animated": false,
-      "bytes": 11950,
-      "sha256": "9fe4fde3776a7dea3571fbcbcfc289f8a16d3fee255d193efd1a7f33fe4a17e5"
+      "bytes": 12366,
+      "sha256": "0d8090992a415185a4df7118f232932a7a47e9abb5bfd8cd013e8353391a6c37"
     },
     {
-      "id": "battery_ninja_08",
-      "file": "b_08.webp",
-      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/ninja/b_08.webp",
+      "id": "battery_ninja_23",
+      "file": "b_23.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/ninja/b_23.webp",
       "width": 512,
       "height": 256,
       "animated": false,
-      "bytes": 13984,
-      "sha256": "89528b5df94ceb0487783707c1790d1f7c6997788e4376cd95faf0978692afcb"
+      "bytes": 12770,
+      "sha256": "b2f1f66ce9bd4d3e1d1b80bb474e67320babd9e6a72b0f29013b7e8f977ff4dd"
     },
     {
-      "id": "battery_ninja_09",
-      "file": "b_09.webp",
-      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/ninja/b_09.webp",
+      "id": "battery_ninja_24",
+      "file": "b_24.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/ninja/b_24.webp",
       "width": 512,
       "height": 256,
       "animated": false,
-      "bytes": 12200,
-      "sha256": "edfb29b03aae10a882dc05b0d1b745dc708736af6f2b0a943f59747649f13d7c"
-    },
-    {
-      "id": "battery_ninja_10",
-      "file": "b_10.webp",
-      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/ninja/b_10.webp",
-      "width": 512,
-      "height": 256,
-      "animated": false,
-      "bytes": 12080,
-      "sha256": "c259638bdfdb6d3f85b5825f85c48f2cedd57db8aac45f2167da717c0403e833"
-    },
-    {
-      "id": "battery_ninja_11",
-      "file": "b_11.webp",
-      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/ninja/b_11.webp",
-      "width": 512,
-      "height": 256,
-      "animated": false,
-      "bytes": 12720,
-      "sha256": "2ad42c04a11156fec7be8bf26896b641531101996cd2772021eadabc4947b8df"
-    },
-    {
-      "id": "battery_ninja_12",
-      "file": "b_12.webp",
-      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/ninja/b_12.webp",
-      "width": 512,
-      "height": 256,
-      "animated": false,
-      "bytes": 11510,
-      "sha256": "f964177a7ff8591e4b9532ba0406e3f263abe2a2e086dec0004e828046b933a0"
+      "bytes": 11852,
+      "sha256": "a58ecde1c19337a269d5fe2658977f18f9bac09dc4efdb396b68aa48daf37e2d"
     }
   ]
 }
