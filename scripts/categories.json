@@ -1,0 +1,23 @@
+{
+  "_comment": "Category order + display titles. Folder name under images/batteries/ = id. Order matches the app's Home rows.",
+  "categories": [
+    {"id": "trending", "title": "Trending"},
+    {"id": "christmas", "title": "Christmas"},
+    {"id": "gta6", "title": "GTA 6"},
+    {"id": "ninja", "title": "Ninja"},
+    {"id": "cute", "title": "Cute"},
+    {"id": "animal", "title": "Animal"},
+    {"id": "fruit", "title": "Fruit"},
+    {"id": "love", "title": "Love"},
+    {"id": "nature", "title": "Nature"},
+    {"id": "bunnies", "title": "Bunnies"},
+    {"id": "ocean", "title": "Ocean"},
+    {"id": "sweets", "title": "Sweets"},
+    {"id": "space", "title": "Space"},
+    {"id": "dino", "title": "Dino"},
+    {"id": "halloween", "title": "Halloween"},
+    {"id": "football", "title": "Football"},
+    {"id": "kpop", "title": "K-Pop"},
+    {"id": "food", "title": "Food"}
+  ]
+}

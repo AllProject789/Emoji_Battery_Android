@@ -1,0 +1,115 @@
+{
+  "schema_version": 1,
+  "id": "christmas",
+  "title": "Christmas",
+  "batteries": [
+    {
+      "id": "battery_christmas_01",
+      "file": "b_01.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/christmas/b_01.webp",
+      "width": 512,
+      "height": 256,
+      "bytes": 13172,
+      "sha256": "3ee72430b5ae7a70f2ee17dc0afee4d3c3c8f5551aab0f4cbf7dab200f455f45"
+    },
+    {
+      "id": "battery_christmas_02",
+      "file": "b_02.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/christmas/b_02.webp",
+      "width": 512,
+      "height": 256,
+      "bytes": 12950,
+      "sha256": "1b7417fb6a011ee82b41b246ea701b8ca5a2ac24d930787048ded1f048d7bc52"
+    },
+    {
+      "id": "battery_christmas_03",
+      "file": "b_03.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/christmas/b_03.webp",
+      "width": 512,
+      "height": 256,
+      "bytes": 11438,
+      "sha256": "0fd16c88b288aef070bb8a9e6d100eb2f2348a3987699f14a41a406994b6df46"
+    },
+    {
+      "id": "battery_christmas_04",
+      "file": "b_04.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/christmas/b_04.webp",
+      "width": 512,
+      "height": 256,
+      "bytes": 12896,
+      "sha256": "1c4fdbe3a64d17660535da1e079a785f72fb1feb6badb28387401a313ed855f1"
+    },
+    {
+      "id": "battery_christmas_05",
+      "file": "b_05.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/christmas/b_05.webp",
+      "width": 512,
+      "height": 256,
+      "bytes": 14606,
+      "sha256": "5538b931a9907835e6b23001198c4b863c02d97bd503d62d8ec3dc09936ea469"
+    },
+    {
+      "id": "battery_christmas_06",
+      "file": "b_06.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/christmas/b_06.webp",
+      "width": 512,
+      "height": 256,
+      "bytes": 9888,
+      "sha256": "6c56a4559d69357e785c84786fbb968e60248cc142f09865d70b1601f846de7d"
+    },
+    {
+      "id": "battery_christmas_07",
+      "file": "b_07.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/christmas/b_07.webp",
+      "width": 512,
+      "height": 256,
+      "bytes": 13936,
+      "sha256": "e29accdbf06fd1202cafb65aa00124b19345fd9822c92269ee8ffac255bc14c8"
+    },
+    {
+      "id": "battery_christmas_08",
+      "file": "b_08.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/christmas/b_08.webp",
+      "width": 512,
+      "height": 256,
+      "bytes": 14968,
+      "sha256": "1dd69e017d96d53f59f98658e8eb30cfc97d94ae6db4b7f1d6b8f430058a4f49"
+    },
+    {
+      "id": "battery_christmas_09",
+      "file": "b_09.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/christmas/b_09.webp",
+      "width": 512,
+      "height": 256,
+      "bytes": 14182,
+      "sha256": "4e4c8b1c5acb0aac15828f57515200e0d1878dca1f38e0a39e290c51b3822eb9"
+    },
+    {
+      "id": "battery_christmas_10",
+      "file": "b_10.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/christmas/b_10.webp",
+      "width": 512,
+      "height": 256,
+      "bytes": 11600,
+      "sha256": "9cebbbc6136c304daabce2b3965771102743ad8a99d36cff18ef58277144c6b7"
+    },
+    {
+      "id": "battery_christmas_11",
+      "file": "b_11.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/christmas/b_11.webp",
+      "width": 512,
+      "height": 256,
+      "bytes": 14666,
+      "sha256": "7a2cfc31613060dd08f6cca653899a86761a6423d00d30faddbc647e2ccb5f1c"
+    },
+    {
+      "id": "battery_christmas_12",
+      "file": "b_12.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/christmas/b_12.webp",
+      "width": 512,
+      "height": 256,
+      "bytes": 14292,
+      "sha256": "1b0fd79cc467538e869980177b9a071890608a215b845f53caa04813795233f5"
+    }
+  ]
+}
