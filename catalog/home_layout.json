@@ -12,8 +12,7 @@
    "title": "GTA 6",
    "button": "Explore",
    "row": true,
-   "border": "#B13BFF",
-   "height": 110
+   "border": "#B13BFF"
   },
   {
    "type": "categories",
