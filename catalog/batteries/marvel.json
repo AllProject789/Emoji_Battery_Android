@@ -103,6 +103,26 @@
       "animated": false,
       "bytes": 4774,
       "sha256": "2d48eba695678b8b0c8aea15fee8a1e142e988ce3c8b5a21415bad03b26327e8"
+    },
+    {
+      "id": "battery_marvel_11",
+      "file": "b_11.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/marvel/b_11.webp",
+      "width": 512,
+      "height": 512,
+      "animated": false,
+      "bytes": 41636,
+      "sha256": "fe0d3a05d6fccc23fe6cabd0e669f4af588bff821f0ae0c3abc9a6ab23c0b7c5"
+    },
+    {
+      "id": "battery_marvel_12",
+      "file": "b_12.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/marvel/b_12.webp",
+      "width": 512,
+      "height": 512,
+      "animated": false,
+      "bytes": 42666,
+      "sha256": "e7cfa7abd6775f76f64d28e6b2c6e4a91b3cbe116a820c297713031daf52506e"
     }
   ]
 }

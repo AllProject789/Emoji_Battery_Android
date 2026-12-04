@@ -1,10 +1,10 @@
 {
   "schema_version": 2,
-  "catalog_version": "2026.12.04-044203",
-  "generated_at": "2026-12-04T04:42:03Z",
+  "catalog_version": "2026.12.04-044359",
+  "generated_at": "2026-12-04T04:43:59Z",
   "raw_base_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/",
   "totals": {
-    "batteries": 534,
+    "batteries": 540,
     "stickers": 130,
     "notch": 8,
     "emojis": 399,
@@ -17,7 +17,7 @@
   "sections": [
     {
       "kind": "batteries",
-      "total": 534,
+      "total": 540,
       "categories": [
         {
           "id": "trending",
@@ -160,7 +160,7 @@
         {
           "id": "mickey",
           "title": "Mickey",
-          "count": 10,
+          "count": 12,
           "file": "catalog/batteries/mickey.json"
         },
         {
@@ -178,7 +178,7 @@
         {
           "id": "loopy",
           "title": "Loopy",
-          "count": 10,
+          "count": 12,
           "file": "catalog/batteries/loopy.json"
         },
         {
@@ -202,7 +202,7 @@
         {
           "id": "marvel",
           "title": "Marvel",
-          "count": 10,
+          "count": 12,
           "file": "catalog/batteries/marvel.json"
         },
         {
