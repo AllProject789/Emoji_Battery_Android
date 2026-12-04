@@ -103,6 +103,26 @@
       "animated": false,
       "bytes": 9814,
       "sha256": "42c99530916d39e5ad75d09f050dce28cb1632495d271fa9acca41d995c584b0"
+    },
+    {
+      "id": "battery_mr_bean_11",
+      "file": "b_11.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/mr_bean/b_11.webp",
+      "width": 512,
+      "height": 512,
+      "animated": false,
+      "bytes": 48388,
+      "sha256": "0ca087c4ca2f3833e41271c89619d7426d7ee576fc8865956f3bb0ae949c2a92"
+    },
+    {
+      "id": "battery_mr_bean_12",
+      "file": "b_12.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/mr_bean/b_12.webp",
+      "width": 512,
+      "height": 512,
+      "animated": false,
+      "bytes": 52200,
+      "sha256": "5fc262bf9b33e567c6881e4506c4514af56661c1ba95e2811c720faddcecb668"
     }
   ]
 }

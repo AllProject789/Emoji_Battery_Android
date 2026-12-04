@@ -103,6 +103,26 @@
       "animated": false,
       "bytes": 12458,
       "sha256": "eb5067dacd4f840f7a923c5605ce30539a11397d9d1ae8e9cbb7a04ea1faa162"
+    },
+    {
+      "id": "emoji_mickey_11",
+      "file": "e_11.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/mickey/e_11.webp",
+      "width": 512,
+      "height": 512,
+      "animated": false,
+      "bytes": 31786,
+      "sha256": "98aa83ea771ca8142cbeb048087a538233caa2b415959b3711ec8ac747629cbf"
+    },
+    {
+      "id": "emoji_mickey_12",
+      "file": "e_12.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/mickey/e_12.webp",
+      "width": 512,
+      "height": 512,
+      "animated": false,
+      "bytes": 27954,
+      "sha256": "f05a471f18771751975801c6fdd58e53dedf92cef6e58fdc888a11facf8be0a1"
     }
   ]
 }

@@ -103,6 +103,26 @@
       "animated": false,
       "bytes": 25838,
       "sha256": "09fce6b1c77fa698b44d44b7ad9174dce4d9a513f04360dc7790b2af2cd74fec"
+    },
+    {
+      "id": "emoji_labubu_11",
+      "file": "e_11.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/labubu/e_11.webp",
+      "width": 512,
+      "height": 512,
+      "animated": false,
+      "bytes": 38086,
+      "sha256": "399f206dbdbc1376ef31f051400b75ea03008f7b64875a2786aa953b93d2ff8e"
+    },
+    {
+      "id": "emoji_labubu_12",
+      "file": "e_12.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/labubu/e_12.webp",
+      "width": 512,
+      "height": 512,
+      "animated": false,
+      "bytes": 44146,
+      "sha256": "e22f29b15e08ff807b33158ea6fb5abaa8d5c7a760a57bdc57d825c121f473d3"
     }
   ]
 }

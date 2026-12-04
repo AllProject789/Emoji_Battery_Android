@@ -1,13 +1,13 @@
 {
   "schema_version": 2,
-  "catalog_version": "2026.12.04-044537",
-  "generated_at": "2026-12-04T04:45:37Z",
+  "catalog_version": "2026.12.04-044755",
+  "generated_at": "2026-12-04T04:47:55Z",
   "raw_base_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/",
   "totals": {
-    "batteries": 544,
+    "batteries": 546,
     "stickers": 130,
     "notch": 8,
-    "emojis": 401,
+    "emojis": 407,
     "backgrounds": 50,
     "troll": 12,
     "animations": 6,
@@ -17,7 +17,7 @@
   "sections": [
     {
       "kind": "batteries",
-      "total": 544,
+      "total": 546,
       "categories": [
         {
           "id": "trending",
@@ -148,7 +148,7 @@
         {
           "id": "mr_bean",
           "title": "Mr Bean",
-          "count": 10,
+          "count": 12,
           "file": "catalog/batteries/mr_bean.json"
         },
         {
@@ -294,7 +294,7 @@
     },
     {
       "kind": "emojis",
-      "total": 401,
+      "total": 407,
       "categories": [
         {
           "id": "trending",
@@ -407,7 +407,7 @@
         {
           "id": "marvel",
           "title": "Marvel",
-          "count": 10,
+          "count": 12,
           "file": "catalog/emojis/marvel.json"
         },
         {
@@ -425,13 +425,13 @@
         {
           "id": "labubu",
           "title": "Labubu",
-          "count": 10,
+          "count": 12,
           "file": "catalog/emojis/labubu.json"
         },
         {
           "id": "mickey",
           "title": "Mickey",
-          "count": 10,
+          "count": 12,
           "file": "catalog/emojis/mickey.json"
         },
         {
