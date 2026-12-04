@@ -1,0 +1,174 @@
+{
+ "version": 1,
+ "blocks": [
+  {
+   "type": "native"
+  },
+  {
+   "type": "card",
+   "style": "collection",
+   "category": "gta6",
+   "image": "gta6_hero.webp",
+   "title": "GTA 6",
+   "button": "Explore"
+  },
+  {
+   "type": "categories",
+   "count": 3
+  },
+  {
+   "type": "native"
+  },
+  {
+   "type": "card",
+   "style": "explore",
+   "category": "christmas",
+   "image": "christmas_card.webp"
+  },
+  {
+   "type": "categories",
+   "count": 3
+  },
+  {
+   "type": "native"
+  },
+  {
+   "type": "card",
+   "style": "explore",
+   "category": "bunnies",
+   "image": "bunnies_card.webp"
+  },
+  {
+   "type": "categories",
+   "count": 3
+  },
+  {
+   "type": "native"
+  },
+  {
+   "type": "card",
+   "style": "collection",
+   "category": "ninja",
+   "image": "ninja_hero.webp",
+   "title": "Ninja",
+   "button": "Explore"
+  },
+  {
+   "type": "categories",
+   "count": 3
+  },
+  {
+   "type": "native"
+  },
+  {
+   "type": "card",
+   "style": "explore",
+   "category": "halloween",
+   "image": "halloween_card.webp"
+  },
+  {
+   "type": "categories",
+   "count": 3
+  },
+  {
+   "type": "native"
+  },
+  {
+   "type": "card",
+   "style": "collection",
+   "category": "space",
+   "image": "space_hero.webp",
+   "title": "Space",
+   "button": "Explore"
+  },
+  {
+   "type": "categories",
+   "count": 3
+  },
+  {
+   "type": "native"
+  },
+  {
+   "type": "card",
+   "style": "explore",
+   "category": "ocean",
+   "image": "ocean_card.webp"
+  },
+  {
+   "type": "categories",
+   "count": 3
+  },
+  {
+   "type": "native"
+  },
+  {
+   "type": "card",
+   "style": "collection",
+   "category": "sweets",
+   "image": "sweets_hero.webp",
+   "title": "Sweets",
+   "button": "Explore"
+  },
+  {
+   "type": "categories",
+   "count": 3
+  },
+  {
+   "type": "native"
+  },
+  {
+   "type": "card",
+   "style": "explore",
+   "category": "dino",
+   "image": "dino_card.webp"
+  },
+  {
+   "type": "categories",
+   "count": 3
+  },
+  {
+   "type": "native"
+  },
+  {
+   "type": "card",
+   "style": "explore",
+   "category": "love",
+   "image": "love_card.webp"
+  },
+  {
+   "type": "categories",
+   "count": 3
+  },
+  {
+   "type": "native"
+  },
+  {
+   "type": "card",
+   "style": "collection",
+   "category": "fruit",
+   "image": "fruit_hero.webp",
+   "title": "Fruit",
+   "button": "Explore"
+  },
+  {
+   "type": "categories",
+   "count": 3
+  },
+  {
+   "type": "native"
+  },
+  {
+   "type": "card",
+   "style": "explore",
+   "category": "animal",
+   "image": "animal_card.webp"
+  },
+  {
+   "type": "categories",
+   "count": 3
+  },
+  {
+   "type": "native"
+  }
+ ]
+}
