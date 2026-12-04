@@ -1,13 +1,13 @@
 {
   "schema_version": 2,
-  "catalog_version": "2026.12.04-044755",
-  "generated_at": "2026-12-04T04:47:55Z",
+  "catalog_version": "2026.12.04-044912",
+  "generated_at": "2026-12-04T04:49:12Z",
   "raw_base_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/",
   "totals": {
     "batteries": 546,
     "stickers": 130,
     "notch": 8,
-    "emojis": 407,
+    "emojis": 411,
     "backgrounds": 50,
     "troll": 12,
     "animations": 6,
@@ -294,7 +294,7 @@
     },
     {
       "kind": "emojis",
-      "total": 407,
+      "total": 411,
       "categories": [
         {
           "id": "trending",
@@ -413,7 +413,7 @@
         {
           "id": "mr_bean",
           "title": "Mr Bean",
-          "count": 10,
+          "count": 12,
           "file": "catalog/emojis/mr_bean.json"
         },
         {
@@ -443,7 +443,7 @@
         {
           "id": "oggy",
           "title": "Oggy",
-          "count": 10,
+          "count": 12,
           "file": "catalog/emojis/oggy.json"
         },
         {
