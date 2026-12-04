@@ -1,13 +1,13 @@
 {
   "schema_version": 2,
-  "catalog_version": "2026.12.04-044359",
-  "generated_at": "2026-12-04T04:43:59Z",
+  "catalog_version": "2026.12.04-044537",
+  "generated_at": "2026-12-04T04:45:37Z",
   "raw_base_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/",
   "totals": {
-    "batteries": 540,
+    "batteries": 544,
     "stickers": 130,
     "notch": 8,
-    "emojis": 399,
+    "emojis": 401,
     "backgrounds": 50,
     "troll": 12,
     "animations": 6,
@@ -17,7 +17,7 @@
   "sections": [
     {
       "kind": "batteries",
-      "total": 540,
+      "total": 544,
       "categories": [
         {
           "id": "trending",
@@ -130,7 +130,7 @@
         {
           "id": "oggy",
           "title": "Oggy",
-          "count": 10,
+          "count": 12,
           "file": "catalog/batteries/oggy.json"
         },
         {
@@ -208,7 +208,7 @@
         {
           "id": "nba",
           "title": "NBA",
-          "count": 10,
+          "count": 12,
           "file": "catalog/batteries/nba.json"
         },
         {
@@ -294,7 +294,7 @@
     },
     {
       "kind": "emojis",
-      "total": 399,
+      "total": 401,
       "categories": [
         {
           "id": "trending",
@@ -419,7 +419,7 @@
         {
           "id": "actor",
           "title": "Actor",
-          "count": 10,
+          "count": 12,
           "file": "catalog/emojis/actor.json"
         },
         {

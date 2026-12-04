@@ -103,6 +103,26 @@
       "animated": false,
       "bytes": 17352,
       "sha256": "f543b5195ef55a2207eed5214bb70aa8d5121fd734f7f53d39fa27d6d5e5c027"
+    },
+    {
+      "id": "emoji_actor_11",
+      "file": "e_11.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/actor/e_11.webp",
+      "width": 512,
+      "height": 512,
+      "animated": false,
+      "bytes": 32270,
+      "sha256": "a0dd5c0dcf04e9d5868ffd77fc00d384308cf627e177d5d200716ef957192e5b"
+    },
+    {
+      "id": "emoji_actor_12",
+      "file": "e_12.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/emojis/actor/e_12.webp",
+      "width": 512,
+      "height": 512,
+      "animated": false,
+      "bytes": 45984,
+      "sha256": "8ac6b7276c9ea145075481a4f27c4829fb5677ca29be6b200932e252a529b570"
     }
   ]
 }

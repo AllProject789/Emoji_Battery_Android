@@ -103,6 +103,26 @@
       "animated": false,
       "bytes": 5966,
       "sha256": "67aa1282c52bc48d3b280a8071117552dc92dfaaf53e82ab278ebc826b3a0276"
+    },
+    {
+      "id": "battery_nba_11",
+      "file": "b_11.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/nba/b_11.webp",
+      "width": 512,
+      "height": 512,
+      "animated": false,
+      "bytes": 52898,
+      "sha256": "f4aa4950d6ac7940b3865af625863bfa402029c63a25ff8edf2d5e0567640db4"
+    },
+    {
+      "id": "battery_nba_12",
+      "file": "b_12.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/nba/b_12.webp",
+      "width": 512,
+      "height": 512,
+      "animated": false,
+      "bytes": 45144,
+      "sha256": "26805752ce9cce7542267348665a229bb08a0b95ca41823adbc8ab3237348778"
     }
   ]
 }
