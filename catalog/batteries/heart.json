@@ -15,16 +15,6 @@
       "sha256": "e11f55df25485a49fbc7c6101a3f8c806e622e745b55da59d043d291ef4c2b86"
     },
     {
-      "id": "battery_heart_02",
-      "file": "b_02.webp",
-      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/heart/b_02.webp",
-      "width": 512,
-      "height": 512,
-      "animated": false,
-      "bytes": 19550,
-      "sha256": "7141a72797db7ae59eca40fc5eb81138ef17826881d1383af1bb695394b8c99e"
-    },
-    {
       "id": "battery_heart_03",
       "file": "b_03.webp",
       "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/heart/b_03.webp",
@@ -183,6 +173,16 @@
       "animated": false,
       "bytes": 17588,
       "sha256": "252640a211b83714be9fab33ea9b92624f5d7f02569b7fc1a94774822003440b"
+    },
+    {
+      "id": "battery_heart_19",
+      "file": "b_19.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/heart/b_19.webp",
+      "width": 512,
+      "height": 256,
+      "animated": false,
+      "bytes": 16874,
+      "sha256": "b1510a180f39194e4b7a30ccb3072e7e4ac6b12be8e0fc6a9a61e5e149beb32b"
     }
   ]
 }
