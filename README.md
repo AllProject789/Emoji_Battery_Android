@@ -69,3 +69,25 @@ Pet packs contain all 24 pose frames and a still `_1` UI preview. The app's nati
 `scripts/item_order.json` lists presentation file names independently of saved IDs. The generator writes that order into each category list and the `item_order` section of `app_index.json`. Christmas reference items are deterministically shuffled first, then existing own artwork is appended. The updated Flutter `AssetIndex` honors this metadata; older app builds keep filename order. To change an order, update that JSON and regenerate.
 
 App integration tools (in the Flutter workspace): `tools/import_live_catalog.py`, `tools/render_catalog_lottie.dart`, `tools/encode_catalog_animation.py`. After import/render, run the generator and copy `catalog/app_index.json` to `assets/config/remote_index.json`. The app reads the newest index at the next start. There are 50 backgrounds, including the 14 illustrated reference strips; plain-color reference strips were excluded.
+
+## Home layout (cards, category rows, ads)
+
+`catalog/home_layout.json` (hand-edited, not generated) controls the Home tab below the four feature cards.
+The app downloads it in the background and applies it on the next start; bad JSON or missing art falls back
+to the app's bundled copy. Cards use art in `images/banners/` (~1000 px wide WebP).
+
+```json
+{ "version": 1, "blocks": [
+  { "type": "card", "style": "collection", "category": "gta6", "title": "GTA 6", "image": "gta6_hero.webp", "button": "Explore" },
+  { "type": "native" },
+  { "type": "categories", "count": 3 },
+  { "type": "card", "style": "explore", "category": "christmas", "image": "christmas_card.webp" }
+]}
+```
+
+- `card` `collection`: wide scene (about 1.95:1), title baked into the art, button bottom-left.
+  `explore`: compact (about 2.7:1), title top-left + "View all" pill top-right (keep those corners calm in the art).
+  Tapping opens that category's View More (with the usual interstitial). A category with a card gets no row.
+- `categories`: the next `count` categories in catalog order that have no card; `native`: a Home native ad slot.
+- Categories the list never reaches are appended after it, so removing a block never hides a category.
+- Copy the file to the app's `assets/config/home_layout.json` too when the offline default should match.
