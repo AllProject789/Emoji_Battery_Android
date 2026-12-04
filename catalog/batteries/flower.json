@@ -103,6 +103,26 @@
       "animated": false,
       "bytes": 16860,
       "sha256": "4fad9cd8467924ef38bb6f5b1a290c39d6292b78a42793351f517994dbda75df"
+    },
+    {
+      "id": "battery_flower_11",
+      "file": "b_11.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/flower/b_11.webp",
+      "width": 512,
+      "height": 512,
+      "animated": false,
+      "bytes": 59414,
+      "sha256": "98061c517f38a92f245a7768a2818222faf89750792a0738cdab40adcdbea91e"
+    },
+    {
+      "id": "battery_flower_12",
+      "file": "b_12.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/flower/b_12.webp",
+      "width": 512,
+      "height": 512,
+      "animated": false,
+      "bytes": 53010,
+      "sha256": "dbd08185be496fcce2049ad2669060be4ce7d3079cdc9e2b8a5dbf8a33a004e9"
     }
   ]
 }

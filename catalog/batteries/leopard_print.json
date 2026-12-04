@@ -103,6 +103,26 @@
       "animated": false,
       "bytes": 20206,
       "sha256": "abea7c3de1e2d08f1319b9640d6a6d26c70eee5d842ecbae5219d956769201a5"
+    },
+    {
+      "id": "battery_leopard_print_11",
+      "file": "b_11.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/leopard_print/b_11.webp",
+      "width": 512,
+      "height": 512,
+      "animated": false,
+      "bytes": 50474,
+      "sha256": "941fe4fc4e1150c94a51a4a2d4110dead93383fd064159290e44128e931097f2"
+    },
+    {
+      "id": "battery_leopard_print_12",
+      "file": "b_12.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/batteries/leopard_print/b_12.webp",
+      "width": 512,
+      "height": 512,
+      "animated": false,
+      "bytes": 47590,
+      "sha256": "6f56bd0d66808c1c3fb4b497b9aaef2002d4aac11f0c4ad0169fcc1f3efa06da"
     }
   ]
 }
