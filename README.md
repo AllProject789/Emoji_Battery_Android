@@ -91,3 +91,11 @@ to the app's bundled copy. Cards use art in `images/banners/` (~1000 px wide Web
 - `categories`: the next `count` categories in catalog order that have no card; `native`: a Home native ad slot.
 - Categories the list never reaches are appended after it, so removing a block never hides a category.
 - Copy the file to the app's `assets/config/home_layout.json` too when the offline default should match.
+
+## Trending + item order (live, no app update)
+- Item order inside a category: `scripts/item_order.json` (`"batteries/<cat>": ["b_35.webp", ...]`), then `python3 scripts/generate_catalog.py`.
+- Trending composition: `scripts/trending.json` → `{"own": 2, "picks": ["christmas/b_12.webp", ...], "hidden": ["space/b_09.webp"]}`.
+  Picks are taken from their category (hidden there, no repeats); `hidden` files are hidden everywhere. Files, not positions, so
+  reordering a category never changes what Trending shows.
+- After either edit: generate, copy `catalog/app_index.json` to the app's `assets/config/remote_index.json`, commit + push.
+  Apps download the index at every start and use it on the same start (needs an app build that includes `AssetIndex.trending`).
