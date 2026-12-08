@@ -1,0 +1,24 @@
+{
+  "own": 2,
+  "picks": [
+    "animal/b_08.webp",
+    "fruit/b_10.webp",
+    "love/b_04.webp",
+    "nature/b_08.webp",
+    "bunnies/b_04.webp",
+    "ocean/b_12.webp",
+    "sweets/b_11.webp",
+    "halloween/b_12.webp",
+    "bunnies/b_01.webp",
+    "christmas/b_12.webp",
+    "football/b_02.webp",
+    "bunnies/b_07.webp",
+    "christmas/b_13.webp",
+    "football/b_04.webp",
+    "christmas/b_28.webp",
+    "football/b_06.webp"
+  ],
+  "hidden": [
+    "space/b_09.webp"
+  ]
+}

@@ -31,6 +31,8 @@ MAX_BYTES = 300 * 1024
 IGNORED = {".DS_Store", ".gitkeep"}
 ORDER_PATH = ROOT / 'scripts' / 'item_order.json'
 ITEM_ORDER = json.loads(ORDER_PATH.read_text()) if ORDER_PATH.exists() else {}
+TRENDING_PATH = ROOT / 'scripts' / 'trending.json'
+TRENDING = json.loads(TRENDING_PATH.read_text()) if TRENDING_PATH.exists() else None
 
 
 def webp_info(data: bytes) -> tuple[int, int, bool] | None:
@@ -174,6 +176,7 @@ def main() -> int:
     (CATALOG / "app_index.json").write_text(
         json.dumps({
             "catalog_version": manifest["catalog_version"], "categories": titles, "files": index,
+            "trending": TRENDING,
             "item_order": {
                 f'assets/images/{category}/': [f'assets/images/{category}/{name}' for name in names]
                 for category, names in ITEM_ORDER.items()
