@@ -1,10 +1,10 @@
 {
   "schema_version": 2,
-  "catalog_version": "2026.12.09-064332",
-  "generated_at": "2026-12-09T06:43:32Z",
+  "catalog_version": "2026.12.09-094336",
+  "generated_at": "2026-12-09T09:43:36Z",
   "raw_base_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/",
   "totals": {
-    "batteries": 546,
+    "batteries": 558,
     "stickers": 130,
     "notch": 8,
     "emojis": 411,
@@ -17,7 +17,7 @@
   "sections": [
     {
       "kind": "batteries",
-      "total": 546,
+      "total": 558,
       "categories": [
         {
           "id": "trending",
@@ -216,6 +216,12 @@
           "title": "Leopard Print",
           "count": 12,
           "file": "catalog/batteries/leopard_print.json"
+        },
+        {
+          "id": "naruto",
+          "title": "Naruto",
+          "count": 12,
+          "file": "catalog/batteries/naruto.json"
         }
       ]
     },

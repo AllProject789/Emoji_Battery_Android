@@ -1,420 +1,424 @@
 {
-  "_comment": "One section per art type. images/<kind>/<category>/ (or images/<kind>/ when flat). Category order = the app's order. Item id = <id_prefix>_<category>_<NN> (flat: <id_prefix>_<NN>), matching the app's MockCatalog ids. id_from=stem: id = <id_prefix>_<category>_<file stem> (pets, pose frames).",
-  "sections": [
+ "_comment": "One section per art type. images/<kind>/<category>/ (or images/<kind>/ when flat). Category order = the app's order. Item id = <id_prefix>_<category>_<NN> (flat: <id_prefix>_<NN>), matching the app's MockCatalog ids. id_from=stem: id = <id_prefix>_<category>_<file stem> (pets, pose frames).",
+ "sections": [
+  {
+   "kind": "batteries",
+   "id_prefix": "battery",
+   "categories": [
     {
-      "kind": "batteries",
-      "id_prefix": "battery",
-      "categories": [
-        {
-          "id": "trending",
-          "title": "Trending"
-        },
-        {
-          "id": "christmas",
-          "title": "Christmas"
-        },
-        {
-          "id": "gta6",
-          "title": "GTA 6"
-        },
-        {
-          "id": "ninja",
-          "title": "Ninja"
-        },
-        {
-          "id": "cute",
-          "title": "Cute"
-        },
-        {
-          "id": "animal",
-          "title": "Animal"
-        },
-        {
-          "id": "fruit",
-          "title": "Fruit"
-        },
-        {
-          "id": "love",
-          "title": "Love"
-        },
-        {
-          "id": "nature",
-          "title": "Nature"
-        },
-        {
-          "id": "bunnies",
-          "title": "Bunnies"
-        },
-        {
-          "id": "ocean",
-          "title": "Ocean"
-        },
-        {
-          "id": "sweets",
-          "title": "Sweets"
-        },
-        {
-          "id": "space",
-          "title": "Space"
-        },
-        {
-          "id": "dino",
-          "title": "Dino"
-        },
-        {
-          "id": "halloween",
-          "title": "Halloween"
-        },
-        {
-          "id": "football",
-          "title": "Football"
-        },
-        {
-          "id": "kpop",
-          "title": "K-Pop"
-        },
-        {
-          "id": "food",
-          "title": "Food"
-        },
-        {
-          "id": "oggy",
-          "title": "Oggy"
-        },
-        {
-          "id": "tom_and_jerry",
-          "title": "Tom & Jerry"
-        },
-        {
-          "id": "premier_league",
-          "title": "Premier League"
-        },
-        {
-          "id": "mr_bean",
-          "title": "Mr Bean"
-        },
-        {
-          "id": "flower",
-          "title": "Flower"
-        },
-        {
-          "id": "mickey",
-          "title": "Mickey"
-        },
-        {
-          "id": "cartoon",
-          "title": "Cartoon"
-        },
-        {
-          "id": "heart",
-          "title": "Heart"
-        },
-        {
-          "id": "loopy",
-          "title": "Loopy"
-        },
-        {
-          "id": "brainrot",
-          "title": "Brainrot"
-        },
-        {
-          "id": "avatar",
-          "title": "Avatar"
-        },
-        {
-          "id": "shin_chan",
-          "title": "Shin-chan"
-        },
-        {
-          "id": "marvel",
-          "title": "Marvel"
-        },
-        {
-          "id": "nba",
-          "title": "NBA"
-        },
-        {
-          "id": "leopard_print",
-          "title": "Leopard Print"
-        }
-      ]
+     "id": "trending",
+     "title": "Trending"
     },
     {
-      "kind": "stickers",
-      "id_prefix": "sticker",
-      "categories": [
-        {
-          "id": "chibi",
-          "title": "Chibi"
-        },
-        {
-          "id": "festival",
-          "title": "Festival"
-        },
-        {
-          "id": "sports",
-          "title": "Sports"
-        },
-        {
-          "id": "gta6",
-          "title": "GTA 6"
-        },
-        {
-          "id": "love",
-          "title": "Love",
-          "retired": true
-        },
-        {
-          "id": "christmas",
-          "title": "Christmas"
-        },
-        {
-          "id": "marvel",
-          "title": "Marvel"
-        },
-        {
-          "id": "pokemon",
-          "title": "Pokemon"
-        },
-        {
-          "id": "heart",
-          "title": "Heart"
-        },
-        {
-          "id": "halloween",
-          "title": "Halloween"
-        }
-      ]
+     "id": "christmas",
+     "title": "Christmas"
     },
     {
-      "kind": "notch",
-      "id_prefix": "notch",
-      "flat": true,
-      "title": "Notch"
+     "id": "gta6",
+     "title": "GTA 6"
     },
     {
-      "kind": "emojis",
-      "id_prefix": "emoji",
-      "categories": [
-        {
-          "id": "trending",
-          "title": "Trending"
-        },
-        {
-          "id": "christmas",
-          "title": "Christmas"
-        },
-        {
-          "id": "gta6",
-          "title": "GTA 6"
-        },
-        {
-          "id": "ninja",
-          "title": "Ninja"
-        },
-        {
-          "id": "cute",
-          "title": "Cute"
-        },
-        {
-          "id": "animal",
-          "title": "Animal"
-        },
-        {
-          "id": "fruit",
-          "title": "Fruit"
-        },
-        {
-          "id": "love",
-          "title": "Love"
-        },
-        {
-          "id": "nature",
-          "title": "Nature"
-        },
-        {
-          "id": "bunnies",
-          "title": "Bunnies"
-        },
-        {
-          "id": "ocean",
-          "title": "Ocean"
-        },
-        {
-          "id": "sweets",
-          "title": "Sweets"
-        },
-        {
-          "id": "space",
-          "title": "Space"
-        },
-        {
-          "id": "dino",
-          "title": "Dino"
-        },
-        {
-          "id": "halloween",
-          "title": "Halloween"
-        },
-        {
-          "id": "football",
-          "title": "Football"
-        },
-        {
-          "id": "kpop",
-          "title": "K-Pop"
-        },
-        {
-          "id": "food",
-          "title": "Food"
-        },
-        {
-          "id": "marvel",
-          "title": "Marvel"
-        },
-        {
-          "id": "mr_bean",
-          "title": "Mr Bean"
-        },
-        {
-          "id": "actor",
-          "title": "Actor"
-        },
-        {
-          "id": "labubu",
-          "title": "Labubu"
-        },
-        {
-          "id": "mickey",
-          "title": "Mickey"
-        },
-        {
-          "id": "heart",
-          "title": "Heart"
-        },
-        {
-          "id": "oggy",
-          "title": "Oggy"
-        },
-        {
-          "id": "anime",
-          "title": "Anime"
-        }
-      ]
+     "id": "ninja",
+     "title": "Ninja"
     },
     {
-      "kind": "backgrounds",
-      "id_prefix": "bg",
-      "flat": true,
-      "title": "Backgrounds"
+     "id": "cute",
+     "title": "Cute"
     },
     {
-      "kind": "troll",
-      "id_prefix": "troll",
-      "flat": true,
-      "title": "Battery Troll"
+     "id": "animal",
+     "title": "Animal"
     },
     {
-      "kind": "animations",
-      "id_prefix": "anim",
-      "flat": true,
-      "title": "Animations"
+     "id": "fruit",
+     "title": "Fruit"
     },
     {
-      "kind": "pets",
-      "id_prefix": "pet",
-      "id_from": "stem",
-      "categories": [
-        {
-          "id": "christmas",
-          "title": "Christmas"
-        },
-        {
-          "id": "players",
-          "title": "Players"
-        },
-        {
-          "id": "wc2026",
-          "title": "WC 2026"
-        },
-        {
-          "id": "cute",
-          "title": "Cute",
-          "retired": true
-        },
-        {
-          "id": "naruto",
-          "title": "Naruto"
-        },
-        {
-          "id": "stitch",
-          "title": "Stitch"
-        },
-        {
-          "id": "loopy",
-          "title": "Loopy"
-        },
-        {
-          "id": "tom_and_jerry",
-          "title": "Tom & Jerry"
-        },
-        {
-          "id": "zootopia",
-          "title": "Zootopia"
-        },
-        {
-          "id": "f1",
-          "title": "F1"
-        }
-      ]
+     "id": "love",
+     "title": "Love"
     },
     {
-      "kind": "pet_frames",
-      "id_prefix": "frame",
-      "id_from": "stem",
-      "categories": [
-        {
-          "id": "christmas",
-          "title": "Christmas"
-        },
-        {
-          "id": "players",
-          "title": "Players"
-        },
-        {
-          "id": "wc2026",
-          "title": "WC 2026"
-        },
-        {
-          "id": "cute",
-          "title": "Cute",
-          "retired": true
-        },
-        {
-          "id": "naruto",
-          "title": "Naruto"
-        },
-        {
-          "id": "stitch",
-          "title": "Stitch"
-        },
-        {
-          "id": "loopy",
-          "title": "Loopy"
-        },
-        {
-          "id": "tom_and_jerry",
-          "title": "Tom & Jerry"
-        },
-        {
-          "id": "zootopia",
-          "title": "Zootopia"
-        },
-        {
-          "id": "f1",
-          "title": "F1"
-        }
-      ]
+     "id": "nature",
+     "title": "Nature"
+    },
+    {
+     "id": "bunnies",
+     "title": "Bunnies"
+    },
+    {
+     "id": "ocean",
+     "title": "Ocean"
+    },
+    {
+     "id": "sweets",
+     "title": "Sweets"
+    },
+    {
+     "id": "space",
+     "title": "Space"
+    },
+    {
+     "id": "dino",
+     "title": "Dino"
+    },
+    {
+     "id": "halloween",
+     "title": "Halloween"
+    },
+    {
+     "id": "football",
+     "title": "Football"
+    },
+    {
+     "id": "kpop",
+     "title": "K-Pop"
+    },
+    {
+     "id": "food",
+     "title": "Food"
+    },
+    {
+     "id": "oggy",
+     "title": "Oggy"
+    },
+    {
+     "id": "tom_and_jerry",
+     "title": "Tom & Jerry"
+    },
+    {
+     "id": "premier_league",
+     "title": "Premier League"
+    },
+    {
+     "id": "mr_bean",
+     "title": "Mr Bean"
+    },
+    {
+     "id": "flower",
+     "title": "Flower"
+    },
+    {
+     "id": "mickey",
+     "title": "Mickey"
+    },
+    {
+     "id": "cartoon",
+     "title": "Cartoon"
+    },
+    {
+     "id": "heart",
+     "title": "Heart"
+    },
+    {
+     "id": "loopy",
+     "title": "Loopy"
+    },
+    {
+     "id": "brainrot",
+     "title": "Brainrot"
+    },
+    {
+     "id": "avatar",
+     "title": "Avatar"
+    },
+    {
+     "id": "shin_chan",
+     "title": "Shin-chan"
+    },
+    {
+     "id": "marvel",
+     "title": "Marvel"
+    },
+    {
+     "id": "nba",
+     "title": "NBA"
+    },
+    {
+     "id": "leopard_print",
+     "title": "Leopard Print"
+    },
+    {
+     "id": "naruto",
+     "title": "Naruto"
     }
-  ]
+   ]
+  },
+  {
+   "kind": "stickers",
+   "id_prefix": "sticker",
+   "categories": [
+    {
+     "id": "chibi",
+     "title": "Chibi"
+    },
+    {
+     "id": "festival",
+     "title": "Festival"
+    },
+    {
+     "id": "sports",
+     "title": "Sports"
+    },
+    {
+     "id": "gta6",
+     "title": "GTA 6"
+    },
+    {
+     "id": "love",
+     "title": "Love",
+     "retired": true
+    },
+    {
+     "id": "christmas",
+     "title": "Christmas"
+    },
+    {
+     "id": "marvel",
+     "title": "Marvel"
+    },
+    {
+     "id": "pokemon",
+     "title": "Pokemon"
+    },
+    {
+     "id": "heart",
+     "title": "Heart"
+    },
+    {
+     "id": "halloween",
+     "title": "Halloween"
+    }
+   ]
+  },
+  {
+   "kind": "notch",
+   "id_prefix": "notch",
+   "flat": true,
+   "title": "Notch"
+  },
+  {
+   "kind": "emojis",
+   "id_prefix": "emoji",
+   "categories": [
+    {
+     "id": "trending",
+     "title": "Trending"
+    },
+    {
+     "id": "christmas",
+     "title": "Christmas"
+    },
+    {
+     "id": "gta6",
+     "title": "GTA 6"
+    },
+    {
+     "id": "ninja",
+     "title": "Ninja"
+    },
+    {
+     "id": "cute",
+     "title": "Cute"
+    },
+    {
+     "id": "animal",
+     "title": "Animal"
+    },
+    {
+     "id": "fruit",
+     "title": "Fruit"
+    },
+    {
+     "id": "love",
+     "title": "Love"
+    },
+    {
+     "id": "nature",
+     "title": "Nature"
+    },
+    {
+     "id": "bunnies",
+     "title": "Bunnies"
+    },
+    {
+     "id": "ocean",
+     "title": "Ocean"
+    },
+    {
+     "id": "sweets",
+     "title": "Sweets"
+    },
+    {
+     "id": "space",
+     "title": "Space"
+    },
+    {
+     "id": "dino",
+     "title": "Dino"
+    },
+    {
+     "id": "halloween",
+     "title": "Halloween"
+    },
+    {
+     "id": "football",
+     "title": "Football"
+    },
+    {
+     "id": "kpop",
+     "title": "K-Pop"
+    },
+    {
+     "id": "food",
+     "title": "Food"
+    },
+    {
+     "id": "marvel",
+     "title": "Marvel"
+    },
+    {
+     "id": "mr_bean",
+     "title": "Mr Bean"
+    },
+    {
+     "id": "actor",
+     "title": "Actor"
+    },
+    {
+     "id": "labubu",
+     "title": "Labubu"
+    },
+    {
+     "id": "mickey",
+     "title": "Mickey"
+    },
+    {
+     "id": "heart",
+     "title": "Heart"
+    },
+    {
+     "id": "oggy",
+     "title": "Oggy"
+    },
+    {
+     "id": "anime",
+     "title": "Anime"
+    }
+   ]
+  },
+  {
+   "kind": "backgrounds",
+   "id_prefix": "bg",
+   "flat": true,
+   "title": "Backgrounds"
+  },
+  {
+   "kind": "troll",
+   "id_prefix": "troll",
+   "flat": true,
+   "title": "Battery Troll"
+  },
+  {
+   "kind": "animations",
+   "id_prefix": "anim",
+   "flat": true,
+   "title": "Animations"
+  },
+  {
+   "kind": "pets",
+   "id_prefix": "pet",
+   "id_from": "stem",
+   "categories": [
+    {
+     "id": "christmas",
+     "title": "Christmas"
+    },
+    {
+     "id": "players",
+     "title": "Players"
+    },
+    {
+     "id": "wc2026",
+     "title": "WC 2026"
+    },
+    {
+     "id": "cute",
+     "title": "Cute",
+     "retired": true
+    },
+    {
+     "id": "naruto",
+     "title": "Naruto"
+    },
+    {
+     "id": "stitch",
+     "title": "Stitch"
+    },
+    {
+     "id": "loopy",
+     "title": "Loopy"
+    },
+    {
+     "id": "tom_and_jerry",
+     "title": "Tom & Jerry"
+    },
+    {
+     "id": "zootopia",
+     "title": "Zootopia"
+    },
+    {
+     "id": "f1",
+     "title": "F1"
+    }
+   ]
+  },
+  {
+   "kind": "pet_frames",
+   "id_prefix": "frame",
+   "id_from": "stem",
+   "categories": [
+    {
+     "id": "christmas",
+     "title": "Christmas"
+    },
+    {
+     "id": "players",
+     "title": "Players"
+    },
+    {
+     "id": "wc2026",
+     "title": "WC 2026"
+    },
+    {
+     "id": "cute",
+     "title": "Cute",
+     "retired": true
+    },
+    {
+     "id": "naruto",
+     "title": "Naruto"
+    },
+    {
+     "id": "stitch",
+     "title": "Stitch"
+    },
+    {
+     "id": "loopy",
+     "title": "Loopy"
+    },
+    {
+     "id": "tom_and_jerry",
+     "title": "Tom & Jerry"
+    },
+    {
+     "id": "zootopia",
+     "title": "Zootopia"
+    },
+    {
+     "id": "f1",
+     "title": "F1"
+    }
+   ]
+  }
+ ]
 }
