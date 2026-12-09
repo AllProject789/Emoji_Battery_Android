@@ -11,8 +11,8 @@
       "width": 512,
       "height": 512,
       "animated": false,
-      "bytes": 8798,
-      "sha256": "046d7025118ef3598e9c31a4f9859d63f31701e553e8c898a91ea27edce35da6"
+      "bytes": 12386,
+      "sha256": "841c66233ec8d2047ea2388cebad7b9dd3e4a5fbea564b70a4c9d2681cd196c6"
     },
     {
       "id": "battery_avatar_02",
@@ -21,8 +21,8 @@
       "width": 512,
       "height": 512,
       "animated": false,
-      "bytes": 16586,
-      "sha256": "c9553d01e607c729eb6890c63f8ec8dda0982fa99a1f2b0705459d9b37543fa8"
+      "bytes": 22340,
+      "sha256": "7abb2c7d4561dba5de0617c173803a2378721198b2713221f7a4e60f54f5cfb1"
     },
     {
       "id": "battery_avatar_03",
@@ -31,8 +31,8 @@
       "width": 512,
       "height": 512,
       "animated": false,
-      "bytes": 15686,
-      "sha256": "42610adf1a13ab59cb4752345cc918f7cd5d8ed30399e1a7e54503bf0df18829"
+      "bytes": 20010,
+      "sha256": "785db65982e12edcb9492f6a526648ff8824f55c3fd07b0042f72a6d1e3dc815"
     },
     {
       "id": "battery_avatar_04",
@@ -41,8 +41,8 @@
       "width": 512,
       "height": 512,
       "animated": false,
-      "bytes": 21346,
-      "sha256": "3dbf3be4c2caf24ec731a23add097729db8360f1720c007e639a213ed80ccd73"
+      "bytes": 27084,
+      "sha256": "d26e0067e2c40f4690093677eb7809fdad5226d72c9b337746a885ed0a1cb580"
     },
     {
       "id": "battery_avatar_05",
@@ -51,8 +51,8 @@
       "width": 512,
       "height": 512,
       "animated": false,
-      "bytes": 18802,
-      "sha256": "26f6cbc9f848bc645575d06bd0427c3cec688ec1a4af5d5ef074a5e7faf62f57"
+      "bytes": 22864,
+      "sha256": "1a5aa98a73b0c4c8dcea039fad4b4eb597c72e2ebddd568cb2a59f5fdbecc879"
     },
     {
       "id": "battery_avatar_06",

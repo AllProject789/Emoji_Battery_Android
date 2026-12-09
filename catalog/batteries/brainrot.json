@@ -11,8 +11,8 @@
       "width": 512,
       "height": 512,
       "animated": false,
-      "bytes": 12962,
-      "sha256": "1f52d9a5a39bc9f9f77dd99fe2133f9b134b738da62674decabc9241c3ce312a"
+      "bytes": 15026,
+      "sha256": "f8ba4e422fe0d974e2ed9092bc0d99f08306894a32b3e754974ea5f6317217d9"
     },
     {
       "id": "battery_brainrot_02",
@@ -21,8 +21,8 @@
       "width": 512,
       "height": 512,
       "animated": false,
-      "bytes": 10200,
-      "sha256": "cebd3b2b8ab29dd62cc28d7a07116949bee9229aea2f0766dd0ef90e54fdbf09"
+      "bytes": 12006,
+      "sha256": "350d2f112ec3ab4607cd67cac4a39662f56512cd9f0b14283a444707f4e5f4bc"
     },
     {
       "id": "battery_brainrot_03",
@@ -31,8 +31,8 @@
       "width": 512,
       "height": 512,
       "animated": false,
-      "bytes": 10652,
-      "sha256": "75baec00188b78a3fc70fb3fffeadd22122f9c6a2f550bf76e68337b8b337d6e"
+      "bytes": 12724,
+      "sha256": "ec8f258f084aaa4f8d5f11a3d2b3f1b78cf09c74b2423a8cd703ea81eacf25d6"
     },
     {
       "id": "battery_brainrot_04",
@@ -41,8 +41,8 @@
       "width": 512,
       "height": 512,
       "animated": false,
-      "bytes": 8772,
-      "sha256": "c1e826babd8091841f68bece4d40811597e95168452393b4b9ce7c731233e387"
+      "bytes": 10270,
+      "sha256": "f8c63872426fff39f014b16ec0759c7548ebab69d3b750f551ee82c130ef3887"
     },
     {
       "id": "battery_brainrot_05",
@@ -51,8 +51,8 @@
       "width": 512,
       "height": 512,
       "animated": false,
-      "bytes": 14286,
-      "sha256": "760990354616b42e4440d6675748e990d3f570c3d37bfa66fa112eb253297e0f"
+      "bytes": 16596,
+      "sha256": "7312df175726e86b50d8688dd61079bb0df1ff169065d3b271632166b6fe417a"
     },
     {
       "id": "battery_brainrot_06",
@@ -61,8 +61,8 @@
       "width": 512,
       "height": 512,
       "animated": false,
-      "bytes": 13920,
-      "sha256": "7f506c952aef472033eb0ce1892ad8057956262ed9bf13b1f96f42a6f2eb0893"
+      "bytes": 17654,
+      "sha256": "b38fd949e54ffb3b6bc3869b33c96874242aa060725d90d4f2594a3d6be095c0"
     },
     {
       "id": "battery_brainrot_07",
@@ -71,8 +71,8 @@
       "width": 512,
       "height": 512,
       "animated": false,
-      "bytes": 16456,
-      "sha256": "8e976b22edfbd88c8247cc88af5a760e28ab602176db3345742da4994e8f1e48"
+      "bytes": 22206,
+      "sha256": "77248ee50a44b5413ef5e46f80539978afc0e9ba25fbe74ba6d46aa7c899c4bd"
     },
     {
       "id": "battery_brainrot_08",
@@ -81,8 +81,8 @@
       "width": 512,
       "height": 512,
       "animated": false,
-      "bytes": 15866,
-      "sha256": "306829cf7f418829dc25facfbcfa1912ec39fc565217977508cd917362ad92ec"
+      "bytes": 22150,
+      "sha256": "b655bcd59be754d339a1a572bb33a11371eb5b59e7ec66fbd5bcb241401ffd27"
     },
     {
       "id": "battery_brainrot_09",
@@ -101,8 +101,8 @@
       "width": 512,
       "height": 512,
       "animated": false,
-      "bytes": 22218,
-      "sha256": "e5f5df02d75e733981a0f4ba0e971ff4f8520971930e80ac5564d6ab5e03e040"
+      "bytes": 28610,
+      "sha256": "2be270e10ae5358ba383159f54ed204e8f7be96f640b641bda4c0c8082804323"
     },
     {
       "id": "battery_brainrot_11",
@@ -121,8 +121,8 @@
       "width": 512,
       "height": 512,
       "animated": false,
-      "bytes": 24310,
-      "sha256": "4863676696ba442096aa60381128ccdff3ba8d3b8e339494963114d273851ff5"
+      "bytes": 31728,
+      "sha256": "d4c07fa62c83085715e15353a278a8e99b8e9c3c0220c433ddf924f4d3e0a20b"
     },
     {
       "id": "battery_brainrot_13",

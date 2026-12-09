@@ -141,8 +141,8 @@
       "width": 512,
       "height": 512,
       "animated": false,
-      "bytes": 7054,
-      "sha256": "3c59cdc6e71ced7a499b5a2a279ee7f8f836a34fde9bd8169e1333d4b6b4d504"
+      "bytes": 9670,
+      "sha256": "1484fcf4556c04ce37aa3307d80898a1508bec9f40f49b23646c3dd7d6301f36"
     },
     {
       "id": "battery_kpop_15",
@@ -151,8 +151,8 @@
       "width": 512,
       "height": 512,
       "animated": false,
-      "bytes": 16220,
-      "sha256": "bee1021dd63b6d6ef65a83a91fc7408367935039adce118e2a4a4d5907ca56db"
+      "bytes": 21632,
+      "sha256": "a0a8c24d8634d3bde3cd95678a2b8e2fdce86d9326ee0bf8038f364607e31aed"
     },
     {
       "id": "battery_kpop_16",
@@ -161,8 +161,8 @@
       "width": 512,
       "height": 512,
       "animated": false,
-      "bytes": 11208,
-      "sha256": "1a11babbcd227c15ebe3de9a52ef2cce5e06c8cc7d6af72c7b29127c78e1467f"
+      "bytes": 13648,
+      "sha256": "9957e57f503555c9b79a1005aa469e5020b7c145c44d60eea3cf930a188bbd4f"
     },
     {
       "id": "battery_kpop_17",
@@ -171,8 +171,8 @@
       "width": 512,
       "height": 512,
       "animated": false,
-      "bytes": 7338,
-      "sha256": "2c235c6a81e6b795f5196c87c5fba1d980ba20d448be64bf6bf5ffc9a4add272"
+      "bytes": 9808,
+      "sha256": "43f3cf5f727eeed4d844c89e8ab47762f1693c01bf52bc49f3155991a1304461"
     },
     {
       "id": "battery_kpop_18",
@@ -181,8 +181,8 @@
       "width": 512,
       "height": 512,
       "animated": false,
-      "bytes": 13580,
-      "sha256": "59c827091b58311bc7884ab557f3cd3eb709d03795084254cb6213d703998784"
+      "bytes": 16746,
+      "sha256": "856f6114ea7b89463e753b5cabb43279be9c81cbcd56fb4024e5849c5ae46549"
     },
     {
       "id": "battery_kpop_19",
@@ -191,8 +191,8 @@
       "width": 512,
       "height": 512,
       "animated": false,
-      "bytes": 12718,
-      "sha256": "cf93740e4bbc8d084280b1d7548c9e2104ccc5481f9a4e9a2f0dd8d084893a4e"
+      "bytes": 15056,
+      "sha256": "794d25650d4b4c054b4839c788886115fde48f7a2ed0e74c3a68132ef7c1b0cd"
     },
     {
       "id": "battery_kpop_20",
@@ -221,8 +221,8 @@
       "width": 512,
       "height": 512,
       "animated": false,
-      "bytes": 34794,
-      "sha256": "7ec898976f316e4207cebc034d1f48fa6fe887091b2b7630b363238cfc7c7765"
+      "bytes": 43154,
+      "sha256": "5876e8327a01060704c79b665fe8eb77540edc1bc09ea871a6402b473bc5a9fd"
     },
     {
       "id": "battery_kpop_23",
@@ -251,8 +251,8 @@
       "width": 512,
       "height": 512,
       "animated": false,
-      "bytes": 3076,
-      "sha256": "4f30ee578e8e59e8feaa908cfe5442515329763d34d6187a08721a066c8a9d96"
+      "bytes": 3614,
+      "sha256": "6a9a22b9f7d9627f78da343f7b309d7d129d2862aa6857a4aa68504fa39d353b"
     },
     {
       "id": "battery_kpop_26",

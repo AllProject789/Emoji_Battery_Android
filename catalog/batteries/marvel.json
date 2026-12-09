@@ -11,8 +11,8 @@
       "width": 512,
       "height": 512,
       "animated": false,
-      "bytes": 11780,
-      "sha256": "024a20970a56e826f07cd60481df6a6535eb8e5e29c2131c3cb9df0995452192"
+      "bytes": 16948,
+      "sha256": "2e63ef2364afd49f0f2630825fde64251ca4ba4466a02198f95a06233c9b753f"
     },
     {
       "id": "battery_marvel_02",
@@ -21,8 +21,8 @@
       "width": 512,
       "height": 512,
       "animated": false,
-      "bytes": 4814,
-      "sha256": "3a366262de69f640b5c2afcb6b191c28f6c2bc0a4495757dba955ca7dbabb8a8"
+      "bytes": 6554,
+      "sha256": "16b94022c677d9b17870da8e83688e4931a7bf6afd3c63538adf1f8d3a695d0b"
     },
     {
       "id": "battery_marvel_03",
@@ -51,8 +51,8 @@
       "width": 512,
       "height": 512,
       "animated": false,
-      "bytes": 5304,
-      "sha256": "3a2f476c41975a5e6aaa80415d82fbbe6252fd455a301f16deeccedae0549404"
+      "bytes": 6770,
+      "sha256": "c216f9642f1c107ecc0f6cc2f79b9b3acfcd0ff751b76af42318cefd56e36224"
     },
     {
       "id": "battery_marvel_06",
@@ -71,8 +71,8 @@
       "width": 512,
       "height": 512,
       "animated": false,
-      "bytes": 3548,
-      "sha256": "03426b326a735a787ee2c0f29556885b419a955c6702de261f8e3d08beaf8c19"
+      "bytes": 4592,
+      "sha256": "79e0425b6522381e096b641667f9f8d4858548daac6f6c16ce2bcd7bc81ec8cd"
     },
     {
       "id": "battery_marvel_08",
@@ -81,8 +81,8 @@
       "width": 512,
       "height": 512,
       "animated": false,
-      "bytes": 3550,
-      "sha256": "73caf7d2921d2cc6a854a11b622bd9e8aed8a6122c8163d23e90d2758c0bd5c6"
+      "bytes": 4998,
+      "sha256": "4315a1ed446922efbdf6d420b1202302b0d4e9b84477e7fde3e51ebaf76db6a4"
     },
     {
       "id": "battery_marvel_09",
@@ -91,8 +91,8 @@
       "width": 512,
       "height": 512,
       "animated": false,
-      "bytes": 7642,
-      "sha256": "aadf78663b7cad8525d86081f55dfcdf1f627f7a57a24d963460ee13b2b341f0"
+      "bytes": 10866,
+      "sha256": "825b3454a30f0e8849670a9e98e581ed4cc41864b3113481cf42d2fe1128109a"
     },
     {
       "id": "battery_marvel_10",

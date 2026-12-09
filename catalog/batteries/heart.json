@@ -31,8 +31,8 @@
       "width": 512,
       "height": 512,
       "animated": false,
-      "bytes": 12454,
-      "sha256": "390e743d9fd5f83a37a22b2d1acef65c78ee2c2df8d0348ae7351c8304479656"
+      "bytes": 16412,
+      "sha256": "be945ca51e770d56e2a1c592623a35198d1951fff7538c8547c23fab7622a21b"
     },
     {
       "id": "battery_heart_05",
@@ -51,8 +51,8 @@
       "width": 512,
       "height": 512,
       "animated": false,
-      "bytes": 18692,
-      "sha256": "099a59e16467d87eee201effbb3e575ea184cc0e6668f6f03aa6f16a18bed40c"
+      "bytes": 21540,
+      "sha256": "db2dda4da57983bc1eabb804570b4560331c61e64367a213365e4c5c25306121"
     },
     {
       "id": "battery_heart_07",
@@ -71,8 +71,8 @@
       "width": 512,
       "height": 512,
       "animated": false,
-      "bytes": 19326,
-      "sha256": "deda3609f4d35fb7ff738dc4adcbebd4a803bb1e80e60198e28f3c999faff3a1"
+      "bytes": 23280,
+      "sha256": "29ae5f2c66479f2386a3e4eae0422bc166f8bf34887fabc16bdaa821718fe245"
     },
     {
       "id": "battery_heart_09",
@@ -81,8 +81,8 @@
       "width": 512,
       "height": 512,
       "animated": false,
-      "bytes": 19144,
-      "sha256": "1c20870dc5cfcb7479826576f29268724dd2a3dcd0084b32e0b1d643d5f1c6b8"
+      "bytes": 23010,
+      "sha256": "0b1cea254de159ff13e83a06c77ce7524c56421ad3a9db2e0108389a17a1890e"
     },
     {
       "id": "battery_heart_10",
@@ -91,8 +91,8 @@
       "width": 512,
       "height": 512,
       "animated": false,
-      "bytes": 19314,
-      "sha256": "c1fb8e5fe2a4c93a5d3726f45e42e1a579be66735b62bf5777688e21680e16c4"
+      "bytes": 22528,
+      "sha256": "33b01450411b8b2936a675496cb89a66785919c82e4db4317d510f3121bc5a8a"
     },
     {
       "id": "battery_heart_11",
@@ -101,8 +101,8 @@
       "width": 512,
       "height": 512,
       "animated": false,
-      "bytes": 18010,
-      "sha256": "9ae97117f9ff4cdfeea23c201638a4c5ff7bd99bae3661a58a9e953d6c5304d1"
+      "bytes": 20862,
+      "sha256": "8b5b218bc7cb70089015f8183c630e695c3cf5bf65d3ccbc149df88cc0de359d"
     },
     {
       "id": "battery_heart_12",
@@ -111,8 +111,8 @@
       "width": 512,
       "height": 512,
       "animated": false,
-      "bytes": 14878,
-      "sha256": "33d794598097ce519b246c1289291c7d7694138bc6e87040a7b9f36835c51136"
+      "bytes": 19228,
+      "sha256": "6b2254da3520cfe54f868441d301cc6f14475c41e805f1d77069139a3b6887a2"
     },
     {
       "id": "battery_heart_13",
@@ -121,8 +121,8 @@
       "width": 512,
       "height": 512,
       "animated": false,
-      "bytes": 15960,
-      "sha256": "f77d5fe08bfc39f09bceec36852dd8aebb25ea1d4aaca542b0be5d9e300f7e90"
+      "bytes": 19042,
+      "sha256": "7ad3896a9f1a8e218c8f45f89f164dd2270b5bf94777a6d1a16a0a93bdc68803"
     },
     {
       "id": "battery_heart_14",
@@ -131,8 +131,8 @@
       "width": 512,
       "height": 512,
       "animated": false,
-      "bytes": 25214,
-      "sha256": "f457cab0bc2754afe87c1a939f84b2ab306777b31df70d36fd73d999c10115ee"
+      "bytes": 29528,
+      "sha256": "fa87b4f742beb053d61bc56eeea001915706d8ccc6b692302c0cc51367980f82"
     },
     {
       "id": "battery_heart_15",
@@ -141,8 +141,8 @@
       "width": 512,
       "height": 512,
       "animated": false,
-      "bytes": 17416,
-      "sha256": "2af621e226a7c0e6173d972be8863deef07e9151edc7ed80d28276282da13d3c"
+      "bytes": 20120,
+      "sha256": "7c3cb9024da1969990573eca9e38a3952aebf743f045f3d6fd910e214b516630"
     },
     {
       "id": "battery_heart_16",
@@ -151,8 +151,8 @@
       "width": 512,
       "height": 512,
       "animated": false,
-      "bytes": 18402,
-      "sha256": "ae08306c3b1f634cf2723b5716b7cdecbda6a7bc9e94dd8f4be52fa9e98f44fb"
+      "bytes": 21426,
+      "sha256": "599ea9ff7b5326cd120648c054f63ae47a949e0a6c8e99eb0b92d36bc05c959f"
     },
     {
       "id": "battery_heart_17",
@@ -161,8 +161,8 @@
       "width": 512,
       "height": 512,
       "animated": false,
-      "bytes": 19904,
-      "sha256": "3c247fb6eca01cf73b069e933daea992686dd8c454bea9b9c0f4825103c6c67f"
+      "bytes": 25264,
+      "sha256": "f8dd8da65e5a8c4b85c615232ec7a823aa59b894acd876885c84f5a0155c45b1"
     },
     {
       "id": "battery_heart_18",
@@ -171,8 +171,8 @@
       "width": 512,
       "height": 512,
       "animated": false,
-      "bytes": 17588,
-      "sha256": "252640a211b83714be9fab33ea9b92624f5d7f02569b7fc1a94774822003440b"
+      "bytes": 21856,
+      "sha256": "602a5ec3b6ef869b3e39e3d6bcf02546998294314388e6907b9464c7cc3a19b0"
     },
     {
       "id": "battery_heart_19",

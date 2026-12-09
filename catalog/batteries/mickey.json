@@ -11,8 +11,8 @@
       "width": 512,
       "height": 512,
       "animated": false,
-      "bytes": 2844,
-      "sha256": "f5f313096a75dfb9a45906db420787f61f58621bf9040f04805e7ac78d256541"
+      "bytes": 4036,
+      "sha256": "e7a17bd1c86d7840b8818c9f123051d51c1852bdc74648a2b7bf4f67d02b725e"
     },
     {
       "id": "battery_mickey_02",
@@ -21,8 +21,8 @@
       "width": 512,
       "height": 512,
       "animated": false,
-      "bytes": 14266,
-      "sha256": "915f334ce7300f73d2f88865d727aa79729ace94b501f11955885513e2c35628"
+      "bytes": 19890,
+      "sha256": "8ba9a5744ee45ed96999c3fe6116a37f3d87969342d764f53399f9b1ae72be77"
     },
     {
       "id": "battery_mickey_03",
@@ -31,8 +31,8 @@
       "width": 512,
       "height": 512,
       "animated": false,
-      "bytes": 6948,
-      "sha256": "10125fe5e4009fc5f9783496a595e51f5baab54d33ea1c4e33c2a2361d191b20"
+      "bytes": 8840,
+      "sha256": "6ce8efbcf143531a21c46809eb1165346bae7b1f3356196800d878643148f6f6"
     },
     {
       "id": "battery_mickey_04",
@@ -41,8 +41,8 @@
       "width": 512,
       "height": 512,
       "animated": false,
-      "bytes": 1994,
-      "sha256": "0f8ce2b42816d0c81f7bebb1087c6eca96c3eee3fd2a8c20308c2d1ae17c42e9"
+      "bytes": 2372,
+      "sha256": "fad9578496660e8c49a7568940b5d2c6da15e50e11dfba62f660f9e5317f0918"
     },
     {
       "id": "battery_mickey_05",
@@ -61,8 +61,8 @@
       "width": 512,
       "height": 512,
       "animated": false,
-      "bytes": 5668,
-      "sha256": "e407c56b785f617f153776b52f79fbafca6c87ddfbd6993577959f36bacabe23"
+      "bytes": 7940,
+      "sha256": "9d28c8bfc643346f540ecca2090b04bae8058c68def16d175005fc94d5b4610a"
     },
     {
       "id": "battery_mickey_07",
@@ -81,8 +81,8 @@
       "width": 512,
       "height": 512,
       "animated": false,
-      "bytes": 3298,
-      "sha256": "cf76e177ba6fedcb7eb0805d186ae5d015a3f0679ac2c39b9651732a07b3bb0c"
+      "bytes": 4366,
+      "sha256": "10bc51f78c0000c4bffb9c3faf36009e324c903951c118834b0495b4a2212883"
     },
     {
       "id": "battery_mickey_09",
@@ -91,8 +91,8 @@
       "width": 512,
       "height": 512,
       "animated": false,
-      "bytes": 2900,
-      "sha256": "f6c986c4ecd516c246ef47bdc144c3f659b6a036d2c3e457fa273e19eb0353e4"
+      "bytes": 3576,
+      "sha256": "ca08ac813a25757b6a9bce8a37f09ae3d2954ba8fd7eaf26265620eda306f85d"
     },
     {
       "id": "battery_mickey_10",

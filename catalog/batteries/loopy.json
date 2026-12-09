@@ -31,8 +31,8 @@
       "width": 512,
       "height": 512,
       "animated": false,
-      "bytes": 3000,
-      "sha256": "121d0a14f5bbd19597fe9331511ae73063381e671c0c6a1973ba9dee12239d36"
+      "bytes": 3994,
+      "sha256": "b077691186f185eab038c2548a88b7e02cf8fb54b3730f457cc5a4e3295eb9a5"
     },
     {
       "id": "battery_loopy_04",
@@ -41,8 +41,8 @@
       "width": 512,
       "height": 512,
       "animated": false,
-      "bytes": 4226,
-      "sha256": "cbe2fb98265e5f24b2f201757d695261e16250ff1b09797d307a42ee51d818c5"
+      "bytes": 5782,
+      "sha256": "20aecd249d4ac2bfc6c150ff6e9a57c098165c0f8cb246d16f319d1ef0eb5b16"
     },
     {
       "id": "battery_loopy_05",
@@ -81,8 +81,8 @@
       "width": 512,
       "height": 512,
       "animated": false,
-      "bytes": 4380,
-      "sha256": "071417c0b9316a9daa1325d2e186cca36c13e4ec474b00e91fce5236906144c0"
+      "bytes": 5908,
+      "sha256": "fe68215660428619b8d788dafa5064aa0fcee759274ea1a64e421821ac1f92a2"
     },
     {
       "id": "battery_loopy_09",
@@ -91,8 +91,8 @@
       "width": 512,
       "height": 512,
       "animated": false,
-      "bytes": 4234,
-      "sha256": "ca8bb154ce371c8cc1ba1cdffd3d6c651fbf92b1c93bedc30f8dcc3932c2fe49"
+      "bytes": 5804,
+      "sha256": "e7e0941a5fb33a16a49658059e0fb18748a906105ac8c21ba2fccad53d76cb02"
     },
     {
       "id": "battery_loopy_10",

@@ -21,8 +21,8 @@
       "width": 512,
       "height": 512,
       "animated": false,
-      "bytes": 2366,
-      "sha256": "c78499bd05990ab2ab40527157e4a254aa498c952a9eb66461173682e1aa1d32"
+      "bytes": 3050,
+      "sha256": "f4363688d83ae6d1d29366dfe0ba5c6b5327d561f571ef68ee89a026acac7736"
     },
     {
       "id": "battery_tom_and_jerry_03",
@@ -51,8 +51,8 @@
       "width": 512,
       "height": 512,
       "animated": false,
-      "bytes": 3238,
-      "sha256": "ba6ffc0b2c6028a5faee1dc267c8f7572f4f5cdd1c2afd7f4e69208f6e9a5441"
+      "bytes": 3834,
+      "sha256": "1170bf297899316627f6a0c3c42830decf3e7902c13e0cadd2e75b3cf1ff32d7"
     },
     {
       "id": "battery_tom_and_jerry_06",
@@ -131,8 +131,8 @@
       "width": 512,
       "height": 512,
       "animated": false,
-      "bytes": 12048,
-      "sha256": "7d402a34748745522cefbe50748c21e8938e68cb5b64baf0bd455932f6175ea9"
+      "bytes": 14434,
+      "sha256": "1d227b179cb0c4b86c1ba3043e4a8a8eca4558cfcd7c2527132cc583c8863ef5"
     },
     {
       "id": "battery_tom_and_jerry_14",

@@ -141,8 +141,8 @@
       "width": 512,
       "height": 512,
       "animated": false,
-      "bytes": 18602,
-      "sha256": "449e1fbfa253f06c2cbd66426bb76920f95f50fb2f2f109fab1600e405ccee4d"
+      "bytes": 22468,
+      "sha256": "731d97389901ab77140393fd6ea1defbd5d749afa6040a950333a41742c05d1d"
     },
     {
       "id": "battery_food_15",
@@ -151,8 +151,8 @@
       "width": 512,
       "height": 512,
       "animated": false,
-      "bytes": 16228,
-      "sha256": "93d79545a2218c86b7c1c650c6933b7961bd2091565b2fafd18778bdf18b4eb2"
+      "bytes": 20142,
+      "sha256": "dcd0fc145b4e67f68d5b95ceffa01138b18dfdc7ccbce136e43fd6aaece9c170"
     },
     {
       "id": "battery_food_16",
@@ -161,8 +161,8 @@
       "width": 512,
       "height": 512,
       "animated": false,
-      "bytes": 11216,
-      "sha256": "e1ac0170c6623475144e3b021ba0a3f5233d7b542716c88c6d8bd823ebcd8b7f"
+      "bytes": 15344,
+      "sha256": "09b3b957d857a020a7676aa70526dd472111d536fab9fc6fcc3428c9be6e75a4"
     },
     {
       "id": "battery_food_17",
@@ -171,8 +171,8 @@
       "width": 512,
       "height": 512,
       "animated": false,
-      "bytes": 13638,
-      "sha256": "13e5e5cccd873fd1602f7923e358a9574526518cade6b43a7262a3f0ce01d5bd"
+      "bytes": 18286,
+      "sha256": "a68148d054b5d1d2b53852df13f18e1159885dbf0778aa2faec43bfd8ff987bb"
     },
     {
       "id": "battery_food_18",
@@ -181,8 +181,8 @@
       "width": 512,
       "height": 512,
       "animated": false,
-      "bytes": 14862,
-      "sha256": "b4236f9b36f0d50982138997655b26405068425692c815d74226ba845d2cc129"
+      "bytes": 19356,
+      "sha256": "81f612cc7807aa710494f69a4306b8320b701b1d71820681e4b95c8947e3ab4d"
     },
     {
       "id": "battery_food_19",
@@ -191,8 +191,8 @@
       "width": 512,
       "height": 512,
       "animated": false,
-      "bytes": 13294,
-      "sha256": "421347aa2c43953263d4ef397934d7e606c4d671566aa46fac6f92093a849503"
+      "bytes": 15948,
+      "sha256": "d6d4539e948281d529895fdc9a915cfd9ece47c5513b5f055fad982596b49f85"
     },
     {
       "id": "battery_food_20",

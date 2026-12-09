@@ -11,8 +11,8 @@
       "width": 512,
       "height": 512,
       "animated": false,
-      "bytes": 13008,
-      "sha256": "fb02ac3c21d64e09600e08fa9a99b474ed7e5f832ea9dfaf2ebd4a03532f6f7a"
+      "bytes": 17866,
+      "sha256": "b94cc8b4d901585258d9ff13ed1d599dd7789b67c551a99e0d1e9e9e617ed68b"
     },
     {
       "id": "battery_leopard_print_02",
@@ -21,8 +21,8 @@
       "width": 512,
       "height": 512,
       "animated": false,
-      "bytes": 7252,
-      "sha256": "5344403b39b9d625dbb6c4f624b946c94e13d3746f1677d17aa1859a07d8f888"
+      "bytes": 10054,
+      "sha256": "96d450952535dcac3d3389fc21a8ff39088720675eb607d8a465078c9fd213e3"
     },
     {
       "id": "battery_leopard_print_03",
@@ -41,8 +41,8 @@
       "width": 512,
       "height": 512,
       "animated": false,
-      "bytes": 18978,
-      "sha256": "325bb16d4f67289564e75c7e5920d6735d3156bb72d661ad023f4192f3c0084f"
+      "bytes": 26238,
+      "sha256": "acbfb6e35c7ab4eb10af361df3aee0a7ff492aad2cdc95a8d5f75495a825ce97"
     },
     {
       "id": "battery_leopard_print_05",
@@ -51,8 +51,8 @@
       "width": 512,
       "height": 512,
       "animated": false,
-      "bytes": 9710,
-      "sha256": "0a3375ad0c9656b23191cf65618834810f38ff06bf82a7ed218eabd921883968"
+      "bytes": 14156,
+      "sha256": "96f671397b9f0ec719385f98bb1375c6e30737289af6a6fb45052dfeba55a0f4"
     },
     {
       "id": "battery_leopard_print_06",
@@ -61,8 +61,8 @@
       "width": 512,
       "height": 512,
       "animated": false,
-      "bytes": 15464,
-      "sha256": "35f19ae91db7f0422946aeae22cb572fb3bf50289ca594069159511a1149f8c8"
+      "bytes": 19552,
+      "sha256": "a679d55659e6ea2ac08d126413284a3ad0514e751c577207d25d84e8318e8e19"
     },
     {
       "id": "battery_leopard_print_07",
@@ -81,8 +81,8 @@
       "width": 512,
       "height": 512,
       "animated": false,
-      "bytes": 7520,
-      "sha256": "fae79933ed6aef15bbb63efab5f1da59758b2193f84403059fcf687002eb24d8"
+      "bytes": 10310,
+      "sha256": "cbbf26e2293f62f019fa19a0327c25ccf73a0ff1301834368f8f1e73e7b8707d"
     },
     {
       "id": "battery_leopard_print_09",

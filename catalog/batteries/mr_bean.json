@@ -41,8 +41,8 @@
       "width": 512,
       "height": 512,
       "animated": false,
-      "bytes": 9840,
-      "sha256": "a35ef9ef6f2174e4fd945572b84598d183d5d583faa42585fb981f290678ab76"
+      "bytes": 12116,
+      "sha256": "648a5a3fcf234ee9167e5ad7e24b24ed07f51571646823814b7da21592eb6d3f"
     },
     {
       "id": "battery_mr_bean_05",
@@ -51,8 +51,8 @@
       "width": 512,
       "height": 512,
       "animated": false,
-      "bytes": 10940,
-      "sha256": "08ead27a62cbfff73493f2d09d60d91e439486a1c61c9b362a488925b49b4eb6"
+      "bytes": 12702,
+      "sha256": "1684ba1d44b2842290b27e197095d225ce153e5ad53c8f9a1ca34408beb49f49"
     },
     {
       "id": "battery_mr_bean_06",

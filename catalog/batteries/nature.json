@@ -131,8 +131,8 @@
       "width": 512,
       "height": 512,
       "animated": false,
-      "bytes": 16622,
-      "sha256": "71a5588bb55011fd458b76c4dd531e44e1c88fc06df7aae500134e7074c2a22a"
+      "bytes": 21172,
+      "sha256": "df74251e5dc685f03ee571e74adf44c30a06dc7ec6a07ec62befa803f26a178b"
     },
     {
       "id": "battery_nature_14",
@@ -141,8 +141,8 @@
       "width": 512,
       "height": 512,
       "animated": false,
-      "bytes": 21112,
-      "sha256": "34ea9abff9c2fb50c6aa5f3c11f1b9a1ceddc658c6aa4d46626da63319843425"
+      "bytes": 28868,
+      "sha256": "48999ed51b67ce5cd03ac0ec2aa470c5ac8e2613123747dcd25cdd1a9c2571d3"
     },
     {
       "id": "battery_nature_15",
@@ -151,8 +151,8 @@
       "width": 512,
       "height": 512,
       "animated": false,
-      "bytes": 20878,
-      "sha256": "847d5b89ba5d1f1a8bfeed6a83f947f78adff5fa5753a86b8b3d6fec6bb67912"
+      "bytes": 25014,
+      "sha256": "8f0e84a72f890484c0b9f58f7ca433bb4a34352cfb82634940b4617c28f61ba5"
     },
     {
       "id": "battery_nature_16",
@@ -161,8 +161,8 @@
       "width": 512,
       "height": 512,
       "animated": false,
-      "bytes": 17648,
-      "sha256": "9c4bd767464d3f950df537cf4b1ce81ff31c1a12364c0844e3a6042a2721da27"
+      "bytes": 24086,
+      "sha256": "78ed88af8e9359a3c19648c97005f152e62adbb5c1024b40474b220ca7da7a4d"
     },
     {
       "id": "battery_nature_17",
@@ -171,8 +171,8 @@
       "width": 512,
       "height": 512,
       "animated": false,
-      "bytes": 34928,
-      "sha256": "e86f265751065af26df1aa0f29f1704e9fe586de2e8a1298aa9bad4ff50d801a"
+      "bytes": 41564,
+      "sha256": "b5a0c122ab85708956c72e027214ad439b923731c2b7d11ff7ed521382f446d2"
     },
     {
       "id": "battery_nature_18",
@@ -181,8 +181,8 @@
       "width": 512,
       "height": 512,
       "animated": false,
-      "bytes": 19866,
-      "sha256": "a60914f5cf3423935392662f91fe132730990be94c2b0b46da93a05d413de407"
+      "bytes": 23294,
+      "sha256": "b0240fe6e9892f40e7d3e4bf36250b8bf6de85615f64fc3c58ff2dcec55c44fd"
     },
     {
       "id": "battery_nature_19",
@@ -191,8 +191,8 @@
       "width": 512,
       "height": 512,
       "animated": false,
-      "bytes": 17594,
-      "sha256": "278c125223805e03020c5f53ad09d23bbdb52d25968fb35027c6525b47fa62f2"
+      "bytes": 23306,
+      "sha256": "9a9c2810bb6cc4ebc315c3772fe7bda72038ba7419d53ae1b1ae0814469d4762"
     },
     {
       "id": "battery_nature_20",

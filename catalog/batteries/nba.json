@@ -11,8 +11,8 @@
       "width": 512,
       "height": 512,
       "animated": false,
-      "bytes": 5076,
-      "sha256": "7dab62b10cce9a1b02c19eb97b381462dcd0ce91fc3956903a987f2fc5e178b9"
+      "bytes": 6898,
+      "sha256": "23417c4ddf4dcebc686877300ec5799fe7b86d5932076d8d49ed8a6bfaf5553c"
     },
     {
       "id": "battery_nba_02",
@@ -31,8 +31,8 @@
       "width": 512,
       "height": 512,
       "animated": false,
-      "bytes": 4618,
-      "sha256": "1e8e4580949dc55b6424444c1dc312d7660c15170adcd87611029767ee1f1cf8"
+      "bytes": 6836,
+      "sha256": "be03a77955f2ea451d4d6b16ed968e097f3505e3fdbe6f4fbef6eac971165826"
     },
     {
       "id": "battery_nba_04",
@@ -51,8 +51,8 @@
       "width": 512,
       "height": 512,
       "animated": false,
-      "bytes": 4736,
-      "sha256": "3e54b4e406448538dc2d90698ec4a073868a9206d2d68409dc299edd4a60cfb9"
+      "bytes": 6678,
+      "sha256": "e4a0ea593faf9beb041ca947c86556d34780eae1c3625eedc991e023b8897bbc"
     },
     {
       "id": "battery_nba_06",
@@ -81,8 +81,8 @@
       "width": 512,
       "height": 512,
       "animated": false,
-      "bytes": 2522,
-      "sha256": "5b64d0f1a85ff0a5e48c6102495b290d7573c6796f64424a0a63a279f2e3c199"
+      "bytes": 3234,
+      "sha256": "efa18a5f8cdca08444c46d15426e55a4b7f2c912c818c4dfbb8122cbf4630a93"
     },
     {
       "id": "battery_nba_09",

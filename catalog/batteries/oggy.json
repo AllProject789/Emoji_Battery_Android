@@ -11,8 +11,8 @@
       "width": 512,
       "height": 512,
       "animated": false,
-      "bytes": 3910,
-      "sha256": "3f056ea799457f4de69bd08ce3252d3cce6b5509ad43b1586e60fb8ff31340e1"
+      "bytes": 5474,
+      "sha256": "2525c140c1fba02f5143cad02903f639686b12b217eeb168121d2562191b9c92"
     },
     {
       "id": "battery_oggy_02",
@@ -61,8 +61,8 @@
       "width": 512,
       "height": 512,
       "animated": false,
-      "bytes": 9790,
-      "sha256": "5f9b929a6dc1209389bad0de17a8fbfe5066196e684c3063099afcde11cbf539"
+      "bytes": 11382,
+      "sha256": "6cda5a78620473321eccdac4aebe7dd984bbb902b96305158e812314137a6fa2"
     },
     {
       "id": "battery_oggy_07",
@@ -81,8 +81,8 @@
       "width": 512,
       "height": 512,
       "animated": false,
-      "bytes": 15534,
-      "sha256": "d18175e9dade88b3782b67c665716a5ccd9055204a66b7fa19c638ba9b887fe9"
+      "bytes": 20000,
+      "sha256": "18b5b0a955f9e6d6060d41a8d91b13f70d783ee203093cedb910987a3d980cc5"
     },
     {
       "id": "battery_oggy_09",
@@ -101,8 +101,8 @@
       "width": 512,
       "height": 512,
       "animated": false,
-      "bytes": 12206,
-      "sha256": "2217e99d203051ada69d317067844833e0508bfe09e45954ad5f0616141c2b32"
+      "bytes": 15028,
+      "sha256": "debfa77fa9f0a6109da9b44ba0337c9efbd942c00dd1e92f401373637e3186fa"
     },
     {
       "id": "battery_oggy_11",

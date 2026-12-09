@@ -11,8 +11,8 @@
       "width": 512,
       "height": 512,
       "animated": false,
-      "bytes": 20902,
-      "sha256": "dbdff457104dd1a71ffd7b29c885f84fd2eebe66c3dc8f36765aca19ac787d92"
+      "bytes": 26594,
+      "sha256": "488dff91016ab6e631ecbc34b5a7b3c5273a690f9edf8a85a1f48bc84b7e4610"
     },
     {
       "id": "battery_flower_02",
@@ -21,8 +21,8 @@
       "width": 512,
       "height": 512,
       "animated": false,
-      "bytes": 25834,
-      "sha256": "8d210df8cf9bea3f27192f3c147a7df64776e172b1e9b0a531c9b8d1dd21c405"
+      "bytes": 33058,
+      "sha256": "3207b1a3952d11a96e3021e1e12137ea6c58790b995022206c98491e612e924f"
     },
     {
       "id": "battery_flower_03",
@@ -31,8 +31,8 @@
       "width": 512,
       "height": 512,
       "animated": false,
-      "bytes": 24842,
-      "sha256": "b111aff20492fda6618b343c9819b77256f0243cb8749592d48c64e5f5ba6d65"
+      "bytes": 27918,
+      "sha256": "c8b3e10f5e08793919a34e5d4363293519011d08040525a0742ad4f84d6194d2"
     },
     {
       "id": "battery_flower_04",
@@ -41,8 +41,8 @@
       "width": 512,
       "height": 512,
       "animated": false,
-      "bytes": 27820,
-      "sha256": "e290130c57b44cd1c473b61355095250b0ca88dec128c14049a34eed5669b2dc"
+      "bytes": 31832,
+      "sha256": "0bb0059bbc5f60b4869c120d9e6a7d3f21c23b28b6123b59b99bbf87413e688e"
     },
     {
       "id": "battery_flower_05",
@@ -51,8 +51,8 @@
       "width": 512,
       "height": 512,
       "animated": false,
-      "bytes": 24054,
-      "sha256": "328dccd9b16bce89a7164d66e4b589894a874bb33a923592b88cf0557a1b1c0d"
+      "bytes": 30140,
+      "sha256": "06f6d21d7a72551684f8860e4975589506912cef6514a65d9a481c75e9882d68"
     },
     {
       "id": "battery_flower_06",

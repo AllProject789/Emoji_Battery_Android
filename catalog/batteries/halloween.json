@@ -131,8 +131,8 @@
       "width": 512,
       "height": 512,
       "animated": false,
-      "bytes": 5172,
-      "sha256": "7c00aad4b505169cdc5ad095f95190fad241834dbf70bb121adce01f5c5b3b6b"
+      "bytes": 7112,
+      "sha256": "112a398207596064402cac5e44001ae400efacee6ccd9a15896a5913ea4225b6"
     },
     {
       "id": "battery_halloween_14",
@@ -141,8 +141,8 @@
       "width": 512,
       "height": 512,
       "animated": false,
-      "bytes": 10978,
-      "sha256": "79ea30105834f0753911fe9dd4aa5f558784bda6222d1b5c71a1aeb6ee8dc6da"
+      "bytes": 13660,
+      "sha256": "8b61603f4834d7610a139330f5670e56db78c414a9d77bf2556b874ad9dc0b72"
     },
     {
       "id": "battery_halloween_15",
@@ -151,8 +151,8 @@
       "width": 512,
       "height": 512,
       "animated": false,
-      "bytes": 8622,
-      "sha256": "81d895d23aee399a75a79f5e607f118ca870ffb027bded538cdd59a5b59ef150"
+      "bytes": 11278,
+      "sha256": "704ce2b6817766c6bd59751e7f910a69cbaa5b83754fd6d479bec51511fb41ea"
     },
     {
       "id": "battery_halloween_16",
@@ -171,8 +171,8 @@
       "width": 512,
       "height": 512,
       "animated": false,
-      "bytes": 13350,
-      "sha256": "5d8eb4a135cbf5cc59969d44c22a7bc2a8808b2b53d1c96edcfbc663b1f11091"
+      "bytes": 16314,
+      "sha256": "0da844d5cf88911cbb6ee28e14947c071475089c3d00cfad5cc437f768873787"
     },
     {
       "id": "battery_halloween_18",
@@ -191,8 +191,8 @@
       "width": 512,
       "height": 512,
       "animated": false,
-      "bytes": 14802,
-      "sha256": "7e53df1714a31dfc95dc5945363d8aaa3cb3cad4eefd9a6db6f8d671890a7d7e"
+      "bytes": 18090,
+      "sha256": "89164c129822b6bf4d19e5ae9aea79ef2d90d54d5327680ef174b9885dd0afd7"
     },
     {
       "id": "battery_halloween_20",
@@ -201,8 +201,8 @@
       "width": 512,
       "height": 512,
       "animated": false,
-      "bytes": 19596,
-      "sha256": "23004066410676d78013f33834cf6cc80b3f888465575623cc9eacccc950dfa6"
+      "bytes": 26914,
+      "sha256": "be6d3143318a78e95e9966b455c6489dc3dcbd6aa1b2e1cac51156132c15de07"
     },
     {
       "id": "battery_halloween_21",
@@ -211,8 +211,8 @@
       "width": 512,
       "height": 512,
       "animated": false,
-      "bytes": 11740,
-      "sha256": "2bb2e26ac077be2618becffb3582d7387704dc5180519f137e7006d8e7800620"
+      "bytes": 16184,
+      "sha256": "555b664c73ebf8f1ba628b64d1c641904d8799ece3bdadafedec90e0595f67ea"
     },
     {
       "id": "battery_halloween_22",
@@ -221,8 +221,8 @@
       "width": 512,
       "height": 512,
       "animated": false,
-      "bytes": 11190,
-      "sha256": "2a5a276ad0edf037b9f2f8d49f874b886b552ef2f96a8752520ee8f5a37bcc01"
+      "bytes": 15984,
+      "sha256": "37f60668d22b3cfcbff3fda7d1e6d8279d5c0666b0ee79b98e3bfa546808482d"
     },
     {
       "id": "battery_halloween_23",
@@ -251,8 +251,8 @@
       "width": 512,
       "height": 512,
       "animated": false,
-      "bytes": 14820,
-      "sha256": "f32fc6b270adc86df764c2f732826b394c10c3c23c979a3ea520b4c2028dc826"
+      "bytes": 19126,
+      "sha256": "a8e964ab5a5b3189cc6ca04a06634965d54154824622debe82e556b03f6ce2f8"
     },
     {
       "id": "battery_halloween_26",
@@ -271,8 +271,8 @@
       "width": 512,
       "height": 512,
       "animated": false,
-      "bytes": 20720,
-      "sha256": "bfe96600adc4f2d47f126c507104f9ab3d97f80c7b91843112107b839a78cba7"
+      "bytes": 27288,
+      "sha256": "84dec75187652bc06c6aa487b4694b50b8c5062539c50a845388d9d96325a39f"
     },
     {
       "id": "battery_halloween_28",
@@ -291,8 +291,8 @@
       "width": 512,
       "height": 512,
       "animated": false,
-      "bytes": 10872,
-      "sha256": "072da0b39b9f1538d707adc101c0debfeee303ab807513c430001b12ae9047b7"
+      "bytes": 14100,
+      "sha256": "22b9048ab1f04d12d2c125da3a578870f97e83a18db7a659a9a5eb823b7a48aa"
     }
   ]
 }

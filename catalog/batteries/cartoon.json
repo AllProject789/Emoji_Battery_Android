@@ -11,8 +11,8 @@
       "width": 512,
       "height": 512,
       "animated": false,
-      "bytes": 5256,
-      "sha256": "b6b005c83cc9da873566a377818092629abde576cffee27b6e258c0ca2fe4b15"
+      "bytes": 7322,
+      "sha256": "c1cfcf5a0247cc70e628b98636a61ea333e80d34eefa122d4057b8dcec171fd5"
     },
     {
       "id": "battery_cartoon_02",
@@ -31,8 +31,8 @@
       "width": 512,
       "height": 512,
       "animated": false,
-      "bytes": 5200,
-      "sha256": "104229035078243aee02881b8ba770075047b2b03bee7b78569c4d332c9c6ce1"
+      "bytes": 6352,
+      "sha256": "545161e6aba085b12eda2ac2dabf50f409df07f316cf1c2a1d6b158e1fb0ee6e"
     },
     {
       "id": "battery_cartoon_04",
@@ -41,8 +41,8 @@
       "width": 512,
       "height": 512,
       "animated": false,
-      "bytes": 10450,
-      "sha256": "5d9ed4f607abb3456c1723a5d3d9fb73cadf5e64bb955efd00eb78938a126209"
+      "bytes": 14268,
+      "sha256": "07eb73c96c657a3ef971dca82063f3d3494e5813eeeda704c1b29e74ef7f66e0"
     },
     {
       "id": "battery_cartoon_05",
@@ -51,8 +51,8 @@
       "width": 512,
       "height": 512,
       "animated": false,
-      "bytes": 10478,
-      "sha256": "055c9e8fb8feb46c4c9f0b8f35d10bb7efbab4048dbd68309bd736b3421f6dc4"
+      "bytes": 14426,
+      "sha256": "dd6273e3df373e9a1ec509548e96c32988e9312350d69d7fd951273fce9c87ab"
     },
     {
       "id": "battery_cartoon_06",
@@ -61,8 +61,8 @@
       "width": 512,
       "height": 512,
       "animated": false,
-      "bytes": 10766,
-      "sha256": "2266ba9ca2066720f3fdc25472ad44f76c48498d34f1fc5f372ab197b3ecf5e1"
+      "bytes": 13184,
+      "sha256": "de294f650c1d1f2fdbb114249eb98096a99eaefe2c9e5030d21f9597d3b709ac"
     },
     {
       "id": "battery_cartoon_07",
@@ -71,8 +71,8 @@
       "width": 512,
       "height": 512,
       "animated": false,
-      "bytes": 9226,
-      "sha256": "e0aab64c96837d874c3f4d7b6fc85740f1e2a8ec273545df6ed3e2091bb10698"
+      "bytes": 12504,
+      "sha256": "52724dccb1dc6d31aa875326277eb5f6ec4e85b2b91b748f599b3560e7fb68c8"
     },
     {
       "id": "battery_cartoon_08",
@@ -81,8 +81,8 @@
       "width": 512,
       "height": 512,
       "animated": false,
-      "bytes": 11290,
-      "sha256": "5bbb7967ae3625afcb110fb6f66d41e17fad32dba8c7dfe3a22ccf1cdaabb69d"
+      "bytes": 13666,
+      "sha256": "0c60827a53e4c931c3fa74b719ddec1b7ae7ad98d60e9c57ff3e5d6548268f39"
     },
     {
       "id": "battery_cartoon_09",
@@ -91,8 +91,8 @@
       "width": 512,
       "height": 512,
       "animated": false,
-      "bytes": 10674,
-      "sha256": "d48ee10c1eb728efa1cf901831a220e32c20aa3e50bb414235fbadc95855eec5"
+      "bytes": 14084,
+      "sha256": "becae0093ad1747bdccb22ed8e03c4ad3ea8f4cc826deed6d3e34e60c3d094a1"
     },
     {
       "id": "battery_cartoon_10",
@@ -101,8 +101,8 @@
       "width": 512,
       "height": 512,
       "animated": false,
-      "bytes": 9992,
-      "sha256": "ed5b48ba8a6e1e23c0b909a7135fb59b19cea45cc58324b8b1371bd285806be5"
+      "bytes": 12866,
+      "sha256": "bf161fd36240a9fa86005820479a7a8bf99f3bfb4738296135f07304373e0bf1"
     },
     {
       "id": "battery_cartoon_11",
@@ -111,8 +111,8 @@
       "width": 512,
       "height": 512,
       "animated": false,
-      "bytes": 11090,
-      "sha256": "daa6936b6d301465c4522bdeb50a38ac3116fe40bbc45005f3cfdd1d0dc0de34"
+      "bytes": 15644,
+      "sha256": "2d9ecbc06172f013ded8244b4dc5f2547e34369d3567d93731ed85c3849f4967"
     },
     {
       "id": "battery_cartoon_12",
@@ -131,8 +131,8 @@
       "width": 512,
       "height": 512,
       "animated": false,
-      "bytes": 11422,
-      "sha256": "8697d876037a3d0962e1d699394125aa3e66aed3492521aa0e83dd743c6e4216"
+      "bytes": 14294,
+      "sha256": "0e36995d434edd2f9dd8bbe49963a9ae068b982f360a78f329164b86f787fdd7"
     }
   ]
 }
