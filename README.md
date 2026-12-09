@@ -99,3 +99,8 @@ to the app's bundled copy. Cards use art in `images/banners/` (~1000 px wide Web
   reordering a category never changes what Trending shows.
 - After either edit: generate, copy `catalog/app_index.json` to the app's `assets/config/remote_index.json`, commit + push.
   Apps download the index at every start and use it on the same start (needs an app build that includes `AssetIndex.trending`).
+
+## Replacing an image under the SAME file name
+Phones cache art by path. After replacing existing images, bump `scripts/image_rev.json` (`rev`, and `dirs` = the cached
+folders to drop, e.g. `assets/images/batteries`), regenerate, copy the index, push. Apps delete those cached folders once
+and download the new files on their next start (needs an app build that includes `image_rev` support).

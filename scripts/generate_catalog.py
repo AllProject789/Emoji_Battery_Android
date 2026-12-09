@@ -31,6 +31,8 @@ MAX_BYTES = 300 * 1024
 IGNORED = {".DS_Store", ".gitkeep"}
 ORDER_PATH = ROOT / 'scripts' / 'item_order.json'
 ITEM_ORDER = json.loads(ORDER_PATH.read_text()) if ORDER_PATH.exists() else {}
+IMAGE_REV_PATH = ROOT / 'scripts' / 'image_rev.json'
+IMAGE_REV = json.loads(IMAGE_REV_PATH.read_text()) if IMAGE_REV_PATH.exists() else {}
 TRENDING_PATH = ROOT / 'scripts' / 'trending.json'
 TRENDING = json.loads(TRENDING_PATH.read_text()) if TRENDING_PATH.exists() else None
 
@@ -177,6 +179,7 @@ def main() -> int:
         json.dumps({
             "catalog_version": manifest["catalog_version"], "categories": titles, "files": index,
             "trending": TRENDING,
+            "image_rev": IMAGE_REV.get("rev", 0), "image_rev_dirs": IMAGE_REV.get("dirs", []),
             "item_order": {
                 f'assets/images/{category}/': [f'assets/images/{category}/{name}' for name in names]
                 for category, names in ITEM_ORDER.items()
