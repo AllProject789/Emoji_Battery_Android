@@ -1,0 +1,128 @@
+{
+  "schema_version": 1,
+  "kind": "stickers",
+  "id": "space",
+  "title": "Space",
+  "items": [
+    {
+      "id": "sticker_space_01",
+      "file": "s_01.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/stickers/space/s_01.webp",
+      "width": 256,
+      "height": 202,
+      "animated": false,
+      "bytes": 12672,
+      "sha256": "a3767a2251d9aa40860f4d8a29f4c17afd1f734154b1b586241a4c7552d8dd2d"
+    },
+    {
+      "id": "sticker_space_02",
+      "file": "s_02.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/stickers/space/s_02.webp",
+      "width": 205,
+      "height": 256,
+      "animated": false,
+      "bytes": 13406,
+      "sha256": "e800785a0ac37bdb02793aeb05a109a679a05538731f71ce7cc323b4384cb708"
+    },
+    {
+      "id": "sticker_space_03",
+      "file": "s_03.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/stickers/space/s_03.webp",
+      "width": 233,
+      "height": 256,
+      "animated": false,
+      "bytes": 15168,
+      "sha256": "51e48a176930544788b6f4b4ab47657bf86e706d5434f8f64f8ee63ad73bea9b"
+    },
+    {
+      "id": "sticker_space_04",
+      "file": "s_04.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/stickers/space/s_04.webp",
+      "width": 256,
+      "height": 186,
+      "animated": false,
+      "bytes": 11614,
+      "sha256": "021c3e7a0839490638853b8166d9194e26b30eaf87fcf4a5c657016df0374368"
+    },
+    {
+      "id": "sticker_space_05",
+      "file": "s_05.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/stickers/space/s_05.webp",
+      "width": 176,
+      "height": 256,
+      "animated": false,
+      "bytes": 13784,
+      "sha256": "33f3909ee67e7e109d2879a631b79199c27210ccd631b7a6ff0359136c9dfc96"
+    },
+    {
+      "id": "sticker_space_06",
+      "file": "s_06.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/stickers/space/s_06.webp",
+      "width": 207,
+      "height": 256,
+      "animated": false,
+      "bytes": 16082,
+      "sha256": "686aa3b042ad0189018d2db27868ceb769c2319ebbb75bbbcd2a61c06375e6a0"
+    },
+    {
+      "id": "sticker_space_07",
+      "file": "s_07.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/stickers/space/s_07.webp",
+      "width": 256,
+      "height": 225,
+      "animated": false,
+      "bytes": 13228,
+      "sha256": "5d24200889314f9150557452216c766fc3576940d993101a59838f407ac0601c"
+    },
+    {
+      "id": "sticker_space_08",
+      "file": "s_08.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/stickers/space/s_08.webp",
+      "width": 256,
+      "height": 255,
+      "animated": false,
+      "bytes": 13978,
+      "sha256": "c22082533bc1c09f59d6c6d9fa1e67e39c6e70bee7bb87b81a3f2f71fe337fcb"
+    },
+    {
+      "id": "sticker_space_09",
+      "file": "s_09.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/stickers/space/s_09.webp",
+      "width": 253,
+      "height": 256,
+      "animated": false,
+      "bytes": 14726,
+      "sha256": "d2941ca9cc8443706b296edb809f9e7e57e84cdd410a023c7c95dc98781ae2c6"
+    },
+    {
+      "id": "sticker_space_10",
+      "file": "s_10.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/stickers/space/s_10.webp",
+      "width": 256,
+      "height": 222,
+      "animated": false,
+      "bytes": 15824,
+      "sha256": "3d1739fc20455974f5b6484ac3cb68574aef10b5c31d88e9906c780a0405609e"
+    },
+    {
+      "id": "sticker_space_11",
+      "file": "s_11.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/stickers/space/s_11.webp",
+      "width": 256,
+      "height": 221,
+      "animated": false,
+      "bytes": 16264,
+      "sha256": "119b6c4d060a235773636cdfeda7f4a23a7c28eaf63177691dc5bde0a6b2df98"
+    },
+    {
+      "id": "sticker_space_12",
+      "file": "s_12.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/stickers/space/s_12.webp",
+      "width": 200,
+      "height": 256,
+      "animated": false,
+      "bytes": 10504,
+      "sha256": "045959c87f3f2df9c4c4e01a3104a7ce232554615c9514813a319c7482d00bd0"
+    }
+  ]
+}

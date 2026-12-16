@@ -1,0 +1,128 @@
+{
+  "schema_version": 1,
+  "kind": "stickers",
+  "id": "animals",
+  "title": "Animals",
+  "items": [
+    {
+      "id": "sticker_animals_01",
+      "file": "s_01.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/stickers/animals/s_01.webp",
+      "width": 214,
+      "height": 256,
+      "animated": false,
+      "bytes": 17304,
+      "sha256": "93bd79f791545d8f72424a2f7398fbc5715957757609fded6ed28910fbebb1e2"
+    },
+    {
+      "id": "sticker_animals_02",
+      "file": "s_02.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/stickers/animals/s_02.webp",
+      "width": 250,
+      "height": 256,
+      "animated": false,
+      "bytes": 16972,
+      "sha256": "41ddf988fca2c57ec7e2266d616588b30e92770f5c5bda3918aae5b0fc792c4d"
+    },
+    {
+      "id": "sticker_animals_03",
+      "file": "s_03.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/stickers/animals/s_03.webp",
+      "width": 163,
+      "height": 256,
+      "animated": false,
+      "bytes": 13416,
+      "sha256": "8bbe6688ec13692286d7775cd4a585b0b8fbf4f61d993033624223c2e843fb09"
+    },
+    {
+      "id": "sticker_animals_04",
+      "file": "s_04.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/stickers/animals/s_04.webp",
+      "width": 212,
+      "height": 256,
+      "animated": false,
+      "bytes": 16600,
+      "sha256": "3d61a65377ea4658dc52480db90ff21ee271d42b92783e0755a5d1614de86080"
+    },
+    {
+      "id": "sticker_animals_05",
+      "file": "s_05.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/stickers/animals/s_05.webp",
+      "width": 214,
+      "height": 256,
+      "animated": false,
+      "bytes": 15746,
+      "sha256": "eb80f5c31e1b7d5e979686122a199f43745fc5771c8f9085cc52be564370bb61"
+    },
+    {
+      "id": "sticker_animals_06",
+      "file": "s_06.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/stickers/animals/s_06.webp",
+      "width": 242,
+      "height": 256,
+      "animated": false,
+      "bytes": 14830,
+      "sha256": "9f065b04024946081d0a09464242a33f29d8768607590a8b072484f1ac879fcb"
+    },
+    {
+      "id": "sticker_animals_07",
+      "file": "s_07.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/stickers/animals/s_07.webp",
+      "width": 219,
+      "height": 256,
+      "animated": false,
+      "bytes": 15284,
+      "sha256": "0ab8ed242ebea2e9c3d2ea861c950ad95786e2fce4bc2e50be14ad96e64e8dfc"
+    },
+    {
+      "id": "sticker_animals_08",
+      "file": "s_08.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/stickers/animals/s_08.webp",
+      "width": 217,
+      "height": 256,
+      "animated": false,
+      "bytes": 13530,
+      "sha256": "e805039c1403f450a655bb80a0d8e6e3e55692aa198bcd818c457ddb0ed2a6ab"
+    },
+    {
+      "id": "sticker_animals_09",
+      "file": "s_09.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/stickers/animals/s_09.webp",
+      "width": 249,
+      "height": 256,
+      "animated": false,
+      "bytes": 15904,
+      "sha256": "8659fea6b39e36a91f1bf50c4dc9a9cfef0b36a4daad0f8f847db5882ad23a7e"
+    },
+    {
+      "id": "sticker_animals_10",
+      "file": "s_10.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/stickers/animals/s_10.webp",
+      "width": 225,
+      "height": 256,
+      "animated": false,
+      "bytes": 16812,
+      "sha256": "4adfad9f4a060be01b77340a189c97c3314d69f083f1a8cb987d42b723a03b6c"
+    },
+    {
+      "id": "sticker_animals_11",
+      "file": "s_11.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/stickers/animals/s_11.webp",
+      "width": 240,
+      "height": 256,
+      "animated": false,
+      "bytes": 15228,
+      "sha256": "2e1a149f8863e7466c6afd4ed6337f298fe40304353ae8ef2d618b1f1b24356c"
+    },
+    {
+      "id": "sticker_animals_12",
+      "file": "s_12.webp",
+      "image_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/images/stickers/animals/s_12.webp",
+      "width": 256,
+      "height": 253,
+      "animated": false,
+      "bytes": 18818,
+      "sha256": "f67eda24ecd4e60c27f3fe26acc5ecce503f7e1fe8b950a722601ce1fb4f1461"
+    }
+  ]
+}

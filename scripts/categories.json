@@ -187,6 +187,18 @@
     {
      "id": "halloween",
      "title": "Halloween"
+    },
+    {
+     "id": "animals",
+     "title": "Animals"
+    },
+    {
+     "id": "space",
+     "title": "Space"
+    },
+    {
+     "id": "y2k",
+     "title": "Y2K"
     }
    ]
   },
