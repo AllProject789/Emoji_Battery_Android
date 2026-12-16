@@ -1,6 +1,7 @@
 {
-  "rev": 1,
+  "rev": 2,
   "dirs": [
-    "assets/images/batteries"
+    "assets/images/batteries",
+    "assets/images/stickers/sports"
   ]
 }
