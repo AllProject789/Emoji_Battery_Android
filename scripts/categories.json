@@ -22,8 +22,8 @@
      "title": "Ninja"
     },
     {
-     "id": "cute",
-     "title": "Cute"
+     "id": "marvel",
+     "title": "Marvel"
     },
     {
      "id": "animal",
@@ -126,10 +126,6 @@
      "title": "Shin-chan"
     },
     {
-     "id": "marvel",
-     "title": "Marvel"
-    },
-    {
      "id": "nba",
      "title": "NBA"
     },
@@ -140,6 +136,10 @@
     {
      "id": "naruto",
      "title": "Naruto"
+    },
+    {
+     "id": "cute",
+     "title": "Cute"
     }
    ]
   },
