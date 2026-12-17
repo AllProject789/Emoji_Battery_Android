@@ -1,0 +1,181 @@
+{
+ "version": 1,
+ "blocks": [
+  {
+   "type": "native"
+  },
+  {
+   "type": "card",
+   "style": "collection",
+   "category": "marvel",
+   "image": "marvel_hero_v2.webp",
+   "title": "Marvel",
+   "button": "Explore",
+   "row": true,
+   "border": "#E23B3B"
+  },
+  {
+   "type": "categories",
+   "count": 2
+  },
+  {
+   "type": "native"
+  },
+  {
+   "type": "card",
+   "style": "explore",
+   "category": "christmas",
+   "image": "christmas_card_v2.webp",
+   "row": true,
+   "border": "#D93A3A"
+  },
+  {
+   "type": "categories",
+   "count": 2
+  },
+  {
+   "type": "native"
+  },
+  {
+   "type": "card",
+   "style": "explore",
+   "category": "bunnies",
+   "image": "bunnies_card_v2.webp",
+   "border": "#F27AB0",
+   "row": true
+  },
+  {
+   "type": "categories",
+   "count": 2
+  },
+  {
+   "type": "native"
+  },
+  {
+   "type": "card",
+   "style": "collection",
+   "category": "ninja",
+   "image": "ninja_hero_v2.webp",
+   "title": "Ninja",
+   "button": "Explore",
+   "border": "#E04A3A",
+   "row": true
+  },
+  {
+   "type": "categories",
+   "count": 2
+  },
+  {
+   "type": "native"
+  },
+  {
+   "type": "card",
+   "style": "explore",
+   "category": "halloween",
+   "image": "halloween_card_v2.webp",
+   "border": "#8A3FD0",
+   "row": true
+  },
+  {
+   "type": "categories",
+   "count": 2
+  },
+  {
+   "type": "native"
+  },
+  {
+   "type": "card",
+   "style": "collection",
+   "category": "space",
+   "image": "space_hero_v2.webp",
+   "title": "Space",
+   "button": "Explore",
+   "border": "#5B3BE0",
+   "row": true
+  },
+  {
+   "type": "categories",
+   "count": 2
+  },
+  {
+   "type": "native"
+  },
+  {
+   "type": "card",
+   "style": "explore",
+   "category": "ocean",
+   "image": "ocean_card_v2.webp",
+   "border": "#00ADD0",
+   "row": true
+  },
+  {
+   "type": "categories",
+   "count": 2
+  },
+  {
+   "type": "native"
+  },
+  {
+   "type": "card",
+   "style": "collection",
+   "category": "sweets",
+   "image": "sweets_hero_v2.webp",
+   "title": "Sweets",
+   "button": "Explore",
+   "border": "#F27AB0",
+   "row": true
+  },
+  {
+   "type": "categories",
+   "count": 2
+  },
+  {
+   "type": "native"
+  },
+  {
+   "type": "card",
+   "style": "explore",
+   "category": "dino",
+   "image": "dino_card_v2.webp",
+   "border": "#4B9DF0",
+   "row": true
+  },
+  {
+   "type": "categories",
+   "count": 2
+  },
+  {
+   "type": "native"
+  },
+  {
+   "type": "card",
+   "style": "explore",
+   "category": "love",
+   "image": "love_card_v2.webp",
+   "border": "#F0609C",
+   "row": true
+  },
+  {
+   "type": "categories",
+   "count": 2
+  },
+  {
+   "type": "native"
+  },
+  {
+   "type": "card",
+   "style": "explore",
+   "category": "animal",
+   "image": "animal_card_v2.webp",
+   "border": "#4DB6E8",
+   "row": true
+  },
+  {
+   "type": "categories",
+   "count": 2
+  },
+  {
+   "type": "native"
+  }
+ ]
+}

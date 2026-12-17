@@ -1,10 +1,10 @@
 {
   "schema_version": 2,
-  "catalog_version": "2026.12.17-070346",
-  "generated_at": "2026-12-17T07:03:46Z",
+  "catalog_version": "2026.12.17-070937",
+  "generated_at": "2026-12-17T07:09:37Z",
   "raw_base_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/",
   "totals": {
-    "batteries": 558,
+    "batteries": 570,
     "stickers": 166,
     "notch": 8,
     "emojis": 411,
@@ -17,12 +17,12 @@
   "sections": [
     {
       "kind": "batteries",
-      "total": 558,
+      "total": 570,
       "categories": [
         {
           "id": "marvel",
           "title": "Marvel",
-          "count": 12,
+          "count": 24,
           "file": "catalog/batteries/marvel.json"
         },
         {
