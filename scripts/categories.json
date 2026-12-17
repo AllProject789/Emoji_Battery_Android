@@ -6,24 +6,24 @@
    "id_prefix": "battery",
    "categories": [
     {
-     "id": "trending",
-     "title": "Trending"
+     "id": "marvel",
+     "title": "Marvel"
     },
     {
-     "id": "christmas",
-     "title": "Christmas"
+     "id": "trending",
+     "title": "Trending"
     },
     {
      "id": "gta6",
      "title": "GTA 6"
     },
     {
-     "id": "ninja",
-     "title": "Ninja"
+     "id": "christmas",
+     "title": "Christmas"
     },
     {
-     "id": "marvel",
-     "title": "Marvel"
+     "id": "ninja",
+     "title": "Ninja"
     },
     {
      "id": "animal",

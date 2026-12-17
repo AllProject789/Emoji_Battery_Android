@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "catalog_version": "2026.12.17-070022",
-  "generated_at": "2026-12-17T07:00:22Z",
+  "catalog_version": "2026.12.17-070346",
+  "generated_at": "2026-12-17T07:03:46Z",
   "raw_base_url": "https://raw.githubusercontent.com/AllProject789/Emoji_Battery_Android/main/",
   "totals": {
     "batteries": 558,
@@ -20,16 +20,16 @@
       "total": 558,
       "categories": [
         {
+          "id": "marvel",
+          "title": "Marvel",
+          "count": 12,
+          "file": "catalog/batteries/marvel.json"
+        },
+        {
           "id": "trending",
           "title": "Trending",
           "count": 12,
           "file": "catalog/batteries/trending.json"
-        },
-        {
-          "id": "christmas",
-          "title": "Christmas",
-          "count": 44,
-          "file": "catalog/batteries/christmas.json"
         },
         {
           "id": "gta6",
@@ -38,16 +38,16 @@
           "file": "catalog/batteries/gta6.json"
         },
         {
+          "id": "christmas",
+          "title": "Christmas",
+          "count": 44,
+          "file": "catalog/batteries/christmas.json"
+        },
+        {
           "id": "ninja",
           "title": "Ninja",
           "count": 12,
           "file": "catalog/batteries/ninja.json"
-        },
-        {
-          "id": "marvel",
-          "title": "Marvel",
-          "count": 12,
-          "file": "catalog/batteries/marvel.json"
         },
         {
           "id": "animal",
